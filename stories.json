@@ -1,35 +1,30 @@
 {
-  "generated_at": "2026-11-28T15:19:40.791827+00:00",
+  "generated_at": "2026-11-29T15:21:44.277081+00:00",
   "institutions": {
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
-    "toronto": {
-      "name": "University of Toronto",
-      "lat": 43.66,
-      "lon": -79.4
-    },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
     "cambridge": {
       "name": "University of Cambridge",
       "lat": 52.2,
       "lon": 0.12
     },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
     "oxford": {
       "name": "University of Oxford",
       "lat": 51.75,
       "lon": -1.25
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
     },
     "stanford": {
       "name": "Stanford University",
@@ -40,124 +35,59 @@
       "name": "Harvard University",
       "lat": 42.37,
       "lon": -71.12
-    },
-    "broad": {
-      "name": "Broad Institute, Cambridge MA",
-      "lat": 42.36,
-      "lon": -71.1
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Excitation/Inhibition Balance in People at Clinical High Risk for Psychosis: A Functional MRI Study",
-      "body": "Excitation/inhibition (E/I) imbalance is implicated in the pathophysiology of psychosis, but the extent to which this is evident before the onset of illness is unclear. Here, we investigated E/I-related brain dynamics using the Hurst exponent (HE) derived from resting-state MRI in two longitudinal cohorts of individual…",
+      "subject": "cell biology",
+      "title": "Phase-separated FRM proteins create signaling subdomains in inter-organelle junctions",
+      "body": "Endoplasmic reticulum-plasma membrane junctions (EPJs) house the calcium-signaling machinery that mediates calcium; release from the ER and its reentry into the ER. How these opposing functions are coordinated at EPJs is unknown. Here we show that neuronal EPJs are patch-like membrane contacts partitioned into discrete…",
       "inst": [
-        "oxford"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.24.768831",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.11.24.769035",
+      "date": "2026-11-26"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Jump: Making Large-Scale Connectomics Accessible",
-      "body": "Large-scale connectomic resources generated from volumetric electron microscopy (EM) have transformed neuroscience by enabling detailed 3D reconstructions of cellular and subcellular morphology and connectivity across hundreds of thousands of cells in diverse tissues and organisms. Recent advances in machine learning-b…",
+      "subject": "ecology",
+      "title": "Reconciling multiple views of global marine plankton diversity",
+      "body": "Marine plankton diversity influences key ecosystem properties, including primary production and carbon export, and is monitored using diverse observation systems. Yet, it remains unclear whether global diversity patterns from different observation streams converge, and whether potential commonalities can guide monitori…",
       "inst": [
-        "copenhagen"
+        "eth"
       ],
-      "doi": "10.64898/2026.11.12.765999",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.11.25.767842",
+      "date": "2026-11-26"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "PAannotate: Software for Exploring Pseudomonas aeruginosa Gene-Expression Associations from Transcriptomic Data",
-      "body": "With the proliferation of transcriptomic data for Pseudomonas aeruginosa there is a need for software programs able to efficiently analyze both individual transcriptomes as well as large, publicly available compendiums of arrays. PAannotate is an R package and native macOS application capable of analyzing the Whiteley …",
+      "subject": "bioengineering",
+      "title": "Scalable and Synthesizable DNA Library Design via Reinforcement Learning",
+      "body": "Designing DNA libraries is a key challenge from drug design to protein engineering and synthetic biology. Modern generative models offer opportunities to navigate the design space and propose specific sequences predicted to be effective in-silico. Designing deterministic libraries of specific sequences is however limit…",
       "inst": [
-        "stanford"
+        "eth"
       ],
-      "doi": "10.64898/2026.11.24.768722",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.07.07.736931",
+      "date": "2026-11-26"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "genomics",
-      "title": "scOnion: Cross-Modal Concordance-Aware Joint Analysis of Cells and Features in Single-Cell Multiomic Data",
-      "body": "Single-cell multiomic assays jointly profile gene expression and chromatin accessibility in the same cells, enabling direct analysis of cross-layer coordination. However, agreement between modalities varies across cells, and existing integration methods often emphasize shared structure, potentially averaging away cell-…",
+      "subject": "bioengineering",
+      "title": "Osmium Tetroxide-Enhanced μCT Enables 3D Mapping of Intra-articular Adipose Tissue",
+      "body": "Objectives: Intra-articular adipose tissue is a unique adipose depot that has received increasing attention in the context of osteoarthritis pathophysiology, but no robust methodologies currently exist for its 3D visualization and quantification in preclinical models. This study developed a protocol for visualization a…",
       "inst": [
-        "harvard"
+        "eth"
       ],
-      "doi": "10.64898/2026.11.24.769043",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.11.24.768417",
+      "date": "2026-11-26"
     },
     {
       "id": 4,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "MEAM-OWL for browser-based analysis of motif enrichment and associations with gene expression",
-      "body": "Motivation: Identifying functional regulatory motifs (such as cis-regulatory elements) remains challenging because conventional motif enrichment relies on binary comparisons between target and background sequences, overlooking quantitative relationships between motif copy number and gene expression or other quantitativ…",
-      "inst": [
-        "tokyo"
-      ],
-      "doi": "10.64898/2026.11.17.767221",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Phirefly: hierarchical quantum haplotype phasing at the chromosome scale",
-      "body": "Motivation: Read-based phasing links alleles on the same homologous haplotype. It plays a critical role in long-read variant calling and variant analysis. Many phasing algorithms have been developed. This includes QHap, the only quantum-inspired algorithm for read-based phasing. QHap does not run on quantum hardware du…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.11.24.768929",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "A method to disentangle enhancer-gene interactions from latent factors in single-cell multi-omics data",
-      "body": "Mapping regulatory elements to their target genes in the cell types relevant to disease is essential for interpreting non-coding variants identified by genome-wide association studies. Single-cell multiome data, which simultaneously measure accessible chromatin and gene expression per cell, allow such peak-gene links t…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.11.24.768923",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "ChronoClone links temporal clonal behavior to lineage output and mutation responses",
-      "body": "Distinct stem cell clones can yield similar lineage outputs via different developmental trajectories or dynamics and respond differently to perturbation. Here, we introduce ChronoClone, an unsupervised method that groups single-cell clones by time-resolved cell-state composition into metaclones. Benchmarked against sim…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.11.24.768931",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "SPECTRE: A versatile data framework for integrating spectral, environmental, and ecophysiological trait data",
-      "body": "With the increasing availability of large datasets and the growing importance of artificial intelligence (AI), robust and sustainable data management systems have become essential for plant and ecosystem research. In particular, the integration of heterogeneous spectral data with plant functional traits and environment…",
-      "inst": [
-        "toronto"
-      ],
-      "doi": "10.64898/2026.11.22.760282",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 9,
       "cat": "science",
       "subject": "bioinformatics",
       "title": "RNAhub2: prefiltering and compression enable scalable structure-based RNA discovery",
@@ -166,55 +96,91 @@
         "harvard"
       ],
       "doi": "10.64898/2026.11.24.768864",
-      "date": "2026-11-25"
+      "date": "2026-11-26"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "From Networks to Traveling Waves and Back: Re-emergent Patterns Across Collective Phases in C. elegans",
+      "body": "Thousands of Caenorhabditis elegans placed adjacent to a food patch self-organize sequentially into a visible branching network off food and then a coherent traveling consumption wave, a multi-phase collective phenomenon we term wurmuration. Dynamical networks and traveling waves have previously only been described sep…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.06.02.729596",
+      "date": "2026-11-26"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "pathology",
+      "title": "Real-World Plasma Proteomic Analysis of Pediatric Acute Recurrent and Chronic Pancreatitis",
+      "body": "Pancreatitis is understudied in children compared to adults. Recent studies demonstrate the predominance of genetic risk factors over environmental factors in determining progression from acute to recurrent pancreatitis (ARP) attacks to chronic pancreatitis (CP) in children. Little has been done to describe the biomole…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.11.24.768660",
+      "date": "2026-11-26"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "plant biology",
+      "title": "An ancestral role of SIAMESE-RELATED proteins in cell-division arrest predates the emergence of endoreduplication in land plants",
+      "body": "Endoreduplication is central to cell enlargement and differentiation in flowering plants, yet its evolutionary origin and relationship to core cell-cycle regulators remain poorly understood. SIAMESE-RELATED (SMR) proteins promote endoreduplication in angiosperms, but their ancestral function outside seed plants is unkn…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.11.23.768773",
+      "date": "2026-11-26"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Learning human robot collaboration reshapes biological motor coordination",
+      "body": "Wearable augmentation robots expand human motor capabilities, but every added degree of freedom creates a new coordination problem for the biological body. Although previous studies have made substantial advances in robot sensing, control, and safety, they have largely overlooked how the users own movement changes: ind…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.11.11.765896",
+      "date": "2026-11-26"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Spatial specificity of the functional gradient echo and spin echo BOLD signal across cortical depth at 7 T",
+      "body": "Functional magnetic resonance imaging (fMRI) at high magnetic field strengths ([&ge;]7 T) is a promising technique to study the functioning of the human brain at the spatial scale of cortical columns and layers. However, measurements most often rely on the blood oxygenation level dependent (BOLD) response sampled with …",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.1101/2025.07.28.667324",
+      "date": "2026-11-26"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation",
-      "body": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription …",
+      "subject": "neuroscience",
+      "title": "Auditory cortical population codes for pitch are cue dependent",
+      "body": "Pitch provides a powerful example of perceptual invariance, enabling us to recognize the same melody across different instruments. The fundamental frequency (F0) at which a pitch is heard can be derived from either the harmonic spacing of frequency components (spectral cues), the waveform periodicity (temporal cues), o…",
       "inst": [
-        "mit"
+        "oxford"
       ],
-      "doi": "10.64898/2026.11.24.768880",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.11.25.769094",
+      "date": "2026-11-26"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "BMP-2 Release from Biomaterial Carriers: Reporting Heterogeneity and the Limits of Cross-Study Prediction",
-      "body": "Published release profiles offer a potential basis for predicting bone morphogenetic protein-2 (BMP-2) delivery from biomaterial carriers, but heterogeneous reporting and study-specific effects complicate their reuse in machine learning (ML) models. As a preliminary exploration, we compiled 79 release experiments and 4…",
+      "subject": "immunology",
+      "title": "Intravenous BCG Elicits a Sustained Myeloid IFNG Response Signature Associated with Early TB Control",
+      "body": "Bacille Calmette-Guerin (BCG) administered intravenously (IV) to rhesus macaques can prevent pulmonary tuberculosis (TB) infection. To establish transcriptional correlates of protection, we generated longitudinal CITE-Seq data across blood and lung after IV BCG in macaques and compared it to clinically approved intrade…",
       "inst": [
-        "stanford"
+        "nih"
       ],
-      "doi": "10.64898/2026.11.13.766607",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 12,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Active exploration generates observer-specific image cues for material identity",
-      "body": "When observers interact with an object, each observer generates a different sequence of images. However, which image statistics underlie their perceptual judgments, and whether this self-generated visual input explains what they perceive, remain unclear. We analyzed the first-person recordings of a virtual-reality expe…",
-      "inst": [
-        "oxford"
-      ],
-      "doi": "10.64898/2026.11.13.766475",
-      "date": "2026-11-25"
-    },
-    {
-      "id": 13,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Genome-Wide Association Study Identifies Novel Genetic Variants Linked to Meropenem Resistance in Klebsiella pneumoniae",
-      "body": "Carbapenem-resistant Enterobacteriaceae have emerged as an urgent public health threat in recent years. Infections caused by carbapenem-resistant Klebsiella pneumoniae in particular are associated with high rates of mortality, especially in immunocompromised patients. Substantial carbapenem resistance remains unexplain…",
-      "inst": [
-        "broad"
-      ],
-      "doi": "10.64898/2026.11.24.768875",
-      "date": "2026-11-25"
+      "doi": "10.64898/2026.11.25.768954",
+      "date": "2026-11-26"
     }
   ]
 }
