@@ -1,186 +1,237 @@
 {
-  "generated_at": "2026-11-29T15:21:44.277081+00:00",
+  "generated_at": "2026-11-30T18:51:28.902429+00:00",
   "institutions": {
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
     "cambridge": {
       "name": "University of Cambridge",
       "lat": 52.2,
       "lon": 0.12
     },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
     },
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
     },
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
     },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Phase-separated FRM proteins create signaling subdomains in inter-organelle junctions",
-      "body": "Endoplasmic reticulum-plasma membrane junctions (EPJs) house the calcium-signaling machinery that mediates calcium; release from the ER and its reentry into the ER. How these opposing functions are coordinated at EPJs is unknown. Here we show that neuronal EPJs are patch-like membrane contacts partitioned into discrete…",
+      "subject": "microbiology",
+      "title": "Fecal virome-enriched fractions are associated with increased biofilm biomass and distinct bacterial responses in biofilm and planktonic communities in an in vitro colon model",
+      "body": "The gut microbiota is spatially organized, yet microorganisms at the intestinal mucus surface remain understudied in virome microbiota research. We investigated how addition of fecal virome enriched fractions was associated with biofilm biomass and bacterial composition in surface associated and planktonic communities …",
       "inst": [
-        "stanford"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.11.24.769035",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.09.20.747267",
+      "date": "2026-11-27"
     },
     {
       "id": 1,
       "cat": "science",
       "subject": "ecology",
-      "title": "Reconciling multiple views of global marine plankton diversity",
-      "body": "Marine plankton diversity influences key ecosystem properties, including primary production and carbon export, and is monitored using diverse observation systems. Yet, it remains unclear whether global diversity patterns from different observation streams converge, and whether potential commonalities can guide monitori…",
+      "title": "Heatwaves rescue a mosquito host from parasitism across a large geographic gradient",
+      "body": "The impacts of increasingly frequent and intense heatwaves on parasitism are an important frontier for understanding disease risk under climate change. These impacts are complex because parasitism arises from multiple interacting host and parasite traits that can vary in thermal sensitivity, across the ontogeny of infe…",
       "inst": [
-        "eth"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.25.767842",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.06.26.734620",
+      "date": "2026-11-27"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "Scalable and Synthesizable DNA Library Design via Reinforcement Learning",
-      "body": "Designing DNA libraries is a key challenge from drug design to protein engineering and synthetic biology. Modern generative models offer opportunities to navigate the design space and propose specific sequences predicted to be effective in-silico. Designing deterministic libraries of specific sequences is however limit…",
+      "subject": "bioinformatics",
+      "title": "ProteoBridge Connects Proteomics Quantification Outputs to Reusable Analysis Workflows",
+      "body": "Quantification tools for bottom-up label-free proteomics, including DIA-NN, Spectronaut, MaxQuant, and FragPipe, use different table layouts, column headers, modification notations, and parameter files. Downstream applications maintain separate readers for these outputs. ProteoBridge lets an application request the sam…",
       "inst": [
         "eth"
       ],
-      "doi": "10.64898/2026.07.07.736931",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.23.768141",
+      "date": "2026-11-27"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "Osmium Tetroxide-Enhanced μCT Enables 3D Mapping of Intra-articular Adipose Tissue",
-      "body": "Objectives: Intra-articular adipose tissue is a unique adipose depot that has received increasing attention in the context of osteoarthritis pathophysiology, but no robust methodologies currently exist for its 3D visualization and quantification in preclinical models. This study developed a protocol for visualization a…",
+      "subject": "cell biology",
+      "title": "NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids",
+      "body": "Metabolism contributes globally to energy production at cell and tissue levels, but its cell-specific metabolic states also support tissue function and architecture. Conventionally used bulk metabolic flux assays however provide only the average readouts across cell populations, while fixed-sample and destructive spati…",
       "inst": [
-        "eth"
+        "karolinska"
       ],
-      "doi": "10.64898/2026.11.24.768417",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.25.769250",
+      "date": "2026-11-27"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "RNAhub2: prefiltering and compression enable scalable structure-based RNA discovery",
-      "body": "RNAhub is an established web server for structure-agnostic RNA homology search that builds multiple sequence alignments with nhmmer and performs downstream structural covariation analysis with R-scape and CaCoFold. RNAhub is efficiently applied to smaller genomes, including viruses, bacteria, and fungi. However, search…",
+      "subject": "evolutionary biology",
+      "title": "Phenotypic and molecular convergence of a cancer-associated pigmentation trait in Xiphophorus evelynae",
+      "body": "Cases of phenotypic convergence are common across the tree of life, and often reflect shared ecological pressures. Studying such cases can provide insights into the repeatability of evolution in nature and help uncover the degree to which similar morphological phenotypes tend to also be driven by convergent molecular m…",
       "inst": [
-        "harvard"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.24.768864",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.25.769034",
+      "date": "2026-11-27"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "From Networks to Traveling Waves and Back: Re-emergent Patterns Across Collective Phases in C. elegans",
-      "body": "Thousands of Caenorhabditis elegans placed adjacent to a food patch self-organize sequentially into a visible branching network off food and then a coherent traveling consumption wave, a multi-phase collective phenomenon we term wurmuration. Dynamical networks and traveling waves have previously only been described sep…",
+      "subject": "animal behavior and cognition",
+      "title": "Digital news consumption as an information foraging problem",
+      "body": "News feeds are digitally available all around us, yet the cognitive mechanisms by which we decide what to spend time on, and what to skip, are not well understood. We formulate digital news consumption as an information foraging problem. In this formulation, users move between news articles, formalized as information p…",
       "inst": [
         "mpi_generic"
       ],
-      "doi": "10.64898/2026.06.02.729596",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.23.768652",
+      "date": "2026-11-27"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "pathology",
-      "title": "Real-World Plasma Proteomic Analysis of Pediatric Acute Recurrent and Chronic Pancreatitis",
-      "body": "Pancreatitis is understudied in children compared to adults. Recent studies demonstrate the predominance of genetic risk factors over environmental factors in determining progression from acute to recurrent pancreatitis (ARP) attacks to chronic pancreatitis (CP) in children. Little has been done to describe the biomole…",
+      "subject": "bioinformatics",
+      "title": "Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics",
+      "body": "Imaging spatial transcriptomics labels each segmented cell from transcripts that include some of its neighbors RNA. We labeled each cell from its nucleus and its whole mask at equal depth, with two nuclear halves as a null. Whole-cell counts drew small, RNA-poor cells toward their larger neighbors labels. On three plat…",
       "inst": [
         "harvard"
       ],
-      "doi": "10.64898/2026.11.24.768660",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.23.768643",
+      "date": "2026-11-27"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "plant biology",
-      "title": "An ancestral role of SIAMESE-RELATED proteins in cell-division arrest predates the emergence of endoreduplication in land plants",
-      "body": "Endoreduplication is central to cell enlargement and differentiation in flowering plants, yet its evolutionary origin and relationship to core cell-cycle regulators remain poorly understood. SIAMESE-RELATED (SMR) proteins promote endoreduplication in angiosperms, but their ancestral function outside seed plants is unkn…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.11.23.768773",
-      "date": "2026-11-26"
-    },
-    {
-      "id": 8,
-      "cat": "science",
       "subject": "neuroscience",
-      "title": "Learning human robot collaboration reshapes biological motor coordination",
+      "title": "Learning human-robot collaboration reshapes biological motor coordination",
       "body": "Wearable augmentation robots expand human motor capabilities, but every added degree of freedom creates a new coordination problem for the biological body. Although previous studies have made substantial advances in robot sensing, control, and safety, they have largely overlooked how the users own movement changes: ind…",
       "inst": [
         "cambridge"
       ],
       "doi": "10.64898/2026.11.11.765896",
-      "date": "2026-11-26"
+      "date": "2026-11-27"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Altered striatal dopamine dynamics and behavior in Grin2a mutant mice, a genetic mouse model of schizophrenia",
+      "body": "Schizophrenia (SCZ), a complex psychiatric disorder with a strong genetic basis, is thought to involve, at least in part, dopamine dysregulation in the striatum. Recent large-scale exome sequencing has identified multiple SCZ risk genes, including GRIN2A (encoding an NMDA (N-methyl-D-aspartate) receptor subunit) and AK…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.1101/2025.11.24.690326",
+      "date": "2026-11-27"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Spatial specificity of the functional gradient echo and spin echo BOLD signal across cortical depth at 7 T",
-      "body": "Functional magnetic resonance imaging (fMRI) at high magnetic field strengths ([&ge;]7 T) is a promising technique to study the functioning of the human brain at the spatial scale of cortical columns and layers. However, measurements most often rely on the blood oxygenation level dependent (BOLD) response sampled with …",
+      "subject": "cell biology",
+      "title": "High basal autophagic activity in the brain revealed by systemic quantitative analysis using GFP-LC3-RFP mice",
+      "body": "Autophagy is a fundamental intracellular degradation pathway with vital physiological functions. Although it is well known that autophagy is activated during starvation, the extent of basal autophagy remains unclear owing to challenges in measuring autophagic flux in vivo. In this study, we developed autophagy reporter…",
       "inst": [
-        "mpi_generic"
+        "tokyo"
       ],
-      "doi": "10.1101/2025.07.28.667324",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.05.20.726446",
+      "date": "2026-11-27"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Auditory cortical population codes for pitch are cue dependent",
-      "body": "Pitch provides a powerful example of perceptual invariance, enabling us to recognize the same melody across different instruments. The fundamental frequency (F0) at which a pitch is heard can be derived from either the harmonic spacing of frequency components (spectral cues), the waveform periodicity (temporal cues), o…",
+      "subject": "bioinformatics",
+      "title": "Multi-omic cardiac adaptation to exercise training identifies adaptive and disease-opposing signatures: findings from MoTrPAC",
+      "body": "BackgroundEndurance exercise reduces cardiovascular disease risk, but how this protection is mediated at the molecular level remains incompletely understood.\n\nMethodsUsing multi-omic data from MoTrPAC, we integrated 13,790 selected molecular features across eight cardiac omic layers from 50 female and male rats undergo…",
       "inst": [
-        "oxford"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.25.769094",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.16.767197",
+      "date": "2026-11-27"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "immunology",
-      "title": "Intravenous BCG Elicits a Sustained Myeloid IFNG Response Signature Associated with Early TB Control",
-      "body": "Bacille Calmette-Guerin (BCG) administered intravenously (IV) to rhesus macaques can prevent pulmonary tuberculosis (TB) infection. To establish transcriptional correlates of protection, we generated longitudinal CITE-Seq data across blood and lung after IV BCG in macaques and compared it to clinically approved intrade…",
+      "subject": "microbiology",
+      "title": "Retron-Eco9 ADP-ribosylates release factors to disrupt translation during phage infection",
+      "body": "Retrons are a major form of anti-phage defense in bacteria, but how they provide defense remains incompletely understood. The most common retron effector is a predicted nucleoside 2'-deoxyribosyltransferase (NDT). Here, we demonstrated that the NDT of retron-Eco9 is, in fact, a protein histidine ADP-ribosyltransferase …",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.11.25.769155",
+      "date": "2026-11-27"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "developmental biology",
+      "title": "Sex differences and multiregional variation in placental gene expression in late-onset gestational hypertension",
+      "body": "Placental dysfunction has been associated with hypertensive disorders of pregnancy which are primarily characterized by high maternal blood pressure newly diagnosed after 20 weeks of gestation (gestational hypertension). Of these, early-onset preeclampsia ([&le;] 34 weeks) has dominated previous research because it is …",
       "inst": [
         "nih"
       ],
-      "doi": "10.64898/2026.11.25.768954",
-      "date": "2026-11-26"
+      "doi": "10.64898/2026.11.25.769234",
+      "date": "2026-11-27"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
+      "body": "Genome function is regulated temporally and tissue-specifically through coordinated interplay between epigenetic modifications and genomic elements, however, the extent to which chromatin conformation shapes or is shaped by epigenetic programming and transcriptional activity in vivo, remains largely unresolved. Through…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.11.26.769172",
+      "date": "2026-11-27"
+    },
+    {
+      "id": 14,
+      "cat": "science",
+      "subject": "cell biology",
+      "title": "A bacterial pathogen reveals a new mechanism of micron-scale nucleocytoplasmic transport",
+      "body": "In addition to its canonical role as a selective barrier, the nuclear envelope is increasingly recognized as a dynamic structure, remodeled to integrate mechanical cues. Here, we discover that the bacterial pathogen Rickettsia parkeri deforms the nuclear envelope to an unprecedented degree to invade and exit human cell…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.11.25.769186",
+      "date": "2026-11-27"
     }
   ]
 }
