@@ -1,50 +1,45 @@
 {
-  "generated_at": "2026-11-30T18:51:28.902429+00:00",
+  "generated_at": "2026-12-02T01:50:37.053977+00:00",
   "institutions": {
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
+    "riken": {
+      "name": "RIKEN, Tokyo/Wako",
+      "lat": 35.78,
+      "lon": 139.6
     },
     "nih": {
       "name": "NIH, Bethesda",
       "lat": 39.0,
       "lon": -77.1
     },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
     "mpi_generic": {
       "name": "Max Planck Institute",
       "lat": 48.14,
       "lon": 11.58
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
     },
     "tokyo": {
       "name": "University of Tokyo",
@@ -56,182 +51,158 @@
     {
       "id": 0,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "Fecal virome-enriched fractions are associated with increased biofilm biomass and distinct bacterial responses in biofilm and planktonic communities in an in vitro colon model",
-      "body": "The gut microbiota is spatially organized, yet microorganisms at the intestinal mucus surface remain understudied in virome microbiota research. We investigated how addition of fecal virome enriched fractions was associated with biofilm biomass and bacterial composition in surface associated and planktonic communities …",
+      "subject": "neuroscience",
+      "title": "Layer-specific transcriptomic changes across astrocyte subtypes in the aging human prefrontal cortex",
+      "body": "During aging, brain cell types including astrocytes undergo transcriptional changes associated with functional decline. As the most abundant glial cells in the brain, astrocytes form functional and metabolic connections with endothelial cells to maintain blood-brain barrier, provide metabolic and trophic support to neu…",
       "inst": [
-        "copenhagen"
+        "harvard"
       ],
-      "doi": "10.64898/2026.09.20.747267",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.27.769633",
+      "date": "2026-11-30"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "ecology",
-      "title": "Heatwaves rescue a mosquito host from parasitism across a large geographic gradient",
-      "body": "The impacts of increasingly frequent and intense heatwaves on parasitism are an important frontier for understanding disease risk under climate change. These impacts are complex because parasitism arises from multiple interacting host and parasite traits that can vary in thermal sensitivity, across the ontogeny of infe…",
+      "subject": "microbiology",
+      "title": "Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab",
+      "body": "Crimean-Congo hemorrhagic fever (CCHF) virus infection can result in a severe and deadly disease in humans. There are currently no specific countermeasures, so the virus has to be handled in a high-containment, Biosafety Level 4 (BSL-4) laboratory. This is limiting the research and some diagnostic assays to a few labs …",
       "inst": [
-        "stanford"
+        "karolinska"
       ],
-      "doi": "10.64898/2026.06.26.734620",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.25.769095",
+      "date": "2026-11-30"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "ProteoBridge Connects Proteomics Quantification Outputs to Reusable Analysis Workflows",
-      "body": "Quantification tools for bottom-up label-free proteomics, including DIA-NN, Spectronaut, MaxQuant, and FragPipe, use different table layouts, column headers, modification notations, and parameter files. Downstream applications maintain separate readers for these outputs. ProteoBridge lets an application request the sam…",
+      "subject": "molecular biology",
+      "title": "SERBP1 licenses activation of the integrated stress response at collided ribosomes",
+      "body": "Activation of the integrated stress response by GCN2 lets cells adapt to translational stress. GCN1 recruits GCN2 to collided ribosomes, but the ribosome-associated factors that couple collisions to GCN2 activation remain incompletely defined. Here we identify SERBP1, previously characterized as a factor that excludes …",
       "inst": [
-        "eth"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.23.768141",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.26.769417",
+      "date": "2026-11-30"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids",
-      "body": "Metabolism contributes globally to energy production at cell and tissue levels, but its cell-specific metabolic states also support tissue function and architecture. Conventionally used bulk metabolic flux assays however provide only the average readouts across cell populations, while fixed-sample and destructive spati…",
+      "subject": "molecular biology",
+      "title": "Determinants of accurate virus assembly: in vitro assembly of a complex icosahedral viral capsid",
+      "body": "Understanding how capsids, the protein shells of viruses, assemble is crucial to decipher viral life cycles. However, the assembly process is complex, particularly for larger viruses, and challenging to study in vitro. In this study, combining electron microscopy with biochemical assays, we demonstrate that the capsids…",
       "inst": [
-        "karolinska"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.11.25.769250",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.26.769398",
+      "date": "2026-11-30"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "Phenotypic and molecular convergence of a cancer-associated pigmentation trait in Xiphophorus evelynae",
-      "body": "Cases of phenotypic convergence are common across the tree of life, and often reflect shared ecological pressures. Studying such cases can provide insights into the repeatability of evolution in nature and help uncover the degree to which similar morphological phenotypes tend to also be driven by convergent molecular m…",
+      "subject": "cancer biology",
+      "title": "Non-viral PDCD1 locus-directed hYP218 CAR T cells with enhanced anti-tumor activity against mesothelin-positive solid tumors",
+      "body": "Chimeric antigen receptor (CAR) T-cell therapy has shown limited efficacy against solid tumors partly due to T-cell dysfunction and the immunosuppressive tumor microenvironment. Precise, non-viral genome engineering provides an opportunity to generate CAR T cells with defined genomic integration while simultaneously in…",
       "inst": [
-        "stanford"
+        "nih"
       ],
-      "doi": "10.64898/2026.11.25.769034",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.18.767645",
+      "date": "2026-11-30"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "animal behavior and cognition",
-      "title": "Digital news consumption as an information foraging problem",
-      "body": "News feeds are digitally available all around us, yet the cognitive mechanisms by which we decide what to spend time on, and what to skip, are not well understood. We formulate digital news consumption as an information foraging problem. In this formulation, users move between news articles, formalized as information p…",
+      "subject": "molecular biology",
+      "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
+      "body": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function witho…",
       "inst": [
-        "mpi_generic"
+        "berkeley"
       ],
-      "doi": "10.64898/2026.11.23.768652",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.23.768706",
+      "date": "2026-11-30"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics",
-      "body": "Imaging spatial transcriptomics labels each segmented cell from transcripts that include some of its neighbors RNA. We labeled each cell from its nucleus and its whole mask at equal depth, with two nuclear halves as a null. Whole-cell counts drew small, RNA-poor cells toward their larger neighbors labels. On three plat…",
+      "subject": "cell biology",
+      "title": "A de novo Syntabulin variant identified in an individual with autism causes synaptic and behavioral dysfunction by disrupting kinesin-1-dependent presynaptic cargo transport",
+      "body": "Neurodevelopmental disorders (NDDs), including autism spectrum disorders (ASDs), are characterized by impaired synaptic connectivity and function. Although synapse assembly and maintenance require long-range delivery of synaptic components, whether defective presynaptic cargo transport contributes directly to ASD-assoc…",
       "inst": [
-        "harvard"
+        "nih"
       ],
-      "doi": "10.64898/2026.11.23.768643",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.24.768961",
+      "date": "2026-11-30"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Learning human-robot collaboration reshapes biological motor coordination",
-      "body": "Wearable augmentation robots expand human motor capabilities, but every added degree of freedom creates a new coordination problem for the biological body. Although previous studies have made substantial advances in robot sensing, control, and safety, they have largely overlooked how the users own movement changes: ind…",
+      "subject": "developmental biology",
+      "title": "Analysis of brain neurogenesis in a novel mouse model of spina bifida and Chiari II malformation",
+      "body": "Spina bifida is a birth defect caused by failed neural tube closure during early embryonic development, of which open spina bifida (SB; myelomeningocele) is the most common form. Around 90% of SB cases co-present with the Chiari II malformation, hallmarked by cerebellar vermis and brainstem herniation through the foram…",
       "inst": [
-        "cambridge"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.11.765896",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.26.769464",
+      "date": "2026-11-30"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Altered striatal dopamine dynamics and behavior in Grin2a mutant mice, a genetic mouse model of schizophrenia",
-      "body": "Schizophrenia (SCZ), a complex psychiatric disorder with a strong genetic basis, is thought to involve, at least in part, dopamine dysregulation in the striatum. Recent large-scale exome sequencing has identified multiple SCZ risk genes, including GRIN2A (encoding an NMDA (N-methyl-D-aspartate) receptor subunit) and AK…",
+      "subject": "plant biology",
+      "title": "Effect of pectin removal in two species with contrasting resistance to embolism spread",
+      "body": "The ability of pit membranes to suppress embolism spread varies dramatically across species, but the physical basis of this variation remains poorly understood. We obtained vulnerability curves of stem segments from Betula nigra (vulnerable) and Ostrya virginiana (resistant), pretreated with a calcium-chelating solutio…",
       "inst": [
-        "mit"
+        "stanford"
       ],
-      "doi": "10.1101/2025.11.24.690326",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.26.769578",
+      "date": "2026-11-30"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "High basal autophagic activity in the brain revealed by systemic quantitative analysis using GFP-LC3-RFP mice",
-      "body": "Autophagy is a fundamental intracellular degradation pathway with vital physiological functions. Although it is well known that autophagy is activated during starvation, the extent of basal autophagy remains unclear owing to challenges in measuring autophagic flux in vivo. In this study, we developed autophagy reporter…",
+      "subject": "biochemistry",
+      "title": "Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency",
+      "body": "Adequate fulfilment of the chilling requirement (CR) is essential for synchronized flowering and stable fruit production in temperate fruit trees, but hormonal responses to insufficient chilling remain poorly understood. We characterized phytohormone dynamics in apricot (Prunus armeniaca L.) floral buds through two exp…",
       "inst": [
-        "tokyo"
+        "riken"
       ],
-      "doi": "10.64898/2026.05.20.726446",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.27.769669",
+      "date": "2026-11-29"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Multi-omic cardiac adaptation to exercise training identifies adaptive and disease-opposing signatures: findings from MoTrPAC",
-      "body": "BackgroundEndurance exercise reduces cardiovascular disease risk, but how this protection is mediated at the molecular level remains incompletely understood.\n\nMethodsUsing multi-omic data from MoTrPAC, we integrated 13,790 selected molecular features across eight cardiac omic layers from 50 female and male rats undergo…",
+      "subject": "cancer biology",
+      "title": "Germ-cell restricted antigens are presented on HLA-I in premalignant colorectal lesions",
+      "body": "Tumour-restricted antigens displayed by HLA class I proteins are potential targets for T cell recognition, but whether they are present before a lesion becomes invasive is unknown. Here we applied high-sensitivity HLA-I immunopeptidomics to 105 individual colorectal lesions and normal mucosa from 24 donors with heredit…",
       "inst": [
         "stanford"
       ],
-      "doi": "10.64898/2026.11.16.767197",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.25.768254",
+      "date": "2026-11-29"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "Retron-Eco9 ADP-ribosylates release factors to disrupt translation during phage infection",
-      "body": "Retrons are a major form of anti-phage defense in bacteria, but how they provide defense remains incompletely understood. The most common retron effector is a predicted nucleoside 2'-deoxyribosyltransferase (NDT). Here, we demonstrated that the NDT of retron-Eco9 is, in fact, a protein histidine ADP-ribosyltransferase …",
+      "subject": "genomics",
+      "title": "Chromosome-level genome assembly of the hydrozoan jellyfish Cladonema pacificum",
+      "body": "The hydrozoan jellyfish Cladonema pacificum, which possesses experimentally tractable polyp and medusa stages, is an emerging cnidarian model for studies of regeneration, development, physiology, and behavior. Although experimental techniques have been established for this species, the lack of a chromosome-level refere…",
       "inst": [
-        "mit"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.25.769155",
-      "date": "2026-11-27"
+      "doi": "10.64898/2026.11.26.769559",
+      "date": "2026-11-29"
     },
     {
       "id": 12,
       "cat": "science",
-      "subject": "developmental biology",
-      "title": "Sex differences and multiregional variation in placental gene expression in late-onset gestational hypertension",
-      "body": "Placental dysfunction has been associated with hypertensive disorders of pregnancy which are primarily characterized by high maternal blood pressure newly diagnosed after 20 weeks of gestation (gestational hypertension). Of these, early-onset preeclampsia ([&le;] 34 weeks) has dominated previous research because it is …",
+      "subject": "biophysics",
+      "title": "Template-based RNA structure prediction advanced through a blind code competition",
+      "body": "Automatically predicting RNA 3D structure from sequence remains an unsolved challenge in biology and biotechnology. Here, we describe a Kaggle code competition engaging over 1700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical…",
       "inst": [
-        "nih"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.25.769234",
-      "date": "2026-11-27"
-    },
-    {
-      "id": 13,
-      "cat": "science",
-      "subject": "genomics",
-      "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
-      "body": "Genome function is regulated temporally and tissue-specifically through coordinated interplay between epigenetic modifications and genomic elements, however, the extent to which chromatin conformation shapes or is shaped by epigenetic programming and transcriptional activity in vivo, remains largely unresolved. Through…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.11.26.769172",
-      "date": "2026-11-27"
-    },
-    {
-      "id": 14,
-      "cat": "science",
-      "subject": "cell biology",
-      "title": "A bacterial pathogen reveals a new mechanism of micron-scale nucleocytoplasmic transport",
-      "body": "In addition to its canonical role as a selective barrier, the nuclear envelope is increasingly recognized as a dynamic structure, remodeled to integrate mechanical cues. Here, we discover that the bacterial pathogen Rickettsia parkeri deforms the nuclear envelope to an unprecedented degree to invade and exit human cell…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.11.25.769186",
-      "date": "2026-11-27"
+      "doi": "10.64898/2025.12.30.696949",
+      "date": "2026-11-29"
     }
   ]
 }
