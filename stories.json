@@ -1,50 +1,65 @@
 {
-  "generated_at": "2026-12-02T01:50:37.053977+00:00",
+  "generated_at": "2026-12-03T06:46:00.590689+00:00",
   "institutions": {
-    "riken": {
-      "name": "RIKEN, Tokyo/Wako",
-      "lat": 35.78,
-      "lon": 139.6
-    },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
     "mpi_generic": {
       "name": "Max Planck Institute",
       "lat": 48.14,
       "lon": 11.58
-    },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
     },
     "karolinska": {
       "name": "Karolinska Institute, Stockholm",
       "lat": 59.35,
       "lon": 18.03
     },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     }
   },
   "stories": [
@@ -159,50 +174,98 @@
     {
       "id": 9,
       "cat": "science",
-      "subject": "biochemistry",
-      "title": "Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency",
-      "body": "Adequate fulfilment of the chilling requirement (CR) is essential for synchronized flowering and stable fruit production in temperate fruit trees, but hormonal responses to insufficient chilling remain poorly understood. We characterized phytohormone dynamics in apricot (Prunus armeniaca L.) floral buds through two exp…",
+      "subject": "neuroscience",
+      "title": "Spatial Encoding for Continuously Moving Visual Objects is Robust to Spontaneous Attentional Lapses",
+      "body": "Goal-directed behaviour often requires us to pay sustained attention to stimuli within our visual field (e.g., the car in front of you whilst driving). Despite this, transient attentional lapses are common and can sometimes have fatal consequences. The contemporary literature heavily implies that visual processing is i…",
       "inst": [
-        "riken"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.11.27.769669",
-      "date": "2026-11-29"
+      "doi": "10.64898/2026.11.27.769684",
+      "date": "2026-11-30"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "Germ-cell restricted antigens are presented on HLA-I in premalignant colorectal lesions",
-      "body": "Tumour-restricted antigens displayed by HLA class I proteins are potential targets for T cell recognition, but whether they are present before a lesion becomes invasive is unknown. Here we applied high-sensitivity HLA-I immunopeptidomics to 105 individual colorectal lesions and normal mucosa from 24 donors with heredit…",
+      "subject": "neuroscience",
+      "title": "Acute stress reveals a convergent glucocorticoid response deficit across schizophrenia risk gene models",
+      "body": "Genetic studies of psychiatric disorders such as schizophrenia implicate genes with widely differing functions. Cellular and animal models of these genes are usually compared at rest, where shared deficits can be faint and ambiguous. We reasoned that a defined, disease-relevant challenge, such as stress or glucocortico…",
       "inst": [
-        "stanford"
+        "mit"
       ],
-      "doi": "10.64898/2026.11.25.768254",
-      "date": "2026-11-29"
+      "doi": "10.64898/2026.11.27.769698",
+      "date": "2026-11-30"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Chromosome-level genome assembly of the hydrozoan jellyfish Cladonema pacificum",
-      "body": "The hydrozoan jellyfish Cladonema pacificum, which possesses experimentally tractable polyp and medusa stages, is an emerging cnidarian model for studies of regeneration, development, physiology, and behavior. Although experimental techniques have been established for this species, the lack of a chromosome-level refere…",
+      "subject": "cell biology",
+      "title": "Understanding chemotaxis through AI-guided equation discovery from quantitative experimental data",
+      "body": "Chemotactic cells can read attractant gradients of varying steepness against background concentrations that vary by several orders of magnitude, but we lack a quantitative model that accurately predicts chemotactic efficiency across this range of conditions from local attractant concentration and gradient steepness. He…",
       "inst": [
-        "tokyo"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.26.769559",
-      "date": "2026-11-29"
+      "doi": "10.64898/2026.11.27.769733",
+      "date": "2026-11-30"
     },
     {
       "id": 12,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "Template-based RNA structure prediction advanced through a blind code competition",
-      "body": "Automatically predicting RNA 3D structure from sequence remains an unsolved challenge in biology and biotechnology. Here, we describe a Kaggle code competition engaging over 1700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical…",
+      "subject": "cell biology",
+      "title": "A human lung neuroendocrine cell atlas reveals cellular and regional diversity and injury-primed progenitors",
+      "body": "Although single cell atlas projects have generated molecular profiles of millions of human cells and defined thousands of molecular types, determining their 3D cellular structures, locations, and functions within intact organs remains a major challenge. We created the first systematic histologic and spatial atlas of a …",
       "inst": [
         "stanford"
       ],
-      "doi": "10.64898/2025.12.30.696949",
-      "date": "2026-11-29"
+      "doi": "10.64898/2026.11.26.766845",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "ecology",
+      "title": "Rapid topsoil responses to experimental climate change",
+      "body": "Climate change alters the biological and physicochemical processes that determine soil properties and functioning. However, the capacity of soils to respond rapidly to climate change remains largely unknown. By transplanting soils and their associated vegetation in eleven regions from high to low elevation, we quantifi…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.11.26.769457",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 14,
+      "cat": "science",
+      "subject": "ecology",
+      "title": "Developmental temperature shapes reproductive output in the absence of a number-quality trade-off in the winter moth",
+      "body": "Life-history trade-offs such as the offspring number versus quality trade-off link individual fitness to popu-lation dynamics. These trade-offs are frequently environmentally-dependent, and environmental change can therefore lead to shifts in the position of populations with respect to trade-offs. Environmental depende…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.11.27.769735",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 15,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Vortex-Strings organize the spatial coherence of orientation preference across cortical layers",
+      "body": "In cerebral cortex, neuronal circuits are organized in 2-dimensional maps within cortical layers and perpendicular to them in local cortical columns. In primate and carnivore visual cortex, upper layer orientation selective neurons are organized in space by an irregular array of orientation singularities, called pinwhe…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.11.27.769707",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 16,
+      "cat": "science",
+      "subject": "animal behavior and cognition",
+      "title": "Allocentric and egocentric cues constitute an internal reference frame for real-world visual search",
+      "body": "Visual search in natural environments involves many objects, each composed of numerous features. Despite this complexity, our brain efficiently locates targets. Here, we propose that the brain combines multiple reference cues to form an internal reference frame that facilitates real-world visual search. Objects in natu…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.1101/2025.04.14.648618",
+      "date": "2026-11-30"
     }
   ]
 }
