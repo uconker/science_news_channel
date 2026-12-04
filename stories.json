@@ -1,271 +1,186 @@
 {
-  "generated_at": "2026-12-03T06:46:00.590689+00:00",
+  "generated_at": "2026-12-04T14:40:35.032120+00:00",
   "institutions": {
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     },
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
-    },
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
     },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
     },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Layer-specific transcriptomic changes across astrocyte subtypes in the aging human prefrontal cortex",
-      "body": "During aging, brain cell types including astrocytes undergo transcriptional changes associated with functional decline. As the most abundant glial cells in the brain, astrocytes form functional and metabolic connections with endothelial cells to maintain blood-brain barrier, provide metabolic and trophic support to neu…",
+      "subject": "physiology",
+      "title": "Deep coherent breathing selectively reorganizes cardiorespiratory dynamics during practice and reveals shared recovery with paced-breathing control",
+      "body": "Slow breathing is widely used to regulate stress and arousal, yet the research on its effects on heart-rate and heart-rate variability (HRV) remains limited by three ambiguities: passive controls obscure respiratory-frequency specificity, HRV during breathing is often conflated with post-practice recovery, and HRV metr…",
       "inst": [
-        "harvard"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.11.27.769633",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.30.770211",
+      "date": "2026-12-01"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab",
-      "body": "Crimean-Congo hemorrhagic fever (CCHF) virus infection can result in a severe and deadly disease in humans. There are currently no specific countermeasures, so the virus has to be handled in a high-containment, Biosafety Level 4 (BSL-4) laboratory. This is limiting the research and some diagnostic assays to a few labs …",
+      "subject": "neuroscience",
+      "title": "Cortical folding alters scalp EEG spectra in the developing brain",
+      "body": "Scalp EEG spectra vary with age in preterm infants and are commonly interpreted as markers of neural maturation. Yet the cortex folds rapidly during the same period, potentially altering how neural activity appears at the scalp. We simulated propagating spontaneous activity on cortical templates at 28, 32, and 37 weeks…",
       "inst": [
-        "karolinska"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.25.769095",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.770083",
+      "date": "2026-12-01"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "SERBP1 licenses activation of the integrated stress response at collided ribosomes",
-      "body": "Activation of the integrated stress response by GCN2 lets cells adapt to translational stress. GCN1 recruits GCN2 to collided ribosomes, but the ribosome-associated factors that couple collisions to GCN2 activation remain incompletely defined. Here we identify SERBP1, previously characterized as a factor that excludes …",
+      "subject": "genetics",
+      "title": "Quadruplex library construction enables accurate four-copy consensus sequencing",
+      "body": "Single-molecule sequencing platforms generate long reads at high throughput, but the accuracy of a single pass over a molecule is limited. On Oxford Nanopore Technologies (ONT) instruments, consensus approaches rely either on stochastic capture of both strands of a molecule (duplex sequencing) or on rolling-circle ampl…",
       "inst": [
-        "tokyo"
+        "mit"
       ],
-      "doi": "10.64898/2026.11.26.769417",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.770069",
+      "date": "2026-12-01"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "Determinants of accurate virus assembly: in vitro assembly of a complex icosahedral viral capsid",
-      "body": "Understanding how capsids, the protein shells of viruses, assemble is crucial to decipher viral life cycles. However, the assembly process is complex, particularly for larger viruses, and challenging to study in vitro. In this study, combining electron microscopy with biochemical assays, we demonstrate that the capsids…",
+      "subject": "genomics",
+      "title": "Updated GTEx resource expands the catalog of lncRNA QTLs across human tissues",
+      "body": "Maps of tissue-specific gene expression and regulation have transformed our understanding of human complex traits and disease, yet the functional landscape of long non-coding RNAs (lncRNAs), which dominate recent annotation expansions, remains largely unmapped. We present GTEx v11, which requantifies adult GTEx data wi…",
       "inst": [
-        "mpi_generic"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.26.769398",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.770051",
+      "date": "2026-12-01"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "Non-viral PDCD1 locus-directed hYP218 CAR T cells with enhanced anti-tumor activity against mesothelin-positive solid tumors",
-      "body": "Chimeric antigen receptor (CAR) T-cell therapy has shown limited efficacy against solid tumors partly due to T-cell dysfunction and the immunosuppressive tumor microenvironment. Precise, non-viral genome engineering provides an opportunity to generate CAR T cells with defined genomic integration while simultaneously in…",
+      "subject": "bioinformatics",
+      "title": "fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond",
+      "body": "Genetic ancestry estimation is widely used to characterize population structure, but growing sample sizes and genomic coverage make analyses computationally demanding. Here, we introduce fastmixture2, a scalable framework for unsupervised ancestry estimation on CPUs and GPUs. The method combines randomized singular val…",
       "inst": [
-        "nih"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.11.18.767645",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.30.770199",
+      "date": "2026-12-01"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
-      "body": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function witho…",
+      "subject": "genetics",
+      "title": "Leaf ionomic data improve genomic prediction for soybean lines and their progeny under contrasting water conditions",
+      "body": "The ionome, which refers to the elemental composition of an organism, reflects the genetic background as well as environmental conditions and can serve as an indicator of plant physiological status. However, whether ionomic information can be used to improve genomic prediction remains unclear. In this study, we evaluat…",
       "inst": [
-        "berkeley"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.23.768706",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.770086",
+      "date": "2026-12-01"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "A de novo Syntabulin variant identified in an individual with autism causes synaptic and behavioral dysfunction by disrupting kinesin-1-dependent presynaptic cargo transport",
-      "body": "Neurodevelopmental disorders (NDDs), including autism spectrum disorders (ASDs), are characterized by impaired synaptic connectivity and function. Although synapse assembly and maintenance require long-range delivery of synaptic components, whether defective presynaptic cargo transport contributes directly to ASD-assoc…",
+      "subject": "biochemistry",
+      "title": "Photoreductive triggering of saccharide binding to a Lytic Polysaccharide Monooxygenase",
+      "body": "Cu(I) state-dependent saccharide binding of the model LsAA9A LPMO is visualized for the first time in crystallo, showing increasing occupancy of the saccharide as the Cu(II) is photoreduced to Cu(I) by the X-ray beam, while high occupancy is achieved at very low X-ray doses if a chemical reductant is added. The study i…",
       "inst": [
-        "nih"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.11.24.768961",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.769958",
+      "date": "2026-12-01"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "developmental biology",
-      "title": "Analysis of brain neurogenesis in a novel mouse model of spina bifida and Chiari II malformation",
-      "body": "Spina bifida is a birth defect caused by failed neural tube closure during early embryonic development, of which open spina bifida (SB; myelomeningocele) is the most common form. Around 90% of SB cases co-present with the Chiari II malformation, hallmarked by cerebellar vermis and brainstem herniation through the foram…",
+      "subject": "cancer biology",
+      "title": "Spatial mapping of colorectal cancer reveals conserved epithelial programs and immune niche architecture",
+      "body": "Inflammation-driven colorectal cancer (CRC) arises within a regenerating mucosal environment in which reactive, dysplastic, and malignant epithelial states can be transcriptionally intertwined. Accurate and unsupervised delineation of tumor regions is essential for defining tumor-associated cellular niches, however, ro…",
       "inst": [
-        "ucl"
+        "karolinska"
       ],
-      "doi": "10.64898/2026.11.26.769464",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.29.769901",
+      "date": "2026-12-01"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "plant biology",
-      "title": "Effect of pectin removal in two species with contrasting resistance to embolism spread",
-      "body": "The ability of pit membranes to suppress embolism spread varies dramatically across species, but the physical basis of this variation remains poorly understood. We obtained vulnerability curves of stem segments from Betula nigra (vulnerable) and Ostrya virginiana (resistant), pretreated with a calcium-chelating solutio…",
+      "subject": "cancer biology",
+      "title": "Multiomic Atlas of Pancreatic Solid Pseudopapillary Neoplasms Identifies Acinar Cells as a Potential Cell of Origin",
+      "body": "Purpose: Solid pseudopapillary neoplasms (SPNs) of the pancreas are rare tumors with limited treatment options whose underlying biology and developmental origins remain poorly understood. We sought to better understand the molecular mechanisms underlying SPN development and progression. Experimental Design: We performe…",
       "inst": [
         "stanford"
       ],
-      "doi": "10.64898/2026.11.26.769578",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.28.769795",
+      "date": "2026-12-01"
     },
     {
       "id": 9,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Spatial Encoding for Continuously Moving Visual Objects is Robust to Spontaneous Attentional Lapses",
-      "body": "Goal-directed behaviour often requires us to pay sustained attention to stimuli within our visual field (e.g., the car in front of you whilst driving). Despite this, transient attentional lapses are common and can sometimes have fatal consequences. The contemporary literature heavily implies that visual processing is i…",
+      "title": "Opioidergic neurons modulate parental attentiveness in biparental poison frogs",
+      "body": "Biparental care requires coordinated efforts, yet how offspring signals and molecular processes in the parental brain interact to sustain this behavior remains unclear. Using the obligately biparental mimic poison frog (Ranitomeya imitator), we identify an offspring specific vibrational signal that, when reproduced wit…",
       "inst": [
-        "cambridge"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.27.769684",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.30.770081",
+      "date": "2026-12-01"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Acute stress reveals a convergent glucocorticoid response deficit across schizophrenia risk gene models",
-      "body": "Genetic studies of psychiatric disorders such as schizophrenia implicate genes with widely differing functions. Cellular and animal models of these genes are usually compared at rest, where shared deficits can be faint and ambiguous. We reasoned that a defined, disease-relevant challenge, such as stress or glucocortico…",
+      "subject": "immunology",
+      "title": "Peanut-specific IgE epitopes and cooperativity drive mast cell degranulation potency",
+      "body": "Molecular understanding of factors contributing to IgE-dependent mast cell degranulation in peanut allergic patients is limited. IgE specific for 2S albumin peanut allergens, Ara h 2 and Ara h 6, is important for pathogenesis, but antibody titers do not predict clinical reactions. Using monoclonal antibodies from IgE-e…",
       "inst": [
-        "mit"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.27.769698",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.30.770275",
+      "date": "2026-12-01"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Understanding chemotaxis through AI-guided equation discovery from quantitative experimental data",
-      "body": "Chemotactic cells can read attractant gradients of varying steepness against background concentrations that vary by several orders of magnitude, but we lack a quantitative model that accurately predicts chemotactic efficiency across this range of conditions from local attractant concentration and gradient steepness. He…",
-      "inst": [
-        "ucl"
-      ],
-      "doi": "10.64898/2026.11.27.769733",
-      "date": "2026-11-30"
-    },
-    {
-      "id": 12,
-      "cat": "science",
-      "subject": "cell biology",
-      "title": "A human lung neuroendocrine cell atlas reveals cellular and regional diversity and injury-primed progenitors",
-      "body": "Although single cell atlas projects have generated molecular profiles of millions of human cells and defined thousands of molecular types, determining their 3D cellular structures, locations, and functions within intact organs remains a major challenge. We created the first systematic histologic and spatial atlas of a …",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.11.26.766845",
-      "date": "2026-11-30"
-    },
-    {
-      "id": 13,
-      "cat": "science",
-      "subject": "ecology",
-      "title": "Rapid topsoil responses to experimental climate change",
-      "body": "Climate change alters the biological and physicochemical processes that determine soil properties and functioning. However, the capacity of soils to respond rapidly to climate change remains largely unknown. By transplanting soils and their associated vegetation in eleven regions from high to low elevation, we quantifi…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.11.26.769457",
-      "date": "2026-11-30"
-    },
-    {
-      "id": 14,
-      "cat": "science",
-      "subject": "ecology",
-      "title": "Developmental temperature shapes reproductive output in the absence of a number-quality trade-off in the winter moth",
-      "body": "Life-history trade-offs such as the offspring number versus quality trade-off link individual fitness to popu-lation dynamics. These trade-offs are frequently environmentally-dependent, and environmental change can therefore lead to shifts in the position of populations with respect to trade-offs. Environmental depende…",
-      "inst": [
-        "oxford"
-      ],
-      "doi": "10.64898/2026.11.27.769735",
-      "date": "2026-11-30"
-    },
-    {
-      "id": 15,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Vortex-Strings organize the spatial coherence of orientation preference across cortical layers",
-      "body": "In cerebral cortex, neuronal circuits are organized in 2-dimensional maps within cortical layers and perpendicular to them in local cortical columns. In primate and carnivore visual cortex, upper layer orientation selective neurons are organized in space by an irregular array of orientation singularities, called pinwhe…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.11.27.769707",
-      "date": "2026-11-30"
-    },
-    {
-      "id": 16,
-      "cat": "science",
-      "subject": "animal behavior and cognition",
-      "title": "Allocentric and egocentric cues constitute an internal reference frame for real-world visual search",
-      "body": "Visual search in natural environments involves many objects, each composed of numerous features. Despite this complexity, our brain efficiently locates targets. Here, we propose that the brain combines multiple reference cues to form an internal reference frame that facilitates real-world visual search. Objects in natu…",
+      "subject": "immunology",
+      "title": "Multi-Platform Vaccine Comparison Establishes CPS-CRM197 as a Benchmark Protective Antigen for Inhalational Melioidosis",
+      "body": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among th…",
       "inst": [
         "harvard"
       ],
-      "doi": "10.1101/2025.04.14.648618",
-      "date": "2026-11-30"
+      "doi": "10.64898/2026.11.30.770262",
+      "date": "2026-12-01"
     }
   ]
 }
