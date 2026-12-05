@@ -1,186 +1,288 @@
 {
-  "generated_at": "2026-12-04T14:40:35.032120+00:00",
+  "generated_at": "2026-12-05T15:26:14.874046+00:00",
   "institutions": {
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
     },
     "karolinska": {
       "name": "Karolinska Institute, Stockholm",
       "lat": 59.35,
       "lon": 18.03
     },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
     "mit": {
       "name": "MIT",
       "lat": 42.36,
       "lon": -71.09
     },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "riken": {
+      "name": "RIKEN, Tokyo/Wako",
+      "lat": 35.78,
+      "lon": 139.6
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "embl": {
+      "name": "EMBL Heidelberg",
+      "lat": 49.42,
+      "lon": 8.62
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "physiology",
-      "title": "Deep coherent breathing selectively reorganizes cardiorespiratory dynamics during practice and reveals shared recovery with paced-breathing control",
-      "body": "Slow breathing is widely used to regulate stress and arousal, yet the research on its effects on heart-rate and heart-rate variability (HRV) remains limited by three ambiguities: passive controls obscure respiratory-frequency specificity, HRV during breathing is often conflated with post-practice recovery, and HRV metr…",
+      "subject": "neuroscience",
+      "title": "Advancing neuroprosthetic speech decoding from electrocorticographic recordings",
+      "body": "Speech neuroprostheses have the potential to restore naturalistic communication for individuals living with severe disabilities by decoding brain activity into speech or text. Despite the use of electrocorticographic (ECoG) recordings for initial proof-of-concept demonstrations, the upper bound on speech-neuroprostheti…",
       "inst": [
-        "mpi_generic"
+        "berkeley"
       ],
-      "doi": "10.64898/2026.11.30.770211",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770354",
+      "date": "2026-12-02"
     },
     {
       "id": 1,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Cortical folding alters scalp EEG spectra in the developing brain",
-      "body": "Scalp EEG spectra vary with age in preterm infants and are commonly interpreted as markers of neural maturation. Yet the cortex folds rapidly during the same period, potentially altering how neural activity appears at the scalp. We simulated propagating spontaneous activity on cortical templates at 28, 32, and 37 weeks…",
+      "title": "Investigating the role of acetylcholine in attention and perceptual decision-making using donepezil",
+      "body": "Acetylcholine plays an important role in attention and sensory processing, but the effects of enhancing cholinergic signalling on distinct attentional processes and perceptual decision-making remain unclear. Here, we investigated whether pharmacological cholinergic enhancement with donepezil influences attentional perf…",
       "inst": [
-        "tokyo"
+        "oxford"
       ],
-      "doi": "10.64898/2026.11.29.770083",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770346",
+      "date": "2026-12-02"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "genetics",
-      "title": "Quadruplex library construction enables accurate four-copy consensus sequencing",
-      "body": "Single-molecule sequencing platforms generate long reads at high throughput, but the accuracy of a single pass over a molecule is limited. On Oxford Nanopore Technologies (ONT) instruments, consensus approaches rely either on stochastic capture of both strands of a molecule (duplex sequencing) or on rolling-circle ampl…",
+      "subject": "molecular biology",
+      "title": "Screening development-altering candidate effectors from a plant-parasitic cyst nematode",
+      "body": "Upon infection, plant-parasitic nematodes secrete a mixture of proteins termed effectors from two sets of pharyngeal gland cells into host root tissue. This triggers dramatic changes in host biology, including immune suppression and the formation of a specialised, plant-derived feeding site from which the nematode acqu…",
       "inst": [
-        "mit"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.11.29.770069",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770189",
+      "date": "2026-12-02"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Updated GTEx resource expands the catalog of lncRNA QTLs across human tissues",
-      "body": "Maps of tissue-specific gene expression and regulation have transformed our understanding of human complex traits and disease, yet the functional landscape of long non-coding RNAs (lncRNAs), which dominate recent annotation expansions, remains largely unmapped. We present GTEx v11, which requantifies adult GTEx data wi…",
+      "subject": "cell biology",
+      "title": "Ubiquitination of non-muscle myosins restricts pre-ciliary vesicle transport to determine cilium size",
+      "body": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pr…",
       "inst": [
-        "stanford"
+        "embl"
       ],
-      "doi": "10.64898/2026.11.29.770051",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770122",
+      "date": "2026-12-02"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond",
-      "body": "Genetic ancestry estimation is widely used to characterize population structure, but growing sample sizes and genomic coverage make analyses computationally demanding. Here, we introduce fastmixture2, a scalable framework for unsupervised ancestry estimation on CPUs and GPUs. The method combines randomized singular val…",
+      "subject": "cell biology",
+      "title": "Cilia-mediated transport across scales in the mammalian brain: from basal bodies to cell geometry to streams",
+      "body": "The flow of cerebrospinal fluid (CSF) in the mammalian brain is driven by the coordinated beating of motile cilia on multiciliated ependymal cells lining the ventricular walls. In the two lateral ventricles of mice, ciliary beating direction correlates with translational and rotational polarity. Do similar correlations…",
       "inst": [
-        "copenhagen"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.11.30.770199",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770375",
+      "date": "2026-12-02"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "genetics",
-      "title": "Leaf ionomic data improve genomic prediction for soybean lines and their progeny under contrasting water conditions",
-      "body": "The ionome, which refers to the elemental composition of an organism, reflects the genetic background as well as environmental conditions and can serve as an indicator of plant physiological status. However, whether ionomic information can be used to improve genomic prediction remains unclear. In this study, we evaluat…",
+      "subject": "cell biology",
+      "title": "The Batten disease protein CLN7/MFSD8 is a lysosomal lysophosphatidylglycerol transporter for the BMP pathway",
+      "body": "Lipid recycling in the lysosome relies on bis(monoacylglycero)phosphate (BMP), a unique lysosomal lipid that is depleted in Batten disease and altered in several neurodegenerative disorders. The BMP precursor lysophosphatidylglycerol (LPG) is made in the endoplasmic reticulum by CLN8 and must then reach the lysosome, w…",
       "inst": [
-        "tokyo"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.29.770086",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.765113",
+      "date": "2026-12-02"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "biochemistry",
-      "title": "Photoreductive triggering of saccharide binding to a Lytic Polysaccharide Monooxygenase",
-      "body": "Cu(I) state-dependent saccharide binding of the model LsAA9A LPMO is visualized for the first time in crystallo, showing increasing occupancy of the saccharide as the Cu(II) is photoreduced to Cu(I) by the X-ray beam, while high occupancy is achieved at very low X-ray doses if a chemical reductant is added. The study i…",
+      "subject": "molecular biology",
+      "title": "A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet",
+      "body": "Pearl millet (Cenchrus americanus; syn. Pennisetum glaucum (L.) R. Br.) is a food and forage crop mainly cultivated in semi-arid regions. Flowering time is an important agronomic trait in pearl millet, but its genetic and molecular basis remains poorly understood. To identify genes associated with flowering time in pea…",
       "inst": [
-        "copenhagen"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.29.769958",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770135",
+      "date": "2026-12-02"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "Spatial mapping of colorectal cancer reveals conserved epithelial programs and immune niche architecture",
-      "body": "Inflammation-driven colorectal cancer (CRC) arises within a regenerating mucosal environment in which reactive, dysplastic, and malignant epithelial states can be transcriptionally intertwined. Accurate and unsupervised delineation of tumor regions is essential for defining tumor-associated cellular niches, however, ro…",
+      "subject": "cell biology",
+      "title": "Cryo-electron tomography reveals distinct binding geometries of axonemal dynein MTBDs on the native DMT B-tubule",
+      "body": "Axonemal dyneins drive ciliary and flagellar motility by generating forces through interactions with the B-tubules of neighboring doublet microtubules (DMTs). Although eight distinct types of axonemal dyneins play specialized roles in regulating ciliary beating, how their different microtubule-binding domains (MTBDs) i…",
       "inst": [
-        "karolinska"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.29.769901",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.11.30.770160",
+      "date": "2026-12-02"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "Multiomic Atlas of Pancreatic Solid Pseudopapillary Neoplasms Identifies Acinar Cells as a Potential Cell of Origin",
-      "body": "Purpose: Solid pseudopapillary neoplasms (SPNs) of the pancreas are rare tumors with limited treatment options whose underlying biology and developmental origins remain poorly understood. We sought to better understand the molecular mechanisms underlying SPN development and progression. Experimental Design: We performe…",
+      "subject": "biophysics",
+      "title": "Metastable Helices Balance Interactions and Fluidity in Biomolecular Condensates",
+      "body": "Biomolecular condensates play essential cellular roles but can also precede irreversible pathogenic aggregation. Their functions depend on a balance between interactions that stabilize condensates and mobility that maintains their fluidity and facilitates dissolution. However, the molecular mechanisms governing this ba…",
       "inst": [
-        "stanford"
+        "riken"
       ],
-      "doi": "10.64898/2026.11.28.769795",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.12.01.770446",
+      "date": "2026-12-02"
     },
     {
       "id": 9,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Opioidergic neurons modulate parental attentiveness in biparental poison frogs",
-      "body": "Biparental care requires coordinated efforts, yet how offspring signals and molecular processes in the parental brain interact to sustain this behavior remains unclear. Using the obligately biparental mimic poison frog (Ranitomeya imitator), we identify an offspring specific vibrational signal that, when reproduced wit…",
+      "title": "Acetylcholinesterase inhibition restores rhythmic motor circuit activity in animal models of KCNMA1-linked dyskinesia",
+      "body": "Dystonia and chorea are common movement disorders defined by sustained or transient involuntary muscle contractions, and in the case of dystonia, co-contractions of antagonistic muscle groups. These debilitating disorders have been associated with altered excitability and synaptic plasticity in cortical and subcortical…",
       "inst": [
-        "stanford"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.30.770081",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.12.01.770451",
+      "date": "2026-12-02"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "immunology",
-      "title": "Peanut-specific IgE epitopes and cooperativity drive mast cell degranulation potency",
-      "body": "Molecular understanding of factors contributing to IgE-dependent mast cell degranulation in peanut allergic patients is limited. IgE specific for 2S albumin peanut allergens, Ara h 2 and Ara h 6, is important for pathogenesis, but antibody titers do not predict clinical reactions. Using monoclonal antibodies from IgE-e…",
+      "subject": "neuroscience",
+      "title": "World-centered sound location tuning in auditory cortex is anchored to behaviourally relevant locations",
+      "body": "To build a stable auditory scene the brain must map the position of sounds in the world, both with respect to the listener and to the environment. Accordingly, while sound localisation cues are inherently egocentric, human and non-human listeners integrate self-motion signals into their auditory spatial representations…",
       "inst": [
-        "stanford"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.30.770275",
-      "date": "2026-12-01"
+      "doi": "10.64898/2025.11.29.691317",
+      "date": "2026-12-02"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "immunology",
-      "title": "Multi-Platform Vaccine Comparison Establishes CPS-CRM197 as a Benchmark Protective Antigen for Inhalational Melioidosis",
-      "body": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among th…",
+      "subject": "neuroscience",
+      "title": "Medial entorhinal-hippocampal pTau accumulation preferentially disrupts the temporoammonic pathway, reported by altered thetagamma oscillations and impaired path integration",
+      "body": "Hyperphosphorylated tau (pTau) accumulates in the entorhinal-hippocampal formation before neurofibrillary tangles form, one of the earliest pathological events in Alzheimer's disease and frontotemporal dementia. Path integration deficits, reflecting dysfunction of the medial entorhinal cortex (mEC) and hippocampus, are…",
       "inst": [
-        "harvard"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.30.770262",
-      "date": "2026-12-01"
+      "doi": "10.64898/2026.12.01.770518",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "cell biology",
+      "title": "CUSSCO: A clearing method optimised for large and complex organoids",
+      "body": "Organoids are powerful three-dimensional (3D) models of human tissue development, homeostasis, and disease. Advances in organoid engineering, including increased cellular diversity, spatial organisation, and long-term maturation, have yielded larger, more complex structures, routinely reaching several hundred micrometr…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.11.30.770157",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "cell biology",
+      "title": "TRIM25 exerts broad antiviral activity through diverse, virus-specific modes of RNA recognition",
+      "body": "TRIM25 is an interferon stimulated gene with antiviral activity, whose E3 ubiquitin ligase activity is triggered by RNA binding. However, how TRIM25 recognises diverse viral RNAs and how this recognition contributes to virus restriction remain poorly understood. Here, we investigated the importance of RNA binding to TR…",
+      "inst": [
+        "embl"
+      ],
+      "doi": "10.64898/2026.11.30.770107",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 14,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "CNATrace uncovers hidden karyotypic confounders in cell lines",
+      "body": "Copy-number alterations (CNAs) in cell lines are a well-known but systematically overlooked source of confounding variation. DNA-based sequencing assays that broadly sample the genome, such as ChIP-seq, ATAC-seq, and Hi-C, generate reads in proportion to the number of DNA copies present, encoding a copy number (CN) pro…",
+      "inst": [
+        "karolinska"
+      ],
+      "doi": "10.64898/2026.12.01.770423",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 15,
+      "cat": "science",
+      "subject": "pathology",
+      "title": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
+      "body": "Background: Lipopolysaccharide (LPS), or endotoxin, induces low grade systemic inflammation and is implicated in the pathogenesis of metabolic osteoarthritis (OA). How sustained endotoxin exposure propagates from circulation through immune organs to the knee, and whether this trajectory differs by sex, remains unclear.…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.01.770508",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 16,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "Probing for bioavailable nitrification inhibitors in rhizosphere soil using a bioluminescent Nitrosomonas europaea bioreporter",
+      "body": "Biological nitrification inhibition (BNI) is a nature-based solution for mitigating nitrogen losses and nitrous oxide emissions from agricultural soils. Recently, the BNI trait was introduced into modern wheat (Triticum aestivum L.) cultivars from the perennial grass Leymus racemosus, paving the way for breeding novel …",
+      "inst": [
+        "copenhagen"
+      ],
+      "doi": "10.64898/2026.12.01.770410",
+      "date": "2026-12-02"
+    },
+    {
+      "id": 17,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Propofol anesthesia reduces cortical communication complexity",
+      "body": "A prominent theory of how general anesthesia induces unconsciousness proposes that it disrupts normal cortical communication. However, most of the evidence thus far has come from studies of brain rhythm synchronization and comparisons of feedforward sensory signals at different levels of the cortical hierarchy. We dire…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.11.30.770399",
+      "date": "2026-12-02"
     }
   ]
 }
