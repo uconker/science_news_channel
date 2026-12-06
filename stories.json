@@ -1,288 +1,331 @@
 {
-  "generated_at": "2026-12-05T15:26:14.874046+00:00",
+  "generated_at": "2026-12-06T15:28:34.267221+00:00",
   "institutions": {
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
     },
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
     },
     "eth": {
       "name": "ETH Zurich",
       "lat": 47.38,
       "lon": 8.55
     },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
     },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
     },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
     "cambridge": {
       "name": "University of Cambridge",
       "lat": 52.2,
       "lon": 0.12
     },
-    "riken": {
-      "name": "RIKEN, Tokyo/Wako",
-      "lat": 35.78,
-      "lon": 139.6
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
     },
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
     },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
+    "sanger": {
+      "name": "Wellcome Sanger Institute, Hinxton",
+      "lat": 52.08,
+      "lon": 0.19
     },
-    "embl": {
-      "name": "EMBL Heidelberg",
-      "lat": 49.42,
-      "lon": 8.62
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Advancing neuroprosthetic speech decoding from electrocorticographic recordings",
-      "body": "Speech neuroprostheses have the potential to restore naturalistic communication for individuals living with severe disabilities by decoding brain activity into speech or text. Despite the use of electrocorticographic (ECoG) recordings for initial proof-of-concept demonstrations, the upper bound on speech-neuroprostheti…",
+      "subject": "plant biology",
+      "title": "Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multi-year isotope data",
+      "body": "- Norway spruce (Picea abies) dominates many European mountain forests, yet their seasonal water uptake strategies in high-elevation mono-specific natural stands remain poorly understood. We quantified contributions of shallow (0-10 cm) and deep (50-70 cm) soil layers to tree water uptake over three consecutive growing…",
       "inst": [
-        "berkeley"
+        "eth"
       ],
-      "doi": "10.64898/2026.11.30.770354",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.03.10.710581",
+      "date": "2026-12-03"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Investigating the role of acetylcholine in attention and perceptual decision-making using donepezil",
-      "body": "Acetylcholine plays an important role in attention and sensory processing, but the effects of enhancing cholinergic signalling on distinct attentional processes and perceptual decision-making remain unclear. Here, we investigated whether pharmacological cholinergic enhancement with donepezil influences attentional perf…",
+      "subject": "cell biology",
+      "title": "Tabula Sapiens reveals the non-coding RNA landscape across 22 human organs and tissues",
+      "body": "The biological significance of non-coding RNAs has been increasingly appreciated as their roles in various cellular processes are uncovered. However, single-cell transcriptomic profiling of human samples has focused primarily on protein-coding genes by targeting polyadenylated RNA transcripts, leaving the expression pa…",
       "inst": [
-        "oxford"
+        "stanford"
       ],
-      "doi": "10.64898/2026.11.30.770346",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.03.23.713770",
+      "date": "2026-12-03"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "Screening development-altering candidate effectors from a plant-parasitic cyst nematode",
-      "body": "Upon infection, plant-parasitic nematodes secrete a mixture of proteins termed effectors from two sets of pharyngeal gland cells into host root tissue. This triggers dramatic changes in host biology, including immune suppression and the formation of a specialised, plant-derived feeding site from which the nematode acqu…",
+      "subject": "microbiology",
+      "title": "Machine learning enables early detection of resistance plasmids from routine MALDI-TOF spectra",
+      "body": "Carbapenemase-producing bacteria cause difficult-to-treat infections. However, OXA-48, the dominant carbapenemase in parts of Europe, North Africa and the Middle East, often causes only subtle resistance potentially resulting in delayed detection. Its spread is driven mainly by a single, highly conserved plasmid, pOXA-…",
       "inst": [
-        "cambridge"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.11.30.770189",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.07.12.738056",
+      "date": "2026-12-03"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Ubiquitination of non-muscle myosins restricts pre-ciliary vesicle transport to determine cilium size",
-      "body": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pr…",
+      "subject": "genomics",
+      "title": "A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage",
+      "body": "Vibrio cholerae was responsible for 1.9 million cholera cases and >17,300 deaths in 2023-2025. Genomic surveillance has revealed that major outbreaks since 1961 are linked to a V. cholerae lineage called 7th Pandemic El Tor (7PET), highlighted as high-risk by the WHO Global Task Force on Cholera Control. Tracking this …",
       "inst": [
-        "embl"
+        "sanger"
       ],
-      "doi": "10.64898/2026.11.30.770122",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770752",
+      "date": "2026-12-03"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Cilia-mediated transport across scales in the mammalian brain: from basal bodies to cell geometry to streams",
-      "body": "The flow of cerebrospinal fluid (CSF) in the mammalian brain is driven by the coordinated beating of motile cilia on multiciliated ependymal cells lining the ventricular walls. In the two lateral ventricles of mice, ciliary beating direction correlates with translational and rotational polarity. Do similar correlations…",
+      "subject": "immunology",
+      "title": "Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and humoral immunity in mice.",
+      "body": "Background: The protective immunity elicited by current seasonal influenza vaccines is directed principally against haemagglutinin, which undergoes frequent antigenic drift and necessitates annual review of vaccine composition. Adenoviral-vectored vaccines encoding neuraminidase and the conserved nucleoprotein (NP) and…",
       "inst": [
-        "mpi_generic"
+        "oxford"
       ],
-      "doi": "10.64898/2026.11.30.770375",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.11.27.769651",
+      "date": "2026-12-03"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "The Batten disease protein CLN7/MFSD8 is a lysosomal lysophosphatidylglycerol transporter for the BMP pathway",
-      "body": "Lipid recycling in the lysosome relies on bis(monoacylglycero)phosphate (BMP), a unique lysosomal lipid that is depleted in Batten disease and altered in several neurodegenerative disorders. The BMP precursor lysophosphatidylglycerol (LPG) is made in the endoplasmic reticulum by CLN8 and must then reach the lysosome, w…",
+      "subject": "microbiology",
+      "title": "A chemical transcriptomic atlas reveals microbiome-derived small molecules as modulators of host stress responses",
+      "body": "Small molecules derived from gut bacteria collectively mediate many effects of the microbiome on human health, but the specific biological roles of most such molecules remain unknown. Here, we develop a high-throughput chemical transcriptomics pipeline and record transcriptional responses to a curated library of ~380 m…",
       "inst": [
-        "stanford"
+        "harvard"
       ],
-      "doi": "10.64898/2026.11.30.765113",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770897",
+      "date": "2026-12-03"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "A class I KNOTTED1-like homeobox gene PgKN1A is a candidate for a gene regulating flowering time in pearl millet",
-      "body": "Pearl millet (Cenchrus americanus; syn. Pennisetum glaucum (L.) R. Br.) is a food and forage crop mainly cultivated in semi-arid regions. Flowering time is an important agronomic trait in pearl millet, but its genetic and molecular basis remains poorly understood. To identify genes associated with flowering time in pea…",
+      "subject": "microbiology",
+      "title": "First evidence of Rickettsia aeschlimannii in exotic Hyalomma rufipes ticks in Denmark",
+      "body": "Hyalomma ticks, naturally distributed in parts of Asia, Africa, and southern Europe, have been detected in Northern Europe for decades as immature stages on migratory birds. Recently, however, adults have occasionally been reported in Northern countries, raising concerns about local moulting due to warming climatic con…",
       "inst": [
-        "tokyo"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.11.30.770135",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770786",
+      "date": "2026-12-03"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Cryo-electron tomography reveals distinct binding geometries of axonemal dynein MTBDs on the native DMT B-tubule",
-      "body": "Axonemal dyneins drive ciliary and flagellar motility by generating forces through interactions with the B-tubules of neighboring doublet microtubules (DMTs). Although eight distinct types of axonemal dyneins play specialized roles in regulating ciliary beating, how their different microtubule-binding domains (MTBDs) i…",
+      "subject": "bioinformatics",
+      "title": "Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM",
+      "body": "Automated mitochondrial segmentation in volume electron microscopy (EM) remains difficult for rare imaging conditions. We evaluated three existing tools, MitoNet, microSAM, and SynapseNet, on neuropathological focused ion beam scanning electron microscopy (FIB-SEM) data, and on electron tomograms of diverse synapse typ…",
       "inst": [
-        "tokyo"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.11.30.770160",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.11.27.769664",
+      "date": "2026-12-03"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "Metastable Helices Balance Interactions and Fluidity in Biomolecular Condensates",
-      "body": "Biomolecular condensates play essential cellular roles but can also precede irreversible pathogenic aggregation. Their functions depend on a balance between interactions that stabilize condensates and mobility that maintains their fluidity and facilitates dissolution. However, the molecular mechanisms governing this ba…",
+      "subject": "neuroscience",
+      "title": "Searching across working memory and perception",
+      "body": "Searching for objects of interest is an essential and pervasive activity in adaptive cognition. In everyday situations, we often search for relevant content in our surroundings and in mind at the same time, yet most experimental tasks consider search behavior in perception or in working memory separately. To address th…",
       "inst": [
-        "riken"
+        "oxford"
       ],
-      "doi": "10.64898/2026.12.01.770446",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.09.15.751716",
+      "date": "2026-12-03"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Acetylcholinesterase inhibition restores rhythmic motor circuit activity in animal models of KCNMA1-linked dyskinesia",
-      "body": "Dystonia and chorea are common movement disorders defined by sustained or transient involuntary muscle contractions, and in the case of dystonia, co-contractions of antagonistic muscle groups. These debilitating disorders have been associated with altered excitability and synaptic plasticity in cortical and subcortical…",
+      "subject": "plant biology",
+      "title": "Cyclic electron transport via NADH dehydrogenase-like complex supports photosynthetic acclimation and plant growth under natural light dynamics in Arabidopsis",
+      "body": "Cyclic electron transport (CET) around photosystem I (PSI) contributes to photosynthetic regulation and photoprotection. However, the physiological importance of NADH dehydrogenase-like (NDH)-dependent CET in Arabidopsis thaliana has generally been considered limited because NDH-deficient mutants exhibit relatively mil…",
       "inst": [
-        "ucl"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.12.01.770451",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.11.26.769350",
+      "date": "2026-12-03"
     },
     {
       "id": 10,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "World-centered sound location tuning in auditory cortex is anchored to behaviourally relevant locations",
-      "body": "To build a stable auditory scene the brain must map the position of sounds in the world, both with respect to the listener and to the environment. Accordingly, while sound localisation cues are inherently egocentric, human and non-human listeners integrate self-motion signals into their auditory spatial representations…",
+      "title": "AIs sycophantic tone makes users feel smarter without becoming smarter",
+      "body": "Humans now have easy access to near-limitless knowledge via conversational Large Language Models (LLMs). Yet, as LLMs become leading instructional tools several concerns have been raised. A significant one is their sycophantic tone. LLMs are trained to be polite, flatter and avoid confrontation; this communication styl…",
       "inst": [
         "ucl"
       ],
-      "doi": "10.64898/2025.11.29.691317",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770750",
+      "date": "2026-12-03"
     },
     {
       "id": 11,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Medial entorhinal-hippocampal pTau accumulation preferentially disrupts the temporoammonic pathway, reported by altered thetagamma oscillations and impaired path integration",
-      "body": "Hyperphosphorylated tau (pTau) accumulates in the entorhinal-hippocampal formation before neurofibrillary tangles form, one of the earliest pathological events in Alzheimer's disease and frontotemporal dementia. Path integration deficits, reflecting dysfunction of the medial entorhinal cortex (mEC) and hippocampus, are…",
+      "title": "Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses",
+      "body": "Source reconstruction of magnetoencephalography (MEG) and electroencephalography (EEG) data using unconstrained or data-driven source orientations can leave reconstructed dipole or parcel time courses with an arbitrary sign. Because each session is typically source reconstructed independently, this sign can differ acro…",
       "inst": [
-        "ucl"
+        "oxford"
       ],
-      "doi": "10.64898/2026.12.01.770518",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.769701",
+      "date": "2026-12-03"
     },
     {
       "id": 12,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "CUSSCO: A clearing method optimised for large and complex organoids",
-      "body": "Organoids are powerful three-dimensional (3D) models of human tissue development, homeostasis, and disease. Advances in organoid engineering, including increased cellular diversity, spatial organisation, and long-term maturation, have yielded larger, more complex structures, routinely reaching several hundred micrometr…",
+      "subject": "microbiology",
+      "title": "Host sensing of microbial nutrient consumption couples epithelial differentiation to type 2 immunity",
+      "body": "Host responses to microbes at mucosal surfaces are commonly understood through ligand recognition or damage sensing paradigms. Whether mammalian hosts can also detect microbial nutrient consumption, in which microbial enzymatic activity alters the local metabolic environment, remains poorly understood. Here, we show th…",
       "inst": [
-        "oxford"
+        "harvard"
       ],
-      "doi": "10.64898/2026.11.30.770157",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770566",
+      "date": "2026-12-03"
     },
     {
       "id": 13,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "TRIM25 exerts broad antiviral activity through diverse, virus-specific modes of RNA recognition",
-      "body": "TRIM25 is an interferon stimulated gene with antiviral activity, whose E3 ubiquitin ligase activity is triggered by RNA binding. However, how TRIM25 recognises diverse viral RNAs and how this recognition contributes to virus restriction remain poorly understood. Here, we investigated the importance of RNA binding to TR…",
+      "subject": "ecology",
+      "title": "Fine-scale light distribution shapes temperate forest regeneration composition and structure: insights from terrestrial laser scanning and 3D radiative transfer modelling",
+      "body": "1. Tree regeneration is a poorly understood bottleneck in forest dynamics, and light is one of its main limiting resources under closed canopies. Light quantity should determine the extent of regeneration, whereas horizontal and vertical heterogeneity in light should shape its composition and three-dimensional structur…",
       "inst": [
-        "embl"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.11.30.770107",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.01.769743",
+      "date": "2026-12-03"
     },
     {
       "id": 14,
       "cat": "science",
-      "subject": "genomics",
-      "title": "CNATrace uncovers hidden karyotypic confounders in cell lines",
-      "body": "Copy-number alterations (CNAs) in cell lines are a well-known but systematically overlooked source of confounding variation. DNA-based sequencing assays that broadly sample the genome, such as ChIP-seq, ATAC-seq, and Hi-C, generate reads in proportion to the number of DNA copies present, encoding a copy number (CN) pro…",
+      "subject": "genetics",
+      "title": "Replisome-dependent co-regulation of genes and transposable elements in animals",
+      "body": "Replisome components are crucial for recycling parental histones and the maintenance of histone modifications through the cell cycle. How multicellular organisms respond to replisome perturbation at the phenotypic and molecular levels remains to be answered. We show that Caenorhabditis elegans replisome-histone binding…",
       "inst": [
-        "karolinska"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.01.770423",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.11.25.769237",
+      "date": "2026-12-03"
     },
     {
       "id": 15,
       "cat": "science",
-      "subject": "pathology",
-      "title": "Sustained Systemic LPS Exposure Induces Sex-Divergent Immune Responses but Not Knee Joint Degeneration",
-      "body": "Background: Lipopolysaccharide (LPS), or endotoxin, induces low grade systemic inflammation and is implicated in the pathogenesis of metabolic osteoarthritis (OA). How sustained endotoxin exposure propagates from circulation through immune organs to the knee, and whether this trajectory differs by sex, remains unclear.…",
+      "subject": "genomics",
+      "title": "Population-Scale Single-Cell-Guided Reconstruction Reveals Cell-Specific Gene Expression Signatures of Cigarette Smoking",
+      "body": "Cigarette smoking induces widespread molecular perturbations, yet its cell-specific effects remain poorly characterized. We leveraged single-cell-guided deconvolution of blood RNA sequencing to reconstruct expression profiles and identify cell-specific smoking-associated signatures in Framingham Heart Study participant…",
       "inst": [
-        "eth"
+        "nih"
       ],
-      "doi": "10.64898/2026.12.01.770508",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.02.770931",
+      "date": "2026-12-03"
     },
     {
       "id": 16,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "Probing for bioavailable nitrification inhibitors in rhizosphere soil using a bioluminescent Nitrosomonas europaea bioreporter",
-      "body": "Biological nitrification inhibition (BNI) is a nature-based solution for mitigating nitrogen losses and nitrous oxide emissions from agricultural soils. Recently, the BNI trait was introduced into modern wheat (Triticum aestivum L.) cultivars from the perennial grass Leymus racemosus, paving the way for breeding novel …",
+      "subject": "bioengineering",
+      "title": "Programmable STEER particles co-deliver Cas9 RNPs and HDR templates for targeted gene knock-in in primary human cells",
+      "body": "Efficient and practical methods are required for targeted gene insertion and stable expression of large payloads in primary human cells. Here we describe STEER (single-vehicle transfer of the editor, episomal template and repair-pathway modulator) particles co-deliver Cas9 ribonucleoproteins (RNPs), homology-directed r…",
       "inst": [
-        "copenhagen"
+        "karolinska"
       ],
-      "doi": "10.64898/2026.12.01.770410",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.01.770437",
+      "date": "2026-12-03"
     },
     {
       "id": 17,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Propofol anesthesia reduces cortical communication complexity",
-      "body": "A prominent theory of how general anesthesia induces unconsciousness proposes that it disrupts normal cortical communication. However, most of the evidence thus far has come from studies of brain rhythm synchronization and comparisons of feedforward sensory signals at different levels of the cortical hierarchy. We dire…",
+      "subject": "cancer biology",
+      "title": "Mitochondrial respiration constrains MYC-driven mammary tumourigenesis",
+      "body": "Previous work has shown that mitochondrial respiration promotes tumour cell proliferation by oxidising NADH to regenerate NAD+ and enable biosynthesis1-3. Yet not all tumours sustain high expression of oxidative phosphorylation (OXPHOS) genes as they evolve. Here we show that respiration itself can limit tumour formati…",
       "inst": [
-        "mit"
+        "ucl"
       ],
-      "doi": "10.64898/2026.11.30.770399",
-      "date": "2026-12-02"
+      "doi": "10.64898/2026.12.01.770046",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 18,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "MYC-PPRC1 axis drives ribosome biogenesis and cancer",
+      "body": "MYC orchestrates diverse cellular pathways to drive malignant proliferation in more than 70% of all cancers. To identify MYC target genes critical for cancer development we systematically mutated their MYC-binding sites (E-boxes) across species. Here we show that disruption of E-boxes in Drosophila melanogaster gene Sp…",
+      "inst": [
+        "sanger"
+      ],
+      "doi": "10.64898/2026.12.01.770473",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 19,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Ageing preserves low-dimensional brain organisation while reshaping its dynamics during auditory recognition",
+      "body": "Ageing alters brain function, but how it reshapes the organisation of whole-brain activity during cognition remains unclear. Here, magnetoencephalography (MEG) is used to examine how age relates to neural activity patterns during auditory recognition and omission processing. MEG data from 84 younger and older adults ar…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.12.02.770832",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 20,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "High Performance Calcium Biosensors with Reduced Size, Ligand Stoichiometry and Protein Binding",
+      "body": "Genetically encoded calcium indicators (GECIs) have been continuously improved in terms of signal strength and kinetics, but other fundamental parameters need to follow. Here we present GreenTs, sensors that were engineered by inserting a short calcium binding domain from Troponin C into a bright fluorescent protein ba…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.02.770795",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 21,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Predicting T Cell Function Beyond the Transcriptome",
+      "body": "Engineering cells for therapeutic applications requires predicting how genetic perturbations alter cellular function, such as cell proliferation, persistence and protein secretion. However, existing predictive cell models primarily focus on transcriptional responses, leaving functional outcomes largely unexplored. Here…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.02.770971",
+      "date": "2026-12-03"
     }
   ]
 }
