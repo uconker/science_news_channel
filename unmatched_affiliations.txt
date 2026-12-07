@@ -523,6 +523,7 @@
 1 University of Delaware;
 1 University of Eastern Finland;
 1 University of Edinburgh;
+1 University of Exeter, Penryn, UK.;
 1 University of Exeter;
 1 University of Galway;
 1 University of Georgia;
@@ -1084,6 +1085,7 @@
 2 Centro de Investigaciones en Quimica Biologica de Cordoba (CIQUIBIC-CONICET) UNC;
 2 Chair of Translational Cancer Research and Institute of Experimental Cancer Therapy, Klinikum rechts der Isar, School of Medicine, Technical University of Munich, Germany;
 2 Charles Darwin Foundation: Fundacion Charles Darwin;
+2 Chief Scientist's Group, Environment Agency, Bristol, UK.;
 2 Christian-Doppler University Hospital Salzburg;
 2 Claude Bernard University Lyon 1;
 2 Cleveland Clinic Florida Research and Innovation Center
@@ -2245,6 +2247,7 @@
 3 University Medical Center Freiburg;
 3 University Ss Cyril and Methodius, Faculty of Computer Science and Engineering;
 3 University of Alabama;
+3 University of Bath
 3 University of Califonia - Riverside
 3 University of California Berkeley;
 3 University of California Davis
@@ -3647,6 +3650,7 @@
 9UK DRI, Care Research & Technology at Imperial College London and University of Surrey, UK
 9University Teaching Hospitals Neurology Research Office, Lusaka, Zambia
 9ⁱHospital Moinhos de Vento, Porto Alegre, Brazil
+A-Alpha Bio, Inc.
 A. N. Belozersky Research Institute, Lomonosov Moscow State University
 A.I. Virtanen Institute for Molecular Sciences, University of Eastern Finland
 A.I. Virtanen Institute for Molecular Sciences, University of Eastern Finland, Kuopio
@@ -4359,6 +4363,7 @@ Chinese Academy of Medical Sciences and Peking Union Medical College
 Chinese Academy of Science
 Chinese Academy of Sciences
 Chinese Academy of Sciences Shenzhen Institutes of Advanced Technology
+Chinese Academy of Tropical Agricultural Sciences
 Chinese Center for Disease Control and Prevention
 Chinese Institute for Brain Research, Beijing, China
 Chinese Institute for Brain Science, Beijing
@@ -4584,6 +4589,7 @@ Department of Biochemistry, University of Utah, Salt Lake City, UT 84112-5650, U
 Department of Biochemistry, University of Washington, Seattle, WA, USA; Institute for Protein Design, University of Washington, Seattle, WA, USA; Howard Hughes
 Department of Bioengineering and Therapeutic Sciences, University of California San Francisco, San Francisco, CA 94158, USA
 Department of Bioengineering, Imperial College London
+Department of Bioengineering, Institut Quimic de Sarria (IQS), Universitat Ramon Llull (URL), Barcelona, Spain
 Department of Bioengineering, Phil and Penny Knight Campus for Accelerating Scientific Impact, University of Oregon, Eugene, Oregon, USA; Department of Chemistr
 Department of Bioengineering, Rice University
 Department of Bioengineering, University of Pennsylvania, Philadelphia, Pennsylvania, USA; Department of Pathology and Laboratory Medicine, University of Pennsy
@@ -4605,6 +4611,7 @@ Department of Biology & Marine Biology, University of North Carolina Wilmington,
 Department of Biology and Biotechnology "L. Spallanzani", University of Pavia, Pavia, Italy
 Department of Biology and Ecology, Faculty of Science, University of Ostrava
 Department of Biology, Brigham Young University, Provo, UT, 84061, USA
+Department of Biology, Colorado State University, Fort Collins, CO, USA
 Department of Biology, Faculty of Life Sciences, Humboldt University, Berlin, Germany
 Department of Biology, Faculty of Medicine, University of Thessaly, Biopolis, 41500 Larissa, Greece
 Department of Biology, Faculty of Science, Kyushu University
@@ -4873,6 +4880,7 @@ Department of Medicine, Division of Infectious Diseases and Immunology, NYU Gros
 Department of Medicine, Division of Infectious Diseases, University of Pittsburgh
 Department of Medicine, Division of Pulmonary and Critical Care Medicine, Massachusetts General Hospital, Boston, MA, USA
 Department of Medicine, Division of Pulmonary, Allergy and Critical Care, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, PA 19104,
+Department of Medicine, School of Clinical Sciences, Monash University; Clayton, VIC 3168, Australia; Centre for Cancer Research, Hudson Institute of Medical Re
 Department of Medicine, University Medical Center Hamburg-Eppendorf (UKE), Hamburg, Germany; Hamburg Center for Translational Immunology (HCTI) and Center for B
 Department of Medicine, University of California, San Francisco, San Francisco, CA, USA
 Department of Microbiology and Immunology, SUNY Upstate Medical University, Syracuse
@@ -5728,6 +5736,7 @@ Huazhong University of Science and Technology
 Hubei University
 Hubei University of Medicine
 Hubrecht Institute KNAW, Oncode Institute, and University Medical Center Utrecht. 3584 CX Utrecht, The Netherlands
+Hubrecht Institute, KNAW, Oncode Institute, and University Medical Center Utrecht; 3584 CT Utrecht, The Netherlands, 2Department of Bionanoscience, Kavli Instit
 Hubrecht Institute, Royal Netherlands Academy of Arts and Sciences (KNAW), Uppsalalaan 8, 3584CT Utrecht, the Netherlands
 Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, USA
 Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, USA; Department of Molecular and Human Genetics, Baylor College of Medicine, TX, USA; D
@@ -6139,6 +6148,7 @@ Institute of Botany and Landscape Ecology, University of Greifswald, Soldmannstr
 Institute of Botany of the Czech Academy of Sciences
 Institute of Botany, Chinese Academy of Sciences
 Institute of Botany, Czech Academy of Sciences
+Institute of Botany, Heinrich Heine University
 Institute of Cancer Research
 Institute of Cell Biology, University of Muenster, Germany
 Institute of Chemical Biology and Fundamental Medicine, SB RAS, Novosibirsk, Russia
@@ -6219,6 +6229,7 @@ Institute of Molecular Biology gGmbH (IMB)
 Institute of Molecular Biology, Academia Sinica
 Institute of Molecular Biology, Bulgarian Academy of Sciences, Acad. G. Bonchev Str. Bl.21, 1113 Sofia, Bulgaria
 Institute of Molecular Biology, National Academy of Science of the Republic of Armenia, Yerevan, 0014, Armenia
+Institute of Molecular Biotechnology of the Austrian Academy of Sciences (IMBA), Vienna BioCenter (VBC), Dr. Bohr-Gasse 3, 1030 Vienna, Austria
 Institute of Molecular Biotechnology, Vienna (IMBA)
 Institute of Molecular Genetics and Genetic Engineering, University of Belgrade
 Institute of Molecular Life Sciences, Research Centre for Natural Sciences
@@ -6614,6 +6625,7 @@ Laboratorio de Genomica Ambiental, Departamento de Biologia Celular, Facultad de
 Laboratorio de Memoria y Cognicion Molecular, Instituto de Neurociencia Cognitiva y Traslacional, Consejo Nacional de Investigaciones Cientificas y Tecnicas(CON
 Laboratory Corporation of America Holdings
 Laboratory for Advanced Genome Editing Technologies, Department CIBIO, University of Trento (Italy)
+Laboratory for Chemistry and Life Science, Institute of Integrated Research, Institute of Science Tokyo
 Laboratory for Environmental Biotechnology, Ecole Polytechnique Federale de Lausanne (EPFL)
 Laboratory for Functional Epigenetics, Department of Human Genetics, KU Leuven, Leuven, Belgium; Leuven Cancer Institute, KU Leuven, Leuven, Belgium; KU Leuven
 Laboratory for MEMS Applications, IMTEK - Department of Microsystems Engineering, University of Freiburg
@@ -6623,6 +6635,7 @@ Laboratory of Anatomy and Neuroscience, Department of Biomedical Sciences, Insti
 Laboratory of Animal Regeneration Systemology, Department of Life Sciences, School of Agriculture, Meiji University
 Laboratory of Biochemistry, Wageningen University & Research
 Laboratory of Biology and Modeling of the Cell, Ecole Normale Supérieure de Lyon, CNRS, Université Claude Bernard Lyon, Université de Lyon, France
+Laboratory of Cell & Developmental Biology, Wageningen University, 6708 PB Wageningen, The Netherlands
 Laboratory of Cellular and Structural Biology, The Rockefeller University, New York, NY, USA; Department of Biochemistry and Molecular Biology, University of Ne
 Laboratory of Dendritic Cell Biology, Division of Innate Immunity, Department of Medicine, University of Massachusetts Chan Medical School, Worcester, MA, 01545
 Laboratory of Developmental Biology, Disease Networks Research Unit, Faculty of Biochemistry and Molecular Medicine, University of Oulu, Oulu, Finland. Kvantum
@@ -6770,6 +6783,7 @@ MRC Laboratory of Molecular Biology, Cambridge Biomedical Campus, Cambridge CB2 
 MRC Laboratory of Molecular Biology, Cambridge CB2 0QH, United Kingdom
 MRC Laboratory of Molecular Biology, Cambridge, United Kingdom
 MRC Protein Phosphorylation and Ubiquitylation Unit, Faculty of Life Sciences, University of Dundee, Dundee, DD1 5EH, UK
+MRC Unit The Gambia at the London School of Hygiene & Tropical Medicine
 MRC-LMB
 MS Ramaiah University of Applied Sciences
 MSKCC
@@ -6813,6 +6827,7 @@ Marshall University
 Martin Luther University Halle-Wittenberg
 Martin-Luther-University Halle-Wittenberg
 Masaryk University
+Maseno University School of Biological and Physical Science
 Mashhad University of Medical Sciences
 Mass Eye and Ear
 Mass General Brigham
@@ -7621,6 +7636,7 @@ School of Biosciences and Bioengineering, Indian Institute of Technology Mandi, 
 School of Biosciences, Faculty of Health and Medical Sciences, University of Surrey
 School of Biosciences, University of Birmingham, UK. B15 2TT
 School of Biotechnology and Biomolecular Sciences, University of New South Wales (UNSW Sydney), Kensington, NSW, 2052, Australia
+School of Biotechnology, Jiangnan University, Wuxi, 214122, China
 School of Cancer Medicine, La Trobe University, Bundoora Vic 3086, Australia; Olivia Newton-John Cancer Research Institute, Heidelberg Vic 3084, Australia
 School of Chemical & Bioprocess Engineering, University College Dublin
 School of Chemical, Materials and Biological Engineering, University of Sheffield
@@ -7640,6 +7656,7 @@ School of Engineering, Westlake University
 School of Engineering, Westlake University, Hangzhou, China
 School of Environment and Life Sciences, University of Portsmouth, Portsmouth, United Kingdom.
 School of Environment, University of Queensland
+School of Future Technology, South China University of Technology, Guangzhou, China
 School of Future Technology, South China University of Technology, Guangzhou, China; School of Computer Science and Engineering, South China University of Techn
 School of GeoSciences, University of Edinburgh, Edinburgh, UK
 School of Health Polytechnic University of Porto
@@ -7808,6 +7825,7 @@ Societe d'Etudes Ornithologiques de la Reunion
 Society for the Protection of Underground Networks
 Sojo University
 Soka University of America
+Soka University, Tokyo, Japan
 Solomon H. Snyder Department of Neuroscience, Johns Hopkins University School of Medicine, Baltimore, MD 21205, USA
 Songjiang Research Institute, Shanghai Jiao Tong University School of Medicine
 Soochow University
@@ -8097,6 +8115,7 @@ The Roslin Institute and Royal (Dick) School of Veterinary Studies, University o
 The Roslin Institute and Royal (Dick) School of Veterinary Studies, University of Edinburgh, Easter Bush Campus, Midlothian, EH25 9RG, UK
 The Russell H. Morgan Department of Radiology and Radiological Science, Johns Hopkins University School of Medicine, Baltimore, MD, USA
 The Sainsbury Laboratory
+The Sainsbury Laboratory, University of East Anglia, Norwich Research Park, Norwich, NR4 7UH, UK
 The Salk Institute for Biological Studies
 The Sargent Centre for Process Systems Engineering, Department of Chemical Engineering, Imperial College London, United Kingdom
 The School of Plant Sciences and Food Security, Tel Aviv University
@@ -8213,6 +8232,7 @@ Toulouse University
 Toulouse University, CNRS, Center for integrative biology (CBI)
 Tour du Valat, Research Institute for the conservation of Mediterranean Wetlands, Le Sambuc, 13200, Arles, France
 Toyohashi University of Technology
+Translational Bioinformatics, Institute of Health at Charite Berlin
 Translational Cell & Tissue Research, Department of Imaging & Pathology, KU Leuven, Leuven, Belgium.; KU Leuven Institute for Single Cell Omics (LISCO), KU Leuv
 Translational Chinese Medicine Key Laboratory of Sichuan Province, Sichuan Academy of Chinese Medicine Sciences
 Translational Genomics Research Institute
@@ -8629,6 +8649,7 @@ University of Aberdeen
 University of Adelaide
 University of Agriculture in Krakow
 University of Akureyri
+University of Alabama
 University of Alabama at Birmingham
 University of Alabama at Birmingham, Birmingham, AL
 University of Alberta
@@ -8683,6 +8704,7 @@ University of California Berkeley
 University of California Davis
 University of California Davis School of Medicine
 University of California Irvine
+University of California Irvine School of Medicine
 University of California Los Angeles
 University of California Los Angeles, Los Angeles
 University of California Merced
@@ -8704,6 +8726,7 @@ University of California, Los Angeles
 University of California, Merced
 University of California, Riverside
 University of California, San Diego
+University of California, San Diego, La Jolla, CA, USA
 University of California, San Diego; Innovative Genomics Institute
 University of California, San Francisco
 University of California, San Francisco, San Francisco, CA
@@ -9130,6 +9153,7 @@ University of Valencia
 University of Vermont
 University of Vermont Larner College of Medicine
 University of Verona
+University of Veterinary Medicine Hannover
 University of Veterinary Medicine Vienna
 University of Victoria
 University of Vienna
@@ -9517,6 +9541,7 @@ lnfection Immunology, Research Centre Borstel, Germany
 mhaliski@uw.edu
 nstitute of Biophysics, Chinese Academy of Sciences
 old dominion university
+penn state
 politecnico di milano
 shantou university
 sinc(i), UNL-CONICET
