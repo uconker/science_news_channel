@@ -1,70 +1,174 @@
 {
-  "generated_at": "2026-12-07T18:54:56.972003+00:00",
+  "generated_at": "2026-12-08T17:58:09.902050+00:00",
   "institutions": {
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
     },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
     },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "immunology",
-      "title": "CD19-CAR T-cell therapy resets the EBV+ autoreactive B cell repertoire in autoimmune disease",
-      "body": "Epstein-Barr virus (EBV) reprograms autoreactive B cells into activated antigen-presenting cells that drive pathogenic T- and B-cell responses in autoimmune disease. Whether eliminating these cells contributes to durable remission after CD19 chimeric antigen receptor (CAR) T-cell therapy is unknown. Here, using EBV B-c…",
+      "subject": "animal behavior and cognition",
+      "title": "Information about food context is encoded in marmoset phee calls independently of emotional arousal and valence",
+      "body": "Animal vocalisations can convey information about external events, but whether this goes beyond reflecting the emotional state elicited by these events is debated. To explore this, we studied the acoustic structure of common marmoset (Callithrix jacchus) phee (long-distance contact) and ek (alert/mobbing) calls produce…",
       "inst": [
-        "stanford"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.10.24.761515",
-      "date": "2026-12-04"
+      "doi": "10.64898/2026.07.09.737477",
+      "date": "2026-12-07"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome",
-      "body": "Codon decoding is a strictly defined process in translation to decode mRNA information with adaptor tRNAs in the ribosome. However, in the strict process, wobble base pairs entail a degree of ambiguity. To clarify the wobble usage regarding to inosine at position 34 of tRNAs, first base of anticodons, extent of inosine…",
+      "subject": "developmental biology",
+      "title": "Crystallization of magnesium calcite otoconia in the inner ear of the developing quail",
+      "body": "Otolith organs are specialized structures of the vertebrate inner ear involved in sensing gravity and linear acceleration. Mammals possess two otolithic organs, the utricle and the saccule, whereas birds and other non-mammalian vertebrates also retain a third one, the lagena, whose development remains poorly understood…",
       "inst": [
-        "tokyo"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.01.770650",
-      "date": "2026-12-04"
+      "doi": "10.64898/2026.08.10.743921",
+      "date": "2026-12-07"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "plant biology",
-      "title": "Embryogenic callus induction and shoot regeneration in two cultivars of pearl millet",
-      "body": "Embryogenic callus induction and shoot regeneration are essential steps in developing callus-based plant transformation methods. In pearl millet (Cenchrus americanus; syn. Pennisetum glaucum (L.) R. Br.), immature zygotic embryos and shoot tips have been used as explants, but collecting and preparing these tissues can …",
+      "subject": "neuroscience",
+      "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
+      "body": "Successful movement requires continuous adjustments in response to changes in internal and external environments. To do so, neural circuits continuously compare efference copies of motor commands with sensory feedback to respond to sensorimotor errors. Some responses occur within milliseconds, indicating that they are …",
       "inst": [
-        "tokyo"
+        "ucl"
       ],
-      "doi": "10.64898/2026.12.02.770134",
-      "date": "2026-12-04"
+      "doi": "10.1101/2025.08.27.672590",
+      "date": "2026-12-06"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Membrane topology directs a single protein into alternative ERAD routes",
-      "body": "Endoplasmic reticulum-associated degradation (ERAD) eliminates proteins from the ER lumen and membrane through multiple ubiquitin ligase complexes. How substrates are assigned to particular complexes remains largely unresolved. The human /{beta}-hydrolase ABHD2 is a single-pass membrane protein with a large C-terminal …",
+      "subject": "microbiology",
+      "title": "Antimicrobial Combination Effects at Sub-inhibitory Doses do not Reliably Predict Effects at Inhibitory Concentrations",
+      "body": "Assessing whether drug combinations synergise or antagonise is difficult for several reasons: (i) measuring bacterial death rates at clinically relevant inhibitory drug concentrations is methodologically challenging, (ii) there is no unifying definition of what constitutes synergy or antagonism, and (iii) both synergy …",
       "inst": [
-        "oxford"
+        "eth"
       ],
-      "doi": "10.64898/2026.12.02.770806",
-      "date": "2026-12-04"
+      "doi": "10.64898/2026.02.07.703730",
+      "date": "2026-12-06"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "molecular biology",
+      "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
+      "body": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function witho…",
+      "inst": [
+        "berkeley"
+      ],
+      "doi": "10.64898/2026.11.23.768706",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "evolutionary biology",
+      "title": "Estimating fitness effects of mutations that evolve in a long-term evolution experiment of HIV-1",
+      "body": "Quantitative estimates of fitness, particularly of individual genetic mutations, are crucial to predict the evolutionary dynamics of biological systems. However, estimating fitness effects is challenging as they can be confounded by linkage disequilibrium of mutations on the same genome as well as by clonal interferenc…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.04.769693",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "Epigenetic heterogeneity sown in embryogenesis can seed cancerdecades later",
+      "body": "In complex organisms, information on lineage commitment, cell type and history is transmitted from mother to daughter cell through the epigenome, including methylation of DNA. Most studies of CpG methylation in humans have assayed polyclonal tissue samples, obscuring cell-to-cell heterogeneity. We sequenced whole genom…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.04.771335",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology",
+      "body": "Existing AI scientist systems reason from scientific literature to generate hypotheses, but lack the ability to ground their findings in primary biological data. We present scAI Scientist, the first data-native AI scientist for single-cell RNA-seq biology. Given a plain English research question, scAI Scientist autonom…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.03.770868",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Hazard ratios can be gamed to inflate aging clock performance",
+      "body": "The hazard ratio (HR) is commonly used in survival analysis to compare the performance of biomarkers. We found two hacks that artificially inflate the statistic, prompting a change in how the second phase of the Biomarkers of Aging Challenge was scored. A rank-preserving transformation and blending scores with age can …",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.03.771124",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation",
+      "body": "Contemporary artificial neural networks (ANNs) increasingly model human visual processing and its resulting perceptual states, but their potential to guide non-invasive, non-detectable modulation of other mental states remains largely unexplored. Here, we show that human valence judgment is susceptible to targeted, nea…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.04.771462",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "genetics",
+      "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
+      "body": "Developmental gene expression depends on the coordinated activity of cis-regulatory elements (CREs) embedded in large genomic landscapes. However, how the composition and variation of sequences influence CREs regulatory output and how that changes during evolution remains poorly understood. To investigate these questio…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.04.771432",
+      "date": "2026-12-05"
     }
   ]
 }
