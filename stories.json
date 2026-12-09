@@ -1,40 +1,35 @@
 {
-  "generated_at": "2026-12-08T17:58:09.902050+00:00",
+  "generated_at": "2026-12-09T20:22:09.136202+00:00",
   "institutions": {
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
     "ucl": {
       "name": "University College London",
       "lat": 51.52,
       "lon": -0.13
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     },
     "eth": {
       "name": "ETH Zurich",
       "lat": 47.38,
       "lon": 8.55
     },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
     },
     "mpi_generic": {
       "name": "Max Planck Institute",
       "lat": 48.14,
       "lon": 11.58
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
     }
   },
   "stories": [
@@ -65,6 +60,66 @@
     {
       "id": 2,
       "cat": "science",
+      "subject": "microbiology",
+      "title": "Inhibition of multidrug-resistant Staphylococcus aureus by commensal bacterial species from the human nose",
+      "body": "Staphylococcus aureus is an important human pathogen. With the growing threat of antimicrobial resistance, exemplified by methicillin-resistant S. aureus (MRSA) infections requiring last-line antibiotics, alternative strategies to combat S. aureus and MRSA colonisation are needed. One promising direction is to harness …",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.02.27.708567",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "cat": "science",
+      "subject": "immunology",
+      "title": "WNK1 Stabilizes B Cell Signaling Thresholds by Coupling Ion Homeostasis to Antigen Receptor and Chemokine Networks",
+      "body": "Abstract B cell development and humoral immunity require tight control of antigen receptor signaling thresholds, yet how these thresholds are stabilized remains unclear. Here we identify the serine/threonine kinase WNK1 as a central regulator of signaling fidelity in B cells. Conditional deletion of Wnk1 in the B cell …",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.03.771171",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Spatial Proteomics Data Analysis in Python: A Practical Guide to the SPACEc Pipeline",
+      "body": "Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using S…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.05.771612",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "Expanded chemical communication in staphylococci through extracellular proteolytic remodeling of quorum sensing peptides",
+      "body": "Quorum sensing (QS) is a mechanism that regulates group behavior in bacteria and in staphylococci the communication molecules are cyclic autoinducing peptides (AIPs). Here, we report the discovery that bovine-associated Staphylococcus chromogenes isolates produce multiple peptides from a single precursor, which is an u…",
+      "inst": [
+        "copenhagen"
+      ],
+      "doi": "10.64898/2026.12.07.771893",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "evolutionary biology",
+      "title": "A pilot-passengers LINE system generates chromatin and cis-regulatory variation in a fungal pathogen",
+      "body": "Transposable elements (TEs) are potent drivers of genome evolution, generating structural, epigenomic and regulatory variation. Yet uncontrolled transposition threatens genome integrity, prompting the evolution of host defences, including cytosine methylation (5mC), that constrain TE activity. These defences are repeat…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.07.771817",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "cat": "science",
       "subject": "neuroscience",
       "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
       "body": "Successful movement requires continuous adjustments in response to changes in internal and external environments. To do so, neural circuits continuously compare efference copies of motor commands with sensory feedback to respond to sensorimotor errors. Some responses occur within milliseconds, indicating that they are …",
@@ -75,7 +130,7 @@
       "date": "2026-12-06"
     },
     {
-      "id": 3,
+      "id": 8,
       "cat": "science",
       "subject": "microbiology",
       "title": "Antimicrobial Combination Effects at Sub-inhibitory Doses do not Reliably Predict Effects at Inhibitory Concentrations",
@@ -85,90 +140,6 @@
       ],
       "doi": "10.64898/2026.02.07.703730",
       "date": "2026-12-06"
-    },
-    {
-      "id": 4,
-      "cat": "science",
-      "subject": "molecular biology",
-      "title": "Engineered TasR genome editors enhance target-motif-independent editing in plants",
-      "body": "TIGR-Tas systems are a new class of compact RNA-guided DNA endonucleases that are structurally and mechanistically distinct from CRISPR-Cas systems. Unlike CRISPR-Cas nucleases and other miniature RNA-guided endonucleases, which depend on restrictive target motifs such as PAMs or TAMs, TIGR-Tas effectors function witho…",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.11.23.768706",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "Estimating fitness effects of mutations that evolve in a long-term evolution experiment of HIV-1",
-      "body": "Quantitative estimates of fitness, particularly of individual genetic mutations, are crucial to predict the evolutionary dynamics of biological systems. However, estimating fitness effects is challenging as they can be confounded by linkage disequilibrium of mutations on the same genome as well as by clonal interferenc…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.12.04.769693",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "genomics",
-      "title": "Epigenetic heterogeneity sown in embryogenesis can seed cancerdecades later",
-      "body": "In complex organisms, information on lineage commitment, cell type and history is transmitted from mother to daughter cell through the epigenome, including methylation of DNA. Most studies of CpG methylation in humans have assayed polyclonal tissue samples, obscuring cell-to-cell heterogeneity. We sequenced whole genom…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.04.771335",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology",
-      "body": "Existing AI scientist systems reason from scientific literature to generate hypotheses, but lack the ability to ground their findings in primary biological data. We present scAI Scientist, the first data-native AI scientist for single-cell RNA-seq biology. Given a plain English research question, scAI Scientist autonom…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.12.03.770868",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Hazard ratios can be gamed to inflate aging clock performance",
-      "body": "The hazard ratio (HR) is commonly used in survival analysis to compare the performance of biomarkers. We found two hacks that artificially inflate the statistic, prompting a change in how the second phase of the Biomarkers of Aging Challenge was scored. A rank-preserving transformation and blending scores with age can …",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.03.771124",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation",
-      "body": "Contemporary artificial neural networks (ANNs) increasingly model human visual processing and its resulting perceptual states, but their potential to guide non-invasive, non-detectable modulation of other mental states remains largely unexplored. Here, we show that human valence judgment is susceptible to targeted, nea…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.12.04.771462",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "genetics",
-      "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
-      "body": "Developmental gene expression depends on the coordinated activity of cis-regulatory elements (CREs) embedded in large genomic landscapes. However, how the composition and variation of sequences influence CREs regulatory output and how that changes during evolution remains poorly understood. To investigate these questio…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.12.04.771432",
-      "date": "2026-12-05"
     }
   ]
 }
