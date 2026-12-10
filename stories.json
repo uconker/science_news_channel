@@ -1,25 +1,30 @@
 {
-  "generated_at": "2026-12-09T20:22:09.136202+00:00",
+  "generated_at": "2026-12-10T22:16:04.249040+00:00",
   "institutions": {
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
     },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
-    },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
     "eth": {
       "name": "ETH Zurich",
       "lat": 47.38,
       "lon": 8.55
+    },
+    "sanger": {
+      "name": "Wellcome Sanger Institute, Hinxton",
+      "lat": 52.08,
+      "lon": 0.19
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
     },
     "nih": {
       "name": "NIH, Bethesda",
@@ -30,6 +35,26 @@
       "name": "Max Planck Institute",
       "lat": 48.14,
       "lon": 11.58
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "toronto": {
+      "name": "University of Toronto",
+      "lat": 43.66,
+      "lon": -79.4
     }
   },
   "stories": [
@@ -121,25 +146,121 @@
       "id": 7,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
-      "body": "Successful movement requires continuous adjustments in response to changes in internal and external environments. To do so, neural circuits continuously compare efference copies of motor commands with sensory feedback to respond to sensorimotor errors. Some responses occur within milliseconds, indicating that they are …",
+      "title": "Defining spinal cord injury at single cell spatial resolution in mice and humans",
+      "body": "Spinal cord injury (SCI) triggers diverse cellular responses culminating in persistent pathology and scar formation. How these responses assemble into evolving multicellular tissue microenvironments remains poorly understood. To define their spatiotemporal organisation, we integrated mouse single-cell/nucleus RNA-seque…",
       "inst": [
-        "ucl"
+        "sanger"
       ],
-      "doi": "10.1101/2025.08.27.672590",
-      "date": "2026-12-06"
+      "doi": "10.64898/2026.12.07.771879",
+      "date": "2026-12-07"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "microbiology",
-      "title": "Antimicrobial Combination Effects at Sub-inhibitory Doses do not Reliably Predict Effects at Inhibitory Concentrations",
-      "body": "Assessing whether drug combinations synergise or antagonise is difficult for several reasons: (i) measuring bacterial death rates at clinically relevant inhibitory drug concentrations is methodologically challenging, (ii) there is no unifying definition of what constitutes synergy or antagonism, and (iii) both synergy …",
+      "subject": "neuroscience",
+      "title": "Dynamic vision as a low-activity combination of static image responses",
+      "body": "Visual perception happens in a dynamic world, yet much of our knowledge about the ventral visual system is based on static images flashed out of a blank screen. To directly compare static and dynamic visual processing, we presented three macaques with 100 image-movie pairs while recording multiunit activity from face-s…",
       "inst": [
-        "eth"
+        "harvard"
       ],
-      "doi": "10.64898/2026.02.07.703730",
-      "date": "2026-12-06"
+      "doi": "10.64898/2026.12.04.770444",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "Oct4 clusters promote DNA accessibility by enhancing chromatin plasticity",
+      "body": "Pioneer transcription factors like Oct4, a master regulator of pluripotency, are defined by their ability to engage and transition chromatin from a closed to an open state. In part, this is achieved by Oct4 binding to target sequences buried in nucleosomal DNA, but how it reshapes chromatin beyond single nucleosomes ha…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.1101/2025.10.20.683403",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "Pericyte-tumor crosstalk facilitates metastatic tumor cell latency through PIEZO1-activated lysophospholipid transfer.",
+      "body": "Metastasis remains the leading cause of cancer mortality, driven by disseminated tumor cell (DTC) survival and outgrowth through cell intrinsic and extrinsic mechanisms. DTCs evade immune surveillance, resist therapy, and can persist for years in a dormant state, acting as reservoirs for metastatic relapse. Metastatic …",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.1101/2025.02.15.638347",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "systems biology",
+      "title": "TxCyto: A machine learning framework for estimating cytokine activity from whole transcriptome",
+      "body": "Cytokines are critical mediators of intercellular communication, and a comprehensive characterization of their activity is essential for understanding health and disease. Existing tools to infer cytokine activity rely on experimental measurements. However, such measurements are available only for a small minority (43) …",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.09.28.754405",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children",
+      "body": "Since the emergence of the SARS-CoV-2 Omicron variant in late 2021, Omicron has continuously evolved into a variety of sublineages. Following the emergence of JN.1 in 2023, several descendants, including LP.8.1, NB.1.8.1 and XFG, have emerged In addition to these JN.1-derived variants, BA.3.2, a descendant of Omicron B…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.07.771874",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "biochemistry",
+      "title": "High-efficiency compact prime editors engineered by sequence-function mapping",
+      "body": "Prime editing (PE) is a versatile clinical method for programmable genome editing that does not require double-strand DNA breaks or donor DNA templates. High-efficiency prime editing has generally required the use of the DNA-binding domain of Streptococcus pyogenes Cas9 (SpCas9), which imposes constraints on delivery a…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.02.770766",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+      "body": "Protein language models can generate plausible sequences, but reliable control over multiple user-specified properties remains limited. We present Aria, which tunes Llama-3.1-8B-Instruct on ~350k Swiss-Prot proteins described by a random subset of thirteen physicochemical, developability, structural, and functional des…",
+      "inst": [
+        "toronto"
+      ],
+      "doi": "10.64898/2026.12.03.770215",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 15,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "FLEXploDIA: Peptidoform Exploration of Spectral Libraries Enables Protein-Focused dia-PASEF Method Design and Validation",
+      "body": "Data-independent acquisition with trapped-ion mobility separation (dia-PASEF) provides peptide-resolved data, including retention time, m/z, and ion-mobility measurements. Current tools select dia-PASEF parameters to maximize proteome coverage from spectral libraries, rather than maximizing coverage of proteoforms, pep…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.03.770569",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 16,
+      "cat": "science",
+      "subject": "synthetic biology",
+      "title": "Implementation of the core sequence of the synthetic CETCH cycle for CO2-fixation into Escherichia coli rescues cell wall-biosynthesis",
+      "body": "Synthetic biology has enabled the bottom-up design of artificial pathways for carbon dioxide (CO2)-fixation that surpass naturally evolved processes, such as photosynthesis. One prominent example is the crotonyl-coenzyme A (CoA)/ethylmalonyl-CoA/hydroxybutyryl-CoA (CETCH) cycle that has been realized and characterized …",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.03.771130",
+      "date": "2026-12-07"
     }
   ]
 }
