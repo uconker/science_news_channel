@@ -1,45 +1,50 @@
 {
-  "generated_at": "2026-12-11T23:08:03.425137+00:00",
+  "generated_at": "2026-12-12T21:54:00.805435+00:00",
   "institutions": {
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "weizmann": {
-      "name": "Weizmann Institute of Science",
-      "lat": 31.91,
-      "lon": 34.81
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "sanger": {
-      "name": "Wellcome Sanger Institute, Hinxton",
-      "lat": 52.08,
-      "lon": 0.19
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
     },
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
     },
-    "toronto": {
-      "name": "University of Toronto",
-      "lat": 43.66,
-      "lon": -79.4
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
     },
     "anu": {
       "name": "Australian National University, Canberra",
       "lat": -35.28,
       "lon": 149.13
     },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "embl": {
+      "name": "EMBL Heidelberg",
+      "lat": 49.42,
+      "lon": 8.62
     }
   },
   "stories": [
@@ -47,145 +52,193 @@
       "id": 0,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Neural dynamics are associated with cognitive differences in children aged 8-13",
-      "body": "Resting-state network activity has been associated with the emergence of individual differences across childhood development. However, states of neural activity are not merely situated in space, but also in time, and transient, recurrent patterns of activity could represent a meaningful mode by which information is pro…",
+      "title": "Basic color categories structure color memory around their focal colors",
+      "body": "In everyday life, colors often need to be compared from memory, for example, when choosing an item to match something left at home. If memory simply blurred a color, remembered colors should scatter around it without a systematic direction in color space. We asked whether color memory is instead structured by basic col…",
       "inst": [
-        "cambridge"
+        "oxford"
       ],
-      "doi": "10.1101/2023.08.08.552448",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.05.771553",
+      "date": "2026-12-09"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "BRCA1 mutations drive conserved stromal remodeling and distinctive mesothelial enrichment in high-grade serous ovarian cancer",
-      "body": "High-grade serous ovarian cancer (HGSOC) accounts for the majority of ovarian cancer deaths, and frequently harbors BRCA1/2 mutations. Although BRCA1/2 mutations are associated with distinct immune microenvironments, their effects on the non-immune tumor microenvironment in HGSOC remain poorly understood. We previously…",
+      "subject": "evolutionary biology",
+      "title": "Altitude-associated genetic variation is highly repeatable in 11 species of tropical butterflies",
+      "body": "The extent to which similar evolutionary outcomes arise in different lineages exposed to the same selective pressures is a fundamental question in evolutionary biology. Repeatability at the genetic level is thought to depend on factors such as phylogenetic distance and pleiotropy, though this is poorly understood acros…",
       "inst": [
-        "weizmann"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.02.770488",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.05.769174",
+      "date": "2026-12-09"
     },
     {
       "id": 2,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "From Electric Field to Ictal EEG: A Patient-Specific Network Model of Electroconvulsive Therapy Seizures",
-      "body": "Electroconvulsive therapy (ECT) induces a generalized seizure with a spatially heterogeneous electric field, but how that field initiates, propagates, and terminates the seizure is unknown. We coupled a finite-element model of one participant's right unilateral ECT field to a network model built from the same participa…",
+      "title": "Tone probability and the content of conditioned hallucinations",
+      "body": "Learned expectations can lead listeners to report hearing a sound when none was played. It remains unclear whether the sounds listeners encounter most often are also the ones they are most likely to hallucinate. In an online conditioned hallucination task, 184 adults learned to expect a tone in noise after a visual cue…",
       "inst": [
-        "nih"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.04.771418",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.05.771609",
+      "date": "2026-12-09"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "genomics",
-      "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
-      "body": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer-promoter (E-P) loops. Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible. Pr…",
+      "subject": "microbiology",
+      "title": "Retron ADP-ribosyltransferases target translation release factors to defend against phages",
+      "body": "Post-translational modifications play a key role in host-pathogen interactions. Although numerous mammalian ADP-ribosyltransferases are known to target viral proteins during infection, ADP-ribosylation as a bacterial defense mechanism against phages has only been reported for nucleic acid targets. Here, we show that th…",
       "inst": [
-        "mit"
+        "embl"
       ],
-      "doi": "10.64898/2026.12.04.771483",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.06.771716",
+      "date": "2026-12-09"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development",
-      "body": "How fine-scale 3D genome folding changes during development and why genes differ in their dependence on distal enhancers remain unclear. Here, we combine more than 10 billion Micro-C contacts per cell type with machine learning-mediated upscaling to resolve fine-scale genome folding across mouse germ-cell development. …",
+      "subject": "synthetic biology",
+      "title": "Efficient search brings accessible protein design to the laptop",
+      "body": "Designing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required remain barriers to widespread use. We sought to address both barriers by making protein design efficient enough to run on a laptop and, by focusing on M-series Macs…",
       "inst": [
         "mit"
       ],
-      "doi": "10.64898/2026.12.04.771499",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.06.771165",
+      "date": "2026-12-09"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Multitask sequence-to-omics models learn spurious off-target effects of predictive motifs across cell contexts",
-      "body": "Supervised deep learning sequence-to-omics models are used to decipher regulatory sequence logic, predict variant effects, and design synthetic sequences. These applications implicitly assume that a model's predicted response to changing a sequence feature reflects that feature's causal biological effect in the target …",
+      "subject": "neuroscience",
+      "title": "High-Frequency Activity Encodes the Temporal Dynamics of Hierarchical Prediction Errors in Humans: An Electrocorticography Study",
+      "body": "Prediction error refers to the discrepancy between expected and actual sensory input. Its hierarchical organization has been demonstrated through decomposed brain responses in the local-global paradigm, where temporal regularities are established locally at stimulus transitions and globally across multi-stimulus sequen…",
       "inst": [
-        "stanford"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.12.07.772074",
-      "date": "2026-12-08"
+      "doi": "10.1101/2025.11.29.691270",
+      "date": "2026-12-09"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "biochemistry",
-      "title": "A mechanism of bacterial nickel import",
-      "body": "Nickel is an essential cofactor for the function of widely conserved bacterial enzyme families that drive metabolic and detoxifying processes required for virulence and fitness. In many bacteria, nickel transport across the inner membrane is mediated by Type I ATP-binding cassette (ABC) transporter systems. These syste…",
+      "subject": "neuroscience",
+      "title": "Aging shifts hippocampal synapse phagocytosis from astrocytes to microglia",
+      "body": "Astrocytes phagocytose synapses in the adult brain, yet how this function changes with age is unresolved. Here we developed a dual-AAV reporter that quantifies astrocytic engulfment of synaptic material in intact tissue, and found a decline of engulfed synaptic puncta in aged hippocampal astrocytes. Spatial transcripto…",
       "inst": [
-        "anu"
+        "stanford"
       ],
-      "doi": "10.64898/2026.12.04.770990",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.05.771603",
+      "date": "2026-12-09"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "DNA origami design controls intrinsic immunostimulatory activity",
-      "body": "DNA origami nanostructures are widely used as programmable scaffolds for displaying biomolecules. While DNA is known to trigger innate immune sensors, how origami design controls that response remains poorly understood. This gap poses a safety concern and impedes the rational design of DNA materials built to direct imm…",
+      "subject": "microbiology",
+      "title": "Targeted Degradation of IL6ST as a Novel Strategy for IL-6 Signalling Suppression by Human Cytomegalovirus",
+      "body": "Human cytomegalovirus downregulates hundreds of host proteins during infection, but the viral genes responsible and the functional consequences for many of these targets remain unknown. Here we identify the shared IL-6 family cytokine signal-transducing receptor IL6ST as a novel target of the previously uncharacterised…",
       "inst": [
-        "toronto"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.03.771247",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.07.771858",
+      "date": "2026-12-09"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "Engineering Family-Specific scFv Inhibitors for Hot-Start Regulation of Family A and B DNA Polymerases",
-      "body": "Premature DNA polymerase activity during reaction setup can generate nonspecific amplification products, motivating the development of hot-start strategies that suppress enzyme activity before thermal activation. However, many existing approaches are polymerase-specific, limiting their applicability across different en…",
+      "subject": "developmental biology",
+      "title": "Kinetic tuning of sFRP-family extracellular carriers diversifies their regulation of Wnt signaling",
+      "body": "Extracellular carriers control when, where, and how strongly signaling ligands act, yet closely related carriers can either enhance or inhibit the same signal. Comparing secreted Frizzled-related proteins (sFRPs), Wnt carriers, we find that carrier activity arises from a balance between Wnt surface enrichment, which pr…",
       "inst": [
-        "cambridge"
+        "mit"
       ],
-      "doi": "10.64898/2026.12.03.771190",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.06.771703",
+      "date": "2026-12-09"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "Multiplexable synthetic urinary biomarkers for in vivo intracellular monitoring",
-      "body": "Urine offers a noninvasive window into preclinical models and patients, yet it has limited access to intracellular events. We designed PHAROS (Proteins Harnessed for Renal Output Sampling), a suite of genetically encoded protein reporters that efficiently filter into and can be detected in the urine. We leveraged ortho…",
+      "subject": "genomics",
+      "title": "Beyond Nuclear Export: Chromatin-Associated CRM1/XPO1 Links MAPK/ERK Signaling to PRC2 Targeting and Cell-Fate Transitions",
+      "body": "How transient extracellular signals interface with chromatin to establish stable epigenetic programs remains poorly understood. Here, we identify a noncanonical, signaling-dependent, chromatin-associated function for the nuclear export receptor Crm1 (Xpo1/Exportin-1) that bridges MAPK/ERK signaling and PRC2-mediated re…",
       "inst": [
-        "stanford"
+        "nih"
       ],
-      "doi": "10.64898/2026.12.03.771170",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.07.771256",
+      "date": "2026-12-09"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance",
-      "body": "Abstract Background Streptococcus agalactiae (Group B Streptococcus, GBS) is one of the leading causes of neonatal sepsis and meningitis worldwide and is increasingly recognised as an important pathogen in adults, underscoring the need for global genomic surveillance. The imminent introduction of a vaccine marks a crit…",
+      "subject": "plant biology",
+      "title": "ZAvrs: Crystal structures of Zymoseptoria tritici avirulence effectors define two new fungal effector families",
+      "body": "Phytopathogenic fungi secrete effector proteins to colonise their hosts. Despite their importance in virulence, some effectors are recognised by plant immune receptors, leading to host immunity. These subset of effectors are termed avirulence (Avr) proteins. Due to rapid sequence diversification, homology between effec…",
       "inst": [
-        "sanger"
+        "anu"
       ],
-      "doi": "10.64898/2026.12.04.771238",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.07.771859",
+      "date": "2026-12-09"
     },
     {
       "id": 11,
       "cat": "science",
+      "subject": "neuroscience",
+      "title": "Transcranial magnetic stimulation evokes a late response after the motor-evoked potential in relaxed hand muscle",
+      "body": "Background: In contracting muscle, the motor-evoked potential (MEP) elicited by transcranial magnetic stimulation (TMS) is followed by an electromyographic (EMG) silent period that often ends with continuous EMG bursts. Relaxed muscle, however, was considered to display only one directly evoked MEP. Objective: We obser…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.06.770775",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Pre-question EEG connectivity distinguishes higher and lower novelty and feasibility performance within individuals during divergent thinking",
+      "body": "The brain's spontaneous activity before problem presentation is associated with the likelihood of an upcoming ''Aha'' experience, suggesting that the preceding brain state may be relevant to creative insight. However, not all solutions that trigger ''Aha'' are genuinely creative. A more reliable approach is to identify…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.1101/2025.06.24.661027",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "Composition and organization of the apical complex in Perkinsus chesapeaki reveals its pre-apicomplexan origin",
+      "body": "Perkinsus species are marine parasites that cause high mortalities in wild and farmed bivalves worldwide, with major ecological and economic consequences. Although they are more closely related to the largely free-living dinoflagellates than to the parasitic apicomplexans, perkinsids possess an apical complex similar t…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.07.771318",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "cat": "science",
       "subject": "bioinformatics",
-      "title": "Improved global accuracy in RNA structure prediction with Nucleo",
-      "body": "Accurately predicting the three-dimensional structure of RNA molecules remains a grand challenge despite the parallel deep learning revolution in protein structure prediction. Here we present Nucleo, a co-folding model for RNA and its complexes that builds on AlphaFold 3 and its open-weights reproduction Protenix, with…",
+      "title": "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits",
+      "body": "Genome content, phenotypes, and lineage diversification can influence one another, yet phylogenetic benchmarks commonly simulate them as separate processes. We developed ZOMBI2 to generate datasets in which these dependencies are specified explicitly. ZOMBI2 simulates species trees under birth death processes; genomes …",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.06.771687",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "cat": "science",
+      "subject": "bioengineering",
+      "title": "DynamicsNet: A generalizable neural network for estimating human motion dynamics from kinematics across daily and athletic activities",
+      "body": "Objective: Quantifying the forces driving human motion outside of laboratory settings would advance the field of biomechanics. Markerless motion capture systems can measure kinematics outside of a laboratory, but current out-of-lab dynamics methods are limited to computationally-expensive musculoskeletal simulations or…",
       "inst": [
         "stanford"
       ],
-      "doi": "10.64898/2026.12.07.771142",
-      "date": "2026-12-08"
+      "doi": "10.64898/2026.12.05.771653",
+      "date": "2026-12-09"
     }
   ]
 }
