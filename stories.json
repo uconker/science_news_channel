@@ -1,244 +1,24 @@
 {
-  "generated_at": "2026-12-13T21:10:58.843441+00:00",
+  "generated_at": "2026-12-15T01:09:21.566057+00:00",
   "institutions": {
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "sanger": {
-      "name": "Wellcome Sanger Institute, Hinxton",
-      "lat": 52.08,
-      "lon": 0.19
-    },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
     "harvard": {
       "name": "Harvard University",
       "lat": 42.37,
       "lon": -71.12
-    },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Molecular basis and functional implications of calcium cooperativity of synaptic vesicle fusion in sensory hair cells",
-      "body": "Otoferlin, a multi-C2-domain protein of inner hair cells (IHCs) affected by human deafness mutations, serves as a candidate Ca2+-sensor for coupling Ca2+ influx to synaptic vesicle (SV)-fusion. Here we used cryogenic electron microscopy to determine the structure of full-length human otoferlin. We elucidated the struct…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.12.07.771878",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 1,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "DMT and breathwork have a shared neurophenomenology",
-      "body": "Altered states of consciousness (ASCs) can be induced by a range of pharmacological and non-pharmacological means, including psychedelics and breathwork. But to what extent is there a shared experiential and neural profile across distinct ASCs? To test this, we analysed the similarities and distinctions between ASC-ind…",
-      "inst": [
-        "oxford"
-      ],
-      "doi": "10.64898/2026.12.08.772223",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 2,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Temporal gating of neurogenesis by a fetal circadian clock",
-      "body": "Early-stage embryos lack a functional circadian clock, and whether circadian rhythms emerge in the developing brain to regulate neurodevelopment remains unknown. Here we show that a functional circadian clock is established during late embryonic stages in the mouse neocortex. In vivo time-series RNA sequencing reveals …",
-      "inst": [
-        "tokyo"
-      ],
-      "doi": "10.64898/2026.12.09.772552",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 3,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "A Spinal Circuit Safeguarding Urinary Continence",
-      "body": "Urinary continence is actively maintained: as the bladder fills, spinal circuits must prevent leakage until brain centers initiate voiding. The identity of the spinal neurons that safeguard continence remains unknown. Here we generated an atlas of cell types and neuronal subtypes in the lumbosacral spinal cord, a regio…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.12.08.772205",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 4,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Charge-Dependent Sorption Controls the Bioavailability and Biotransformation of PFAA Precursors in AFFF-Impacted Solids",
-      "body": "Perfluoroalkyl acid (PFAA) precursors that are retained at sites impacted by aqueous film-forming foam (AFFF) can serve as long-term PFAA sources through biotransformation. However, the role of sorption in controlling precursor biotransformation remains poorly understood. This study investigates this relationship for t…",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.12.07.770974",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Detection of Coccidioides spp. on air filters installed on residential evaporative cooler intakes in the southern San Joaquin Valley, California",
-      "body": "Ambient air in the San Joaquin Valley (SJV), California, frequently exhibits high levels of a range of hazards, including criteria air pollutants, wildfire smoke, dust, and airborne pathogens. Residents who draw outdoor air through evaporative coolers to cool their homes may be at increased risk of exposure to ambient …",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.12.07.772090",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "cell biology",
-      "title": "IFT train remodeling exposes a cryptic dynein-2 activator",
-      "body": "Bidirectional transport requires motors of opposite directionality to act at the right place and time. The precise reversal of intraflagellar transport (IFT) trains at the ciliary tip has exemplified this problem for more than two decades. Autoinhibited dynein-2 is carried to the tip on trains of IFT-A and -B complexes…",
-      "inst": [
-        "oxford"
-      ],
-      "doi": "10.64898/2026.12.07.771899",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "cell biology",
-      "title": "Extracellular protein profiling for compound mode-of-action analysis",
-      "body": "Chemical perturbations reshape the extracellular proteome through regulated secretion and stress- or injury-associated protein release. While analysis of the extracellular proteome might provide insights into compound mode-of-action, large-scale analysis of chemically-induced proteomic responses has been limited to dat…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.12.07.771928",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 8,
-      "cat": "science",
       "subject": "developmental biology",
-      "title": "PCP-driven convergent flows break morphological symmetry in zebrafish embryonic explants",
-      "body": "Gastrulation requires the coordination of a diverse set of cell behaviors that together generate tissue-level flows to initiate anterior-posterior (AP) axis elongation. Whether the observed tissue flows are robust to embryo geometry and alteration in mechanical constraints remains unknown. We use zebrafish whole-blasto…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.07.771974",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "genetics",
-      "title": "Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci",
-      "body": "Elevated low-density lipoprotein cholesterol (LDL-C) is a causal, heritable and treatable driver of cardiovascular disease, and early genetic diagnosis can change outcomes. Most inherited risk lies in common, largely non-coding variation at hundreds of lipid loci, where linkage disequilibrium obscures which variant act…",
+      "title": "Cell type-specific decoding of microenvironmental signaling in mammalian heart regeneration",
+      "body": "Regeneration requires coordinated responses across diverse cell types to restore tissue structure and function. Signaling networks are essential for cellular communication, yet how they are integrated within the injury microenvironment to produce coherent tissue-level repair remains poorly understood. Here, we show tha…",
       "inst": [
         "harvard"
       ],
-      "doi": "10.64898/2026.12.07.772039",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "bioengineering",
-      "title": "Rationally Designed Targeted Degraders of Cyclin T1 Constrain Transcription Elongation and Cause Tumour Cell Apoptosis",
-      "body": "Widespread genomic alterations in tumours often lead to the disruption of downstream transcriptional programmes. Therefore, targeting transcriptional dependencies, such as the positive transcription elongation factor b (P-TEFb) complex, comprising CDK9 and cyclin T1, offers a compelling intervention. However, conventio…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.07.771840",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning",
-      "body": "We introduce CHISEL, a tool for splitting protein sequence databases into train, test, and validation sets at scale. CHISEL applies an independent set graph theoretic algorithm to unaligned sequences and ensures that no sequence pairs across the train, test and validation sets have statistically significant similarity …",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.12.08.772287",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 12,
-      "cat": "science",
-      "subject": "synthetic biology",
-      "title": "Engineering a generalist biosensor for medium-chain oleochemicals",
-      "body": "Medium-chain oleochemicals compose a multibillion-dollar industry of lubricants, fuels, and cosmetics among others, but their sustainable biosynthesis is limited by poor chain-length selectivity and the slow chromatographic measurements needed to quantify products. Genetically-encoded biosensors could relieve this bott…",
-      "inst": [
-        "sanger"
-      ],
-      "doi": "10.64898/2026.12.07.771908",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 13,
-      "cat": "science",
-      "subject": "immunology",
-      "title": "Protocol for CRISPR-Cas9-mediated gene editing of primary human tonsil organoids with CXCL13 detection by flow cytometry",
-      "body": "Genetic manipulation of primary human T follicular helper (Tfh) cells is challenging, particularly in experimental models that preserve lymphoid tissue-derived T and B cell phenotypes. Here, we present a protocol to study genetic regulators of human Tfh cell differentiation and function by gene editing in primary human…",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.12.08.772313",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 14,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Information-guided neuronal sampling for efficient prediction of brain hemodynamics",
-      "body": "Advances in neural recording technologies have substantially increased measurement capacity, yet how to identify the most informative neurons for a specific biological objective remains unresolved. Here, we introduce an information-guided neuronal sampling framework integrating active learning with simultaneous single-…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.12.08.772120",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 15,
-      "cat": "science",
-      "subject": "immunology",
-      "title": "The nuclear speckle scaffold SRRM2 controls STAT2 splicing and innate immune gene expression during viral infection",
-      "body": "Nuclear speckles are dynamic membraneless organelles that integrate multiple gene regulatory activities. During infection, they undergo dramatic remodeling and localize near viral replication compartments. Here, we investigated their role in the innate immune response by fusing a degron tag to SRRM2, a core nuclear spe…",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.12.08.772343",
-      "date": "2026-12-10"
+      "doi": "10.64898/2026.12.10.773033",
+      "date": "2026-12-12"
     }
   ]
 }
