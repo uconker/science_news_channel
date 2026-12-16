@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-15T01:09:21.566057+00:00",
+  "generated_at": "2026-12-16T02:08:16.049985+00:00",
   "institutions": {
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "toronto": {
+      "name": "University of Toronto",
+      "lat": 43.66,
+      "lon": -79.4
+    },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
+    "sanger": {
+      "name": "Wellcome Sanger Institute, Hinxton",
+      "lat": 52.08,
+      "lon": 0.19
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
     "harvard": {
       "name": "Harvard University",
       "lat": 42.37,
@@ -11,14 +56,158 @@
     {
       "id": 0,
       "cat": "science",
-      "subject": "developmental biology",
-      "title": "Cell type-specific decoding of microenvironmental signaling in mammalian heart regeneration",
-      "body": "Regeneration requires coordinated responses across diverse cell types to restore tissue structure and function. Signaling networks are essential for cellular communication, yet how they are integrated within the injury microenvironment to produce coherent tissue-level repair remains poorly understood. Here, we show tha…",
+      "subject": "biochemistry",
+      "title": "A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease",
+      "body": "The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) papain-like protease (PLpro) is essential for replication and counteracts host immune signaling, making it an attractive yet underexploited antiviral target. Here we report the use of random non-standard peptides integrated discovery (RaPID) to identify t…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.09.772549",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 1,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Striatal stroke in mice causes orofacial and swallowing deficits that recover through compensation rather than restitution",
+      "body": "Subcortical stroke is common and often impairs orofacial function, including speech and swallowing, yet preclinical stroke research has focused largely on cortical infarcts and limb movement. We developed a focal photothrombotic infarct of the ventrolateral striatum (VLS) in mice and characterized the resulting orofaci…",
       "inst": [
         "harvard"
       ],
-      "doi": "10.64898/2026.12.10.773033",
-      "date": "2026-12-12"
+      "doi": "10.64898/2026.12.12.772431",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 2,
+      "cat": "science",
+      "subject": "developmental biology",
+      "title": "Force regulates mitotic entry timing during Drosophila gastrulation",
+      "body": "Cell division and cell shape changes drive tissue morphogenesis. Cell division is tightly regulated by biochemical factors that influence the cell cycle. Past work in our lab showed how contractility of mesoderm cells influences cell division orientation during Drosophila gastrulation. Whether contractile forces that d…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.11.12.766297",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 3,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "XC-ID: rapid, de novo identification of the active X chromosome in single-cell RNA-seq",
+      "body": "In female mammals, one X chromosome is randomly silenced in each cell early in development, making tissues mosaics of maternal-X- and paternal-X-active cells. Resolving this mosaic using single-cell gene expression would enable within-individual analyses of allele-specific regulation in development and disease. However…",
+      "inst": [
+        "toronto"
+      ],
+      "doi": "10.64898/2025.12.05.692676",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "A multi-omics dataset tracking the response of grassland soil microbial communities to dry-down",
+      "body": "Soil water content is a strong determinant of belowground microbial function; however, the influence of soil drying rate on microbial community activity is rarely observed. Here, we present multi-omics data from a laboratory incubation in which Mediterranean grassland soil microcosms containing rhizosphere inputs from …",
+      "inst": [
+        "berkeley"
+      ],
+      "doi": "10.64898/2026.12.10.772063",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Conformational convergence of structurally distinct cancer-associated GLUT5 mutations promote fructose capture and retention",
+      "body": "GLUT5 (SLC2A5) is frequently upregulated in tumors, but the functional consequences of cancer-associated missense variation in this fructose transporter remain largely unexplored. Here, we combined raw and conservation-weighted three-dimensional mutation clustering with elastic-network analysis, state-specific conserve…",
+      "inst": [
+        "karolinska"
+      ],
+      "doi": "10.64898/2026.12.08.771892",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "molecular biology",
+      "title": "Divergent Oxgr1a succinate receptors mark ionocyte and myogenic compartments in zebrafish",
+      "body": "Succinate functions as both a tricarboxylic acid cycle intermediate and an extracellular metabolic stress signal, yet its sensing mechanisms outside mammals remain poorly defined. Here we define a succinate-sensing system of G protein-coupled receptors (GPCRs) in zebrafish. Using motif-guided candidate discovery and fu…",
+      "inst": [
+        "copenhagen"
+      ],
+      "doi": "10.64898/2026.12.11.772893",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "molecular biology",
+      "title": "Insulin is predominantly anti-catabolic, not anabolic, for circulating nutrient stores",
+      "body": "Insulin is classically defined as an anabolic hormone, promoting storage of circulating nutrients. Although mechanistic links from insulin to biosynthetic pathways controlling nutrient storage are well established, the magnitude by which insulin impacts functional outputs of these pathways remains unclear. Here, using …",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.07.772023",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
+      "body": "High-risk human papillomavirus infection causes approximately 5% of human cancers, and no mechanism-based therapy exists to treat HPV-associated precancerous lesions or cancers. High-risk HPV E6 and E7 oncoproteins are necessary and sufficient to immortalize human keratinocytes, but the host genes that enable or inhibi…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.11.773250",
+      "date": "2026-12-13"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "evolutionary biology",
+      "title": "A pilot-passengers LINE system generates chromatin and cis-regulatory variation in a fungal pathogen",
+      "body": "Transposable elements (TEs) are potent drivers of genome evolution, generating structural, epigenomic and regulatory variation. Yet uncontrolled transposition threatens genome integrity, prompting the evolution of host defences, including cytosine methylation (5mC), that constrain TE activity. These defences are repeat…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.07.771817",
+      "date": "2026-12-13"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "A spectre from the past: accurate, robust and frugal inference of population size history and structure from whole genome sequences with IBSpector",
+      "body": "Inferring the history of effective population size from genomic data is a difficult task because information about the population dynamics is obfuscated by the stochastic nature of the coalescent process with recombination and mutation. Current methods remain prone to artifacts due to the difficulties in selecting an a…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.1101/2023.09.20.558510",
+      "date": "2026-12-13"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "SOX9 stabilizes a stem-like premalignant state through selective cBAF recruitment",
+      "body": "Oncogenic mutations are widespread in normal epithelia, yet few clones acquire differentiation-resistant states that permit tumor initiation. Here, we identify a transferable SOX9 C-terminal module that recruits SMARCB1-containing canonical BAF (cBAF) complexes to establish stem-like enhancer states during colorectal c…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.11.09.765385",
+      "date": "2026-12-13"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "Single-specimen long-read genomics uncovers diverse patterns of genome evolution across tardigrades",
+      "body": "Tardigrades, commonly known as water bears, are microscopic ecdysozoan animals famous for their ability to withstand extreme environmental conditions, including long-term desiccation and freezing. Understanding the mechanistic basis of tardigrade extremotolerance promises to impact advances in healthcare and biotechnol…",
+      "inst": [
+        "sanger"
+      ],
+      "doi": "10.64898/2026.12.12.773528",
+      "date": "2026-12-13"
     }
   ]
 }
