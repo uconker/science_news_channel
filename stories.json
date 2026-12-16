@@ -1,20 +1,30 @@
 {
-  "generated_at": "2026-12-16T02:08:16.049985+00:00",
+  "generated_at": "2026-12-16T16:57:40.375371+00:00",
   "institutions": {
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
     },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
     },
-    "toronto": {
-      "name": "University of Toronto",
-      "lat": 43.66,
-      "lon": -79.4
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
     },
     "karolinska": {
       "name": "Karolinska Institute, Stockholm",
@@ -26,20 +36,15 @@
       "lat": 52.08,
       "lon": 0.19
     },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
+    "toronto": {
+      "name": "University of Toronto",
+      "lat": 43.66,
+      "lon": -79.4
     },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     },
     "copenhagen": {
       "name": "University of Copenhagen",
@@ -69,6 +74,18 @@
       "id": 1,
       "cat": "science",
       "subject": "neuroscience",
+      "title": "A dimensional link between gain-loss economic preferences and psychopathology",
+      "body": "Human decision-makers differ in how they value and trade off reward, risk, and information when evaluating future gains and losses, and these preferences are central to well-being. However, how multi-attribute economic valuation relates to psychopathology remains unclear. Here, 1,954 individuals completed a transdiagno…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.09.09.750300",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 2,
+      "cat": "science",
+      "subject": "neuroscience",
       "title": "Striatal stroke in mice causes orofacial and swallowing deficits that recover through compensation rather than restitution",
       "body": "Subcortical stroke is common and often impairs orofacial function, including speech and swallowing, yet preclinical stroke research has focused largely on cortical infarcts and limb movement. We developed a focal photothrombotic infarct of the ventrolateral striatum (VLS) in mice and characterized the resulting orofaci…",
       "inst": [
@@ -78,7 +95,7 @@
       "date": "2026-12-14"
     },
     {
-      "id": 2,
+      "id": 3,
       "cat": "science",
       "subject": "developmental biology",
       "title": "Force regulates mitotic entry timing during Drosophila gastrulation",
@@ -90,7 +107,7 @@
       "date": "2026-12-14"
     },
     {
-      "id": 3,
+      "id": 4,
       "cat": "science",
       "subject": "bioinformatics",
       "title": "XC-ID: rapid, de novo identification of the active X chromosome in single-cell RNA-seq",
@@ -102,7 +119,7 @@
       "date": "2026-12-14"
     },
     {
-      "id": 4,
+      "id": 5,
       "cat": "science",
       "subject": "microbiology",
       "title": "A multi-omics dataset tracking the response of grassland soil microbial communities to dry-down",
@@ -114,7 +131,19 @@
       "date": "2026-12-14"
     },
     {
-      "id": 5,
+      "id": 6,
+      "cat": "science",
+      "subject": "developmental biology",
+      "title": "4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the Early Mammalian Heart",
+      "body": "The formation of the mammalian heart requires the precise coordination of cardiac lineage specification, differentiation, and morphogenetic cell movements. However, how molecularly distinct cardiac progenitors spatially organize and acquire distinct morphogenetic behaviors to generate the complex architecture of the he…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.10.773117",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 7,
       "cat": "science",
       "subject": "bioinformatics",
       "title": "Conformational convergence of structurally distinct cancer-associated GLUT5 mutations promote fructose capture and retention",
@@ -126,7 +155,7 @@
       "date": "2026-12-14"
     },
     {
-      "id": 6,
+      "id": 8,
       "cat": "science",
       "subject": "molecular biology",
       "title": "Divergent Oxgr1a succinate receptors mark ionocyte and myogenic compartments in zebrafish",
@@ -138,19 +167,7 @@
       "date": "2026-12-14"
     },
     {
-      "id": 7,
-      "cat": "science",
-      "subject": "molecular biology",
-      "title": "Insulin is predominantly anti-catabolic, not anabolic, for circulating nutrient stores",
-      "body": "Insulin is classically defined as an anabolic hormone, promoting storage of circulating nutrients. Although mechanistic links from insulin to biosynthetic pathways controlling nutrient storage are well established, the magnitude by which insulin impacts functional outputs of these pathways remains unclear. Here, using …",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.12.07.772023",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 8,
+      "id": 9,
       "cat": "science",
       "subject": "cancer biology",
       "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
@@ -162,7 +179,7 @@
       "date": "2026-12-13"
     },
     {
-      "id": 9,
+      "id": 10,
       "cat": "science",
       "subject": "evolutionary biology",
       "title": "A pilot-passengers LINE system generates chromatin and cis-regulatory variation in a fungal pathogen",
@@ -174,7 +191,7 @@
       "date": "2026-12-13"
     },
     {
-      "id": 10,
+      "id": 11,
       "cat": "science",
       "subject": "genomics",
       "title": "A spectre from the past: accurate, robust and frugal inference of population size history and structure from whole genome sequences with IBSpector",
@@ -186,7 +203,7 @@
       "date": "2026-12-13"
     },
     {
-      "id": 11,
+      "id": 12,
       "cat": "science",
       "subject": "cancer biology",
       "title": "SOX9 stabilizes a stem-like premalignant state through selective cBAF recruitment",
@@ -198,7 +215,7 @@
       "date": "2026-12-13"
     },
     {
-      "id": 12,
+      "id": 13,
       "cat": "science",
       "subject": "genomics",
       "title": "Single-specimen long-read genomics uncovers diverse patterns of genome evolution across tardigrades",

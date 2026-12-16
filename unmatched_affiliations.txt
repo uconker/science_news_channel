@@ -130,6 +130,7 @@
 1 Department of Medical Biotechnology and Translational Medicine, University of Milano, Segrate, 20054, Italy;
 1 Department of Medical Oncology, West German Cancer Center, University Hospital Essen at the University Duisburg-Essen, Germany;
 1 Department of Medicine 2, Hematology/Oncology, Goethe University Frankfurt, Frankfurt am Main, Germany;
+1 Department of Medicine, Division of Cardiology, University of California San Diego, La Jolla;
 1 Department of Microbiology and Immunology, University of Miami Miller School of Medicine, Miami, FL, USA;
 1 Department of Molecular Biology and Biotechnology, Tezpur University, 784028, Assam, India;
 1 Department of Molecular Life Sciences, University of Zurich, Zurich, Switzerland;
@@ -445,6 +446,7 @@
 1 The Ohio State University;
 1 The Pennsylvania State University;
 1 The Salk Institute for Biological Studies;
+1 The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University, Department of Anesthesiology and Perioperative Medicine, Wenzhou 325000, China;
 1 The University of Iowa;
 1 The University of North Carolina at Chapel Hill;
 1 The University of Osaka;
@@ -488,6 +490,7 @@
 1 Universitat Autonoma de Barcelona (UAB);
 1 Universitat Autonoma de Barcelona;
 1 Universite Bourgogne Europe, Institut Agro, CNRS, INRAE, UMR CSGA, Eye & Nutrition Research Group, 21000 Dijon, France;
+1 Universite de Montreal;
 1 Universite de Sherbrooke;
 1 Universite de Toulouse, IRD, PHARMADEV, Toulouse, France; Universite de Toulouse, CNRS, Molecular, Cellular and Developmental biology unit (MCD), Center for Integrative Biology (CBI), Toulouse, France;
 1 University College Dublin, Belfield, Dublin 4, Ireland;
@@ -986,6 +989,7 @@
 1Radboud Institute for Biological and Environmental Sciences (RIBES), Department of Plant & Animal Biology, Radboud University, Nijmegen, the Netherlands
 1School of Biological Sciences, Department of Ecology, Behavior, & Evolution, University of California San Diego, La Jolla, California, USA
 1School of Biological and Chemical Sciences, Faculty of Science and Engineering, Manchester Metropolitan University, Manchester, UK
+1School of Biomedical Sciences, Faculty of Medicine and Health, University of New South Wales, Sydney, NSW, Australia
 1School of Chemistry and Molecular Biosciences, The University of Queensland, Brisbane, QLD, Australia
 1School of Engineering and Technology, University of Washington Tacoma, Tacoma, WA, USA
 1School of Human Kinetics, University of Ottawa, Ottawa, Ontario, Canada School of Kinesiology and Health studies, Queen’s University, Kingston, Ontario, Canada
@@ -1274,6 +1278,7 @@
 2 Institut de Biologie de l'École Normale Supérieure, Inserm U1024, CNRS UMR8197
 2 Institut de biologie de l Ecole normale superieure (IBENS), Ecole normale superieure, CNRS, INSERM, Universite PSL, 46 rue d Ulm, 75 005 Paris, France;
 2 Institute Jean-Pierre Bourgin for Plant Sciences, INRAE-AgroParisTech, University Paris-Saclay, Route de St-Cyr (RD10), 78026 Versailles Cedex, France
+2 Institute for Applied Mathematics Mauro Picone;
 2 Institute for Bioengineering of Catalonia (IBEC);
 2 Institute for Biomedical Research Sols-Morreale (IIBM), Spanish National Research Council (CSIC)-Universidad Autonoma de Madrid, Madrid, Spain;
 2 Institute for Fundamental Biomedical Research, BSRC Alexander Fleming, 16672 Vari, Greece;
@@ -1403,6 +1408,7 @@
 2 New York University
 2 Newcastle University;
 2 Nizam's Institute of Medical Sciences;
+2 Northeastern Univ.
 2 Northeastern University;
 2 Obafemi Awolowo University Teaching Hospitals Complex;
 2 Ohio State University;
@@ -1482,6 +1488,7 @@
 2 T.J. Watson Research Center, IBM Research
 2 Technical University of Berlin;
 2 Temple University School of Medicine
+2 Texas AM University
 2 The Cooper Union
 2 The Fifth Medical Center of Chinese PLA General Hospital;
 2 The First Affiliated Hospital of Shandong First Medical University (Shandong Provincial Qianfoshan Hospital);
@@ -1493,6 +1500,7 @@
 2 The Pennsylvania State University; University of Michigan
 2 The Research Center for Integrative Evolutionary Science, The Graduate University for Advanced Studies, SOKENDAI, Kanagawa, Japan;
 2 The Sainsbury Laboratory;
+2 The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University, Zhejiang Engineering Research Center for Innovation and Application of Intelligent Radiotherapy Technology, Wenzhou 325000, China;
 2 The Second Hospital of Nanjing
 2 The Technical University of Munich;
 2 The University of Arizona;
@@ -1667,6 +1675,7 @@
 2 Vrije Universiteit Brussel (VUB);
 2 Wadsworth Center, New York State Department of Health
 2 Walker Department of Mechanical Engineering, The University of Texas at Austin;
+2 Washington University School of Medicine
 2 Washington University in Saint Louis;
 2 Washington University in St. Louis;
 2 West Island School, Hong Kong
@@ -1807,6 +1816,7 @@
 2Erlangen Graduate School in Advanced Optical Technologies (SAOT), Erlangen, Germany;
 2Faculty of Life and Environmental Sciences, University of Tsukuba, Ibaraki, Japan
 2Future Network of Intelligence Institute, the Chinese University of Hong Kong (Shenzhen), Shenzhen, China
+2Garvan Institute of Medical Research, Darlinghurst, Sydney, NSW, Australia
 2Gladstone Institute of Data Science and Biotechnology; San Francisco, CA, USA
 2Graduate Program in Biochemistry of Health and Disease, Graduate School of Biomedical Sciences and Professional Studies, College of Medicine, Drexel University, Philadelphia, PA, USA
 2Graduate School of Environmental, Life, Natural Science and Technology, Okayama University, Okayama, Japan
@@ -2069,6 +2079,7 @@
 3 Indian Institute of Technology Kanpur
 3 Indian Statistical Institute, Kolkata;
 3 Indiana University School of Medicine
+3 Infrastructure Solution Group, Lenovo;
 3 Institut Denis Poisson, University of Tours, Tours, France
 3 Institut Pasteur Korea;
 3 Institute For Stem Cell Biology and Regenerative Medicine;
@@ -2225,6 +2236,7 @@
 3 Technische Universitaet Berlin;
 3 Texas A&M University;
 3 The First Affiliated Hospital of Sun Yat-sen University;
+3 The First Affiliated Hospital of Wenzhou Medical University, Department of Radiation and Medical Oncology, Wenzhou 325000, China
 3 The Hong Kong University of Science and Technology (Guangzhou);
 3 The Hospital for Sick Children
 3 The Jackson Laboratory, Bar Harbor, ME, USA;
@@ -2298,6 +2310,7 @@
 3 University of Pretoria;
 3 University of Regensburg;
 3 University of Southern California
+3 University of Southern California;
 3 University of Stirling;
 3 University of Tennessee Health Science Center, Memphis, TN;
 3 University of Tennessee-Knoxville
@@ -2475,6 +2488,7 @@
 3School of Human Kinetics, University of Ottawa, Ottawa, Ontario, Canada
 3School of Medicine, Duke University, Durham, NC, USA
 3School of Science and Engineering, the Chinese University of Hong Kong (Shenzhen), Shenzhen, China
+3School of Science and Health, Western Sydney University, Sydney, NSW, Australia
 3Shanghai Key Laboratory of Plant Functional Genomics and Resources, Shanghai Chenshan Botanical Garden, Shanghai Chenshan Plant Science Research Center, CAS Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai, China
 3Smithsonian Tropical Research Institute, Panama City, Panamá
 3St. John’s University College of Pharmacy and Health Sciences, Department of Pharmaceutical Sciences, Queens, NY, USA
@@ -2540,6 +2554,7 @@
 4 College of artificial intelligence, Harbin Institute of Technology, Shenzhen, China;
 4 Computational Science Research Center, San Diego State University, San Diego, California, USA; Department of Mathematics and Statistics, San Diego State University, San Diego, California, USA;
 4 Computational and Systems Biology Program, Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, N.Y. 10065, United States;
+4 Concordia University;
 4 Cornell University;
 4 Croatian Institute for Brain Research, University of Zagreb;
 4 Daegu-Gyeongbuk Medical Innovation Foundation;
@@ -2714,6 +2729,7 @@
 4 Shandong First Medical University & Shandong Academy of Medical Sciences
 4 Shanghai Center for Systems Biomedicine, Key Laboratory of Systems Biomedicine, Ministry of Education, Tong Ren Hospital, Shanghai Jiao Tong University, Shanghai, China, and, Shanghai Key Laboratory of Flexible Medical Robotics, Tong Ren Hospital, Shangha
 4 Sichuan Agricultural University, Yaan, China;
+4 Skaggs School of Pharmacy and Pharmaceutical Sciences, Department of Pharmacology, School of Medicine, University of California San Diego, La Jolla, CA, USA.
 4 Societe d'Etudes Ornithologiques de la Reunion;
 4 Sorbonne Universite
 4 Soybean Innovation Lab, University of Illinois at Urbana-Champaign, Urbana, IL, USA
@@ -2905,6 +2921,7 @@
 4Shaanxi Engineering Research Center of Medical and Health Big Data, Xi’an Jiaotong University, Xi’an, Shaanxi 710049, China
 4Shanghai Zelixir Biotech Co. Ltd, Shanghai, 201210, Shanghai, China
 4Soybean and Field Crop Applied Genomics Research Unit, Institute of Crop Science, National Agriculture and Food Research Organization, Ibaraki, Japan
+4St Vincent’s Clinical School, UNSW Medicine, University of New South Wales, Sydney, NSW, Australia
 4Starch Technologies, Co., Ltd. Akita, Japan
 4The Jockey Club School of Public Health and Primary Care, The Chinese University of Hong Kong, Hong Kong SAR, China
 4UK DRI at Imperial College London, London, UK
@@ -2982,6 +2999,7 @@
 5 Division of Hematology and Medical Oncology, Department of Internal Medicine, Mayo Clinic Jacksonville, FL, USA;
 5 Division of Pathology, Exploratory Oncology Research & Clinical Trial Center, National Cancer Center, Kashiwa, Japan;
 5 Douglas Mental Health University Institute;
+5 Dynamique du Langage CNRS
 5 Ecole de technologie superieure ETS, Montreal, QC, Canada
 5 Electron Microscope Facility, San Diego State University, San Diego, California, USA;
 5 Electron Microscopy Core Facility, EMBL, Meyerhofstrasse 1, 69117 Heidelberg, Germany;
@@ -3191,6 +3209,7 @@
 5Structure et Instabilité des Génomes (StrInG), Muséum National d’Histoire Naturelle, INSERM, CNRS, Alliance Sorbonne Université, 75005 Paris, France
 5Surrey Sleep Research Centre (SSRC), University of Surrey, Guildford, UK
 5Swiss Bioinformatics Institute, University of Geneva, Geneva, Switzerland
+5The Kinghorn Cancer Centre, Darlinghurst, Sydney, NSW, Australia
 5Toyo Institute of Food Technology
 5University Of British Columbia
 5University of the Sunshine Coast, Sippy Downs, QLD 4556, Australia
@@ -3376,6 +3395,7 @@
 6School of Biomolecular Science and Engineering, Vidyasirimedhi Institute of Science and Technology (VISTEC), Rayong 21210, Thailand
 6Seychelles Island Foundation, Aldabra, Seychelles
 6TUM School of Engineering and Design, Department of Materials Engineering, Technical University of Munich, Garching, Germany.
+6UNSW Artificial Intelligence Institute, University of New South Wales, Sydney, NSW, Australia
 6Université de Picardie Jules Verne, Amiens, France
 6Weill Cornell Medicine, New York, NY 10065, USA
 6WildGenes Laboratory, Royal Zoological Society of Scotland, Edinburgh, United Kingdom
@@ -3487,6 +3507,7 @@
 7Foundation for Research on Information Technologies in Society (IT’IS), Zurich, Switzerland
 7Genomics Facility, Istituto Italiano di Tecnologia (IIT), Genoa, Italy
 7Imperial University, London
+7Ingham Institute for Applied Medical Research, Liverpool, NSW, Australia
 7Institute for Cellular and Molecular Biology, Department of Molecular Biosciences, University of Texas, 2500 Speedway, Austin, TX, 78712, USA
 7Montreal Clinical Research Institute, Université de Montréal, Montréal, Québec, Canada
 7National Center for Applied Mathematics, Chongqing Normal University, Chongqing, 401331, China.
@@ -4453,6 +4474,7 @@ Cincinnati Children's Hospital Medical Center
 Cincinnati Children's Hospital Medical Center, University of Cincinnati
 Cincinnati Children's Hospital Medical Center/University of Cincinnati
 Cinvestav
+Circul'Egg
 City College of New York
 City St George's, University of London
 City University of Hong Kong
