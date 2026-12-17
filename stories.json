@@ -1,55 +1,35 @@
 {
-  "generated_at": "2026-12-16T16:57:40.375371+00:00",
+  "generated_at": "2026-12-17T12:43:09.923576+00:00",
   "institutions": {
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
-    },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
     },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
     },
     "mit": {
       "name": "MIT",
       "lat": 42.36,
       "lon": -71.09
     },
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "sanger": {
-      "name": "Wellcome Sanger Institute, Hinxton",
-      "lat": 52.08,
-      "lon": 0.19
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     },
     "toronto": {
       "name": "University of Toronto",
       "lat": 43.66,
       "lon": -79.4
     },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
     },
     "harvard": {
       "name": "Harvard University",
@@ -65,7 +45,8 @@
       "title": "A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease",
       "body": "The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) papain-like protease (PLpro) is essential for replication and counteracts host immune signaling, making it an attractive yet underexploited antiviral target. Here we report the use of random non-standard peptides integrated discovery (RaPID) to identify t…",
       "inst": [
-        "tokyo"
+        "tokyo",
+        "oxford"
       ],
       "doi": "10.64898/2026.12.09.772549",
       "date": "2026-12-14"
@@ -129,102 +110,6 @@
       ],
       "doi": "10.64898/2026.12.10.772063",
       "date": "2026-12-14"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "developmental biology",
-      "title": "4D Spatiotemporal Multiomic Analyses Reveal Morphogenetic Mechanisms Forming the Early Mammalian Heart",
-      "body": "The formation of the mammalian heart requires the precise coordination of cardiac lineage specification, differentiation, and morphogenetic cell movements. However, how molecularly distinct cardiac progenitors spatially organize and acquire distinct morphogenetic behaviors to generate the complex architecture of the he…",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.12.10.773117",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Conformational convergence of structurally distinct cancer-associated GLUT5 mutations promote fructose capture and retention",
-      "body": "GLUT5 (SLC2A5) is frequently upregulated in tumors, but the functional consequences of cancer-associated missense variation in this fructose transporter remain largely unexplored. Here, we combined raw and conservation-weighted three-dimensional mutation clustering with elastic-network analysis, state-specific conserve…",
-      "inst": [
-        "karolinska"
-      ],
-      "doi": "10.64898/2026.12.08.771892",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "molecular biology",
-      "title": "Divergent Oxgr1a succinate receptors mark ionocyte and myogenic compartments in zebrafish",
-      "body": "Succinate functions as both a tricarboxylic acid cycle intermediate and an extracellular metabolic stress signal, yet its sensing mechanisms outside mammals remain poorly defined. Here we define a succinate-sensing system of G protein-coupled receptors (GPCRs) in zebrafish. Using motif-guided candidate discovery and fu…",
-      "inst": [
-        "copenhagen"
-      ],
-      "doi": "10.64898/2026.12.11.772893",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "cancer biology",
-      "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
-      "body": "High-risk human papillomavirus infection causes approximately 5% of human cancers, and no mechanism-based therapy exists to treat HPV-associated precancerous lesions or cancers. High-risk HPV E6 and E7 oncoproteins are necessary and sufficient to immortalize human keratinocytes, but the host genes that enable or inhibi…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.12.11.773250",
-      "date": "2026-12-13"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "A pilot-passengers LINE system generates chromatin and cis-regulatory variation in a fungal pathogen",
-      "body": "Transposable elements (TEs) are potent drivers of genome evolution, generating structural, epigenomic and regulatory variation. Yet uncontrolled transposition threatens genome integrity, prompting the evolution of host defences, including cytosine methylation (5mC), that constrain TE activity. These defences are repeat…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.12.07.771817",
-      "date": "2026-12-13"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "genomics",
-      "title": "A spectre from the past: accurate, robust and frugal inference of population size history and structure from whole genome sequences with IBSpector",
-      "body": "Inferring the history of effective population size from genomic data is a difficult task because information about the population dynamics is obfuscated by the stochastic nature of the coalescent process with recombination and mutation. Current methods remain prone to artifacts due to the difficulties in selecting an a…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.1101/2023.09.20.558510",
-      "date": "2026-12-13"
-    },
-    {
-      "id": 12,
-      "cat": "science",
-      "subject": "cancer biology",
-      "title": "SOX9 stabilizes a stem-like premalignant state through selective cBAF recruitment",
-      "body": "Oncogenic mutations are widespread in normal epithelia, yet few clones acquire differentiation-resistant states that permit tumor initiation. Here, we identify a transferable SOX9 C-terminal module that recruits SMARCB1-containing canonical BAF (cBAF) complexes to establish stem-like enhancer states during colorectal c…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.11.09.765385",
-      "date": "2026-12-13"
-    },
-    {
-      "id": 13,
-      "cat": "science",
-      "subject": "genomics",
-      "title": "Single-specimen long-read genomics uncovers diverse patterns of genome evolution across tardigrades",
-      "body": "Tardigrades, commonly known as water bears, are microscopic ecdysozoan animals famous for their ability to withstand extreme environmental conditions, including long-term desiccation and freezing. Understanding the mechanistic basis of tardigrade extremotolerance promises to impact advances in healthcare and biotechnol…",
-      "inst": [
-        "sanger"
-      ],
-      "doi": "10.64898/2026.12.12.773528",
-      "date": "2026-12-13"
     }
   ]
 }
