@@ -1,115 +1,92 @@
 {
-  "generated_at": "2026-12-17T12:43:09.923576+00:00",
+  "generated_at": "2026-12-18T12:20:21.195552+00:00",
   "institutions": {
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
+    "embl": {
+      "name": "EMBL Heidelberg",
+      "lat": 49.42,
+      "lon": 8.62
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "weizmann": {
+      "name": "Weizmann Institute of Science",
+      "lat": 31.91,
+      "lon": 34.81
     },
     "oxford": {
       "name": "University of Oxford",
       "lat": 51.75,
       "lon": -1.25
     },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
-    },
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
-    },
-    "toronto": {
-      "name": "University of Toronto",
-      "lat": 43.66,
-      "lon": -79.4
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "biochemistry",
-      "title": "A Potent Lariat Peptide that Selectively Inhibits the SARS-CoV-2 Papain-Like Protease",
-      "body": "The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) papain-like protease (PLpro) is essential for replication and counteracts host immune signaling, making it an attractive yet underexploited antiviral target. Here we report the use of random non-standard peptides integrated discovery (RaPID) to identify t…",
+      "subject": "neuroscience",
+      "title": "Functional organization of RNA compartmentalization at the synapse",
+      "body": "Synaptic remodeling requires the rapid local synthesis of proteins that function together in complexes and signaling pathways. Whether transcripts encoding related machinery localize together at individual synapses remains unclear. Using droplet-based barcoding, we profiled mRNAs in over 500,000 synaptosomes from human…",
       "inst": [
-        "tokyo",
-        "oxford"
+        "harvard"
       ],
-      "doi": "10.64898/2026.12.09.772549",
-      "date": "2026-12-14"
+      "doi": "10.64898/2026.12.12.773597",
+      "date": "2026-12-15"
     },
     {
       "id": 1,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "A dimensional link between gain-loss economic preferences and psychopathology",
-      "body": "Human decision-makers differ in how they value and trade off reward, risk, and information when evaluating future gains and losses, and these preferences are central to well-being. However, how multi-attribute economic valuation relates to psychopathology remains unclear. Here, 1,954 individuals completed a transdiagno…",
+      "title": "Single-cell transcriptomic profiling of the developing human cortex in 22q11.2 deletion syndrome",
+      "body": "222q11.2 deletion syndrome (22q11.2DS) is the most diagnosed human microdeletion and the single strongest genetic risk factor for schizophrenia, yet the cellular and molecular changes that predispose the developing human brain to neuropsychiatric diseases remain poorly defined. Here we present a single-cell RNA-sequenc…",
       "inst": [
         "stanford"
       ],
-      "doi": "10.64898/2026.09.09.750300",
-      "date": "2026-12-14"
+      "doi": "10.64898/2026.12.11.772975",
+      "date": "2026-12-15"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Striatal stroke in mice causes orofacial and swallowing deficits that recover through compensation rather than restitution",
-      "body": "Subcortical stroke is common and often impairs orofacial function, including speech and swallowing, yet preclinical stroke research has focused largely on cortical infarcts and limb movement. We developed a focal photothrombotic infarct of the ventrolateral striatum (VLS) in mice and characterized the resulting orofaci…",
+      "subject": "physiology",
+      "title": "Adaptive metabolic and functional properties of individual-specific atrial regions favor long-term maintenance of atrial fibrillation",
+      "body": "Background: Current evidence supports the role of a limited number of atrial regions, termed drivers, in sustaining persistent atrial fibrillation (PsAF). However, the intrinsic and adaptive mechanisms that define these regions remain incompletely understood. We aimed to demonstrate that distinct structural, electrophy…",
       "inst": [
-        "harvard"
+        "oxford"
       ],
-      "doi": "10.64898/2026.12.12.772431",
-      "date": "2026-12-14"
+      "doi": "10.64898/2026.12.10.773136",
+      "date": "2026-12-15"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "developmental biology",
-      "title": "Force regulates mitotic entry timing during Drosophila gastrulation",
-      "body": "Cell division and cell shape changes drive tissue morphogenesis. Cell division is tightly regulated by biochemical factors that influence the cell cycle. Past work in our lab showed how contractility of mesoderm cells influences cell division orientation during Drosophila gastrulation. Whether contractile forces that d…",
+      "subject": "systems biology",
+      "title": "Calibrating the saturating-removal model of aging from survival data: exact likelihood, identifiability and intervention effects",
+      "body": "The saturating-removal (SR) model describes aging as damage that is produced at a rising rate, removed by a saturating process and perturbed by noise, with death when damage crosses a threshold. It explains the shape of survival curves across species, and is increasingly used to ask which damage process an intervention…",
       "inst": [
-        "mit"
+        "weizmann"
       ],
-      "doi": "10.64898/2026.11.12.766297",
-      "date": "2026-12-14"
+      "doi": "10.64898/2026.12.13.769411",
+      "date": "2026-12-15"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "XC-ID: rapid, de novo identification of the active X chromosome in single-cell RNA-seq",
-      "body": "In female mammals, one X chromosome is randomly silenced in each cell early in development, making tissues mosaics of maternal-X- and paternal-X-active cells. Resolving this mosaic using single-cell gene expression would enable within-individual analyses of allele-specific regulation in development and disease. However…",
+      "subject": "cell biology",
+      "title": "Notch restrains ERK pulse frequency, and ERK maintains Notch ligands in primary human keratinocytes",
+      "body": "ERK MAPK and Notch signaling both play important roles in regulating the epidermal stem cell compartment, with ERK activity required for stem cell maintenance and Notch activation promoting the onset of differentiation. To investigate how these two pathways interact and on what timescale, we performed live-cell imaging…",
       "inst": [
-        "toronto"
+        "embl"
       ],
-      "doi": "10.64898/2025.12.05.692676",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "A multi-omics dataset tracking the response of grassland soil microbial communities to dry-down",
-      "body": "Soil water content is a strong determinant of belowground microbial function; however, the influence of soil drying rate on microbial community activity is rarely observed. Here, we present multi-omics data from a laboratory incubation in which Mediterranean grassland soil microcosms containing rhizosphere inputs from …",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.12.10.772063",
-      "date": "2026-12-14"
+      "doi": "10.64898/2026.12.12.773542",
+      "date": "2026-12-15"
     }
   ]
 }
