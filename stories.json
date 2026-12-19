@@ -1,92 +1,191 @@
 {
-  "generated_at": "2026-12-18T12:20:21.195552+00:00",
+  "generated_at": "2026-12-19T11:45:47.151408+00:00",
   "institutions": {
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
     "embl": {
       "name": "EMBL Heidelberg",
       "lat": 49.42,
       "lon": 8.62
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
     },
     "harvard": {
       "name": "Harvard University",
       "lat": 42.37,
       "lon": -71.12
     },
-    "weizmann": {
-      "name": "Weizmann Institute of Science",
-      "lat": 31.91,
-      "lon": 34.81
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Functional organization of RNA compartmentalization at the synapse",
-      "body": "Synaptic remodeling requires the rapid local synthesis of proteins that function together in complexes and signaling pathways. Whether transcripts encoding related machinery localize together at individual synapses remains unclear. Using droplet-based barcoding, we profiled mRNAs in over 500,000 synaptosomes from human…",
+      "subject": "bioinformatics",
+      "title": "Protein language models do not share a universal latent space geometry",
+      "body": "Protein language models (PLMs) embed proteins as points in high-dimensional latent spaces that serve as input to many protein prediction tasks. However, whether PLMs trained on sequence, structure or both converge on a common representation of proteins is unknown. Here, we compare eleven latent spaces from five PLM fam…",
       "inst": [
-        "harvard"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.12.773597",
-      "date": "2026-12-15"
+      "doi": "10.64898/2026.12.14.773857",
+      "date": "2026-12-16"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Single-cell transcriptomic profiling of the developing human cortex in 22q11.2 deletion syndrome",
-      "body": "222q11.2 deletion syndrome (22q11.2DS) is the most diagnosed human microdeletion and the single strongest genetic risk factor for schizophrenia, yet the cellular and molecular changes that predispose the developing human brain to neuropsychiatric diseases remain poorly defined. Here we present a single-cell RNA-sequenc…",
+      "subject": "bioinformatics",
+      "title": "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
+      "body": "Accurate biome annotation is essential to discover, integrate, and reuse metagenomic datasets, yet this metadata often remains incomplete or inconsistent in public repositories. Tools that infer biomes from microbial composition alone can be misled, because distinct environments may host similar communities. We present…",
       "inst": [
-        "stanford"
+        "embl"
       ],
-      "doi": "10.64898/2026.12.11.772975",
-      "date": "2026-12-15"
+      "doi": "10.64898/2026.12.14.773876",
+      "date": "2026-12-16"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "physiology",
-      "title": "Adaptive metabolic and functional properties of individual-specific atrial regions favor long-term maintenance of atrial fibrillation",
-      "body": "Background: Current evidence supports the role of a limited number of atrial regions, termed drivers, in sustaining persistent atrial fibrillation (PsAF). However, the intrinsic and adaptive mechanisms that define these regions remain incompletely understood. We aimed to demonstrate that distinct structural, electrophy…",
+      "subject": "neuroscience",
+      "title": "White Matter Tracts of All Great Apes Reveal Remodeling of Ancestral Circuits for Human Language",
+      "body": "As brain tissue does not fossilize, human cognitive network evolution must be inferred from living species. We recently found the middle-temporal connection of the arcuate fasciculus, the major human language pathway, in chimpanzees, but two species cannot distinguish continuity from convergence. Using ultra-high-resol…",
       "inst": [
-        "oxford"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.10.773136",
-      "date": "2026-12-15"
+      "doi": "10.64898/2026.12.15.774118",
+      "date": "2026-12-16"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "systems biology",
-      "title": "Calibrating the saturating-removal model of aging from survival data: exact likelihood, identifiability and intervention effects",
-      "body": "The saturating-removal (SR) model describes aging as damage that is produced at a rising rate, removed by a saturating process and perturbed by noise, with death when damage crosses a threshold. It explains the shape of survival curves across species, and is increasingly used to ask which damage process an intervention…",
+      "subject": "neuroscience",
+      "title": "Interocular anti-correlation induces eye-specific domains throughout the macaque visual hierarchy",
+      "body": "Ocular dominance (OD) domains in primary visual cortex (V1) form through activity-dependent competition between inputs from the two eyes. Segregation into functional domains occurs beyond V1, not by ocular dominance, but by color, disparity and orientation in V2, disparity in V3, color and disparity in V4, and by objec…",
       "inst": [
-        "weizmann"
+        "harvard"
       ],
-      "doi": "10.64898/2026.12.13.769411",
-      "date": "2026-12-15"
+      "doi": "10.64898/2026.12.14.773963",
+      "date": "2026-12-16"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "cell biology",
-      "title": "Notch restrains ERK pulse frequency, and ERK maintains Notch ligands in primary human keratinocytes",
-      "body": "ERK MAPK and Notch signaling both play important roles in regulating the epidermal stem cell compartment, with ERK activity required for stem cell maintenance and Notch activation promoting the onset of differentiation. To investigate how these two pathways interact and on what timescale, we performed live-cell imaging…",
+      "subject": "neuroscience",
+      "title": "A vibrotactile stimulation chamber for awake rats",
+      "body": "Background: Vibrotactile coordinated reset (vCR) delivers patterned 250 Hz stimuli to the fingertips and has shown clinical feasibility in Parkinson's disease, motivating direct recordings of neuronal responses to these stimuli in awake animals. New method: We built a vibrotactile chamber with a triaxial accelerometer …",
       "inst": [
-        "embl"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.12.12.773542",
-      "date": "2026-12-15"
+      "doi": "10.64898/2026.12.14.774005",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "immunology",
+      "title": "Itk deficiency reveals essential roles for IL-2 for metabolic reprogramming, effector function and global CD4+ T-cell activation",
+      "body": "IL-2 inducible T cell kinase (Itk) is critical for T-cell receptor (TCR)-induced activation of phospholipase-Cg;. However, consequences of Itk-deficiency remain incompletely understood. Itk-/- Th9 cells exhibit severe functional defects resulting from impaired production of IL-2, a cytokine with multiple functions in T…",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.14.773915",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "molecular biology",
+      "title": "Characterization of Biomarker Expression Profiles in Aged Mice Following Radiation Exposure",
+      "body": "Introduction: Developing biodosimetry diagnostic algorithms robust enough for successful application across the general human population, including sex, age, genetic heterogeneity, and comorbidities, remains a challenge for mass-casualty medical management. In the current study, aged mice were used to characterize chan…",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.14.773899",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+      "body": "Large language models (LLMs) show promise for automated single-cell RNA sequencing annotation, but their performance in cancer datasets and dependence on upstream computational workflows remain poorly characterised. We benchmarked five LLM agents across 73 datasets spanning 14 tumour types, evaluating end-to-end agents…",
+      "inst": [
+        "ucl"
+      ],
+      "doi": "10.64898/2026.12.14.773953",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "genetics",
+      "title": "A large-effect locus on chromosome 4 underlies circadian feeding rhythmicity in pigs",
+      "body": "Circadian feeding rhythmicity reflects the distribution of feed intake across the daily 24-hour cycle. Regular feeding-fasting cycles play an important role in regulating metabolism and maintaining health, but endogenous and environmental factors can disrupt the normal circadian pattern of feed intake. Here, we quantif…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.09.01.748529",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "genomics",
+      "title": "Ribosomal DNA Arrays Define Genetic and Epigenetic States of Their Copies in Mice",
+      "body": "Mouse ribosomal DNA (rDNA) comprises hundreds of copies in arrays on several chromosomes, some silenced by methylation. Whether methylation depends on sequence variation or chromosomal position has been unresolved, because rDNA arrays consist of homogeneous repeats. Using long reads, we profiled the sequence and CpG me…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.14.773820",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "plant biology",
+      "title": "Egg-accessory cells show evolutionary parallels in sperm and pollen tube guidance",
+      "body": "Successful fertilization requires precise encounters between male and female gametes. Across land plant evolution, guidance shifted from motile sperm to pollen tubes, but how female cells contribute to these contrasting guidance systems remains unclear. Here, we investigated sperm guidance in Cycas revoluta, a seed pla…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.15.774094",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "Lack of Tumor Growth Inhibition by Ivermectin in Preclinical Human Cancer Models",
+      "body": "Purpose: Based on reports of the antiparasitic drug ivermectin being repurposed to treat patients with cancer, we assessed the drug's ability to inhibit the growth of human and mouse tumor cell lines in appropriate in vitro and in vivo models at clinically achievable concentrations and in combination with the antiparas…",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.15.773906",
+      "date": "2026-12-16"
     }
   ]
 }
