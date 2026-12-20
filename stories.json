@@ -1,191 +1,177 @@
 {
-  "generated_at": "2026-12-19T11:45:47.151408+00:00",
+  "generated_at": "2026-12-20T11:53:22.941653+00:00",
   "institutions": {
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
     },
     "embl": {
       "name": "EMBL Heidelberg",
       "lat": 49.42,
       "lon": 8.62
     },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
-    },
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
-    },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
     },
     "mpi_generic": {
       "name": "Max Planck Institute",
       "lat": 48.14,
       "lon": 11.58
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "anu": {
+      "name": "Australian National University, Canberra",
+      "lat": -35.28,
+      "lon": 149.13
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Protein language models do not share a universal latent space geometry",
-      "body": "Protein language models (PLMs) embed proteins as points in high-dimensional latent spaces that serve as input to many protein prediction tasks. However, whether PLMs trained on sequence, structure or both converge on a common representation of proteins is unknown. Here, we compare eleven latent spaces from five PLM fam…",
+      "subject": "cancer biology",
+      "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
+      "body": "HPV-negative head and neck squamous cell carcinoma (HNSCC) lacks reliable biomarkers for early detection and molecular stratification. We recently described orphan non-coding RNAs (oncRNAs) as a class of cancer-emergent small RNAs that arise from cryptic promoters largely silent in normal tissues. Here, we define the c…",
       "inst": [
-        "mpi_generic"
+        "harvard"
       ],
-      "doi": "10.64898/2026.12.14.773857",
-      "date": "2026-12-16"
+      "doi": "10.64898/2025.12.20.695703",
+      "date": "2026-12-17"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
-      "body": "Accurate biome annotation is essential to discover, integrate, and reuse metagenomic datasets, yet this metadata often remains incomplete or inconsistent in public repositories. Tools that infer biomes from microbial composition alone can be misled, because distinct environments may host similar communities. We present…",
+      "subject": "plant biology",
+      "title": "Exometabolomics-transcriptomics reveals plant transporter-exudate associations",
+      "body": "Plants actively reshape the chemistry of the rhizosphere and phyllosphere through the release of specialized and primary metabolites, yet how stress-induced intracellular metabolic reprogramming is coupled to selective exudation remains poorly understood. Here we establish an integrated exometabolomics-transcriptomics …",
       "inst": [
-        "embl"
+        "copenhagen"
       ],
-      "doi": "10.64898/2026.12.14.773876",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.12.16.774508",
+      "date": "2026-12-17"
     },
     {
       "id": 2,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "White Matter Tracts of All Great Apes Reveal Remodeling of Ancestral Circuits for Human Language",
-      "body": "As brain tissue does not fossilize, human cognitive network evolution must be inferred from living species. We recently found the middle-temporal connection of the arcuate fasciculus, the major human language pathway, in chimpanzees, but two species cannot distinguish continuity from convergence. Using ultra-high-resol…",
+      "title": "Patterns of neuronal evolution revealed by examining the monoaminergic system of the predatory nematode Pristionchus pacificus",
+      "body": "Changes in neurotransmitter usage in homologous neurons may drive evolutionary adaptations in neural circuits across animal phylogeny. The predatory nematode Pristionchus pacificus can be used as a model system to examine nervous system evolution by comparing neurotransmitter expression with that of C. elegans and othe…",
       "inst": [
         "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.15.774118",
-      "date": "2026-12-16"
+      "doi": "10.1101/2025.10.16.682888",
+      "date": "2026-12-17"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Interocular anti-correlation induces eye-specific domains throughout the macaque visual hierarchy",
-      "body": "Ocular dominance (OD) domains in primary visual cortex (V1) form through activity-dependent competition between inputs from the two eyes. Segregation into functional domains occurs beyond V1, not by ocular dominance, but by color, disparity and orientation in V2, disparity in V3, color and disparity in V4, and by objec…",
+      "subject": "ecology",
+      "title": "A flexible modelling framework for estimating thermal tolerance and sensitivity",
+      "body": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, …",
       "inst": [
-        "harvard"
+        "anu"
       ],
-      "doi": "10.64898/2026.12.14.773963",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.07.16.738378",
+      "date": "2026-12-17"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "A vibrotactile stimulation chamber for awake rats",
-      "body": "Background: Vibrotactile coordinated reset (vCR) delivers patterned 250 Hz stimuli to the fingertips and has shown clinical feasibility in Parkinson's disease, motivating direct recordings of neuronal responses to these stimuli in awake animals. New method: We built a vibrotactile chamber with a triaxial accelerometer …",
+      "subject": "genomics",
+      "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
+      "body": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms …",
       "inst": [
-        "copenhagen"
+        "berkeley"
       ],
-      "doi": "10.64898/2026.12.14.774005",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.12.16.774678",
+      "date": "2026-12-17"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "immunology",
-      "title": "Itk deficiency reveals essential roles for IL-2 for metabolic reprogramming, effector function and global CD4+ T-cell activation",
-      "body": "IL-2 inducible T cell kinase (Itk) is critical for T-cell receptor (TCR)-induced activation of phospholipase-Cg;. However, consequences of Itk-deficiency remain incompletely understood. Itk-/- Th9 cells exhibit severe functional defects resulting from impaired production of IL-2, a cytokine with multiple functions in T…",
+      "subject": "genomics",
+      "title": "Decoding universal principles of codon-mediated regulation of gene expression",
+      "body": "Gene expression landscapes emerge from coordinated regulation of RNA and protein abundance, yet the sequence-level principles governing these processes remain poorly understood. Transcriptome-wide comparisons across seven representative species revealed consistent positive correlations between mRNA and protein abundanc…",
       "inst": [
-        "nih"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.12.14.773915",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.05.27.728126",
+      "date": "2026-12-17"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "molecular biology",
-      "title": "Characterization of Biomarker Expression Profiles in Aged Mice Following Radiation Exposure",
-      "body": "Introduction: Developing biodosimetry diagnostic algorithms robust enough for successful application across the general human population, including sex, age, genetic heterogeneity, and comorbidities, remains a challenge for mass-casualty medical management. In the current study, aged mice were used to characterize chan…",
+      "subject": "bioinformatics",
+      "title": "OrthoSimulator: Empirically trained simulations for ground-truth benchmarking of orthology inference",
+      "body": "Orthology inference methods often disagree, so benchmarking their accuracy is essential. Existing benchmarks such as the Quest for Orthologs benchmark service and OrthoBench are biologically grounded, but the true evolutionary histories of their genes are unknown. Simulations provide a complete ground truth, but are on…",
       "inst": [
-        "nih"
+        "oxford"
       ],
-      "doi": "10.64898/2026.12.14.773899",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.11.12.766176",
+      "date": "2026-12-17"
     },
     {
       "id": 7,
       "cat": "science",
       "subject": "bioinformatics",
-      "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
-      "body": "Large language models (LLMs) show promise for automated single-cell RNA sequencing annotation, but their performance in cancer datasets and dependence on upstream computational workflows remain poorly characterised. We benchmarked five LLM agents across 73 datasets spanning 14 tumour types, evaluating end-to-end agents…",
+      "title": "Segger: Fast and accurate cell segmentation of imaging-based spatial transcriptomics data",
+      "body": "The assignment of transcripts to their cells of origin in imaging-based spatial transcriptomics data remains inaccurate, despite being critical for downstream analysis. Current methods over- and under-segment cells, misassign transcripts, and scale poorly. We introduce Segger, a graph neural network based on a heteroge…",
       "inst": [
-        "ucl"
+        "embl"
       ],
-      "doi": "10.64898/2026.12.14.773953",
-      "date": "2026-12-16"
+      "doi": "10.1101/2025.03.14.643160",
+      "date": "2026-12-17"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "genetics",
-      "title": "A large-effect locus on chromosome 4 underlies circadian feeding rhythmicity in pigs",
-      "body": "Circadian feeding rhythmicity reflects the distribution of feed intake across the daily 24-hour cycle. Regular feeding-fasting cycles play an important role in regulating metabolism and maintaining health, but endogenous and environmental factors can disrupt the normal circadian pattern of feed intake. Here, we quantif…",
+      "subject": "bioengineering",
+      "title": "Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library",
+      "body": "Cyclotides are stable, disulfide-rich, backbone cyclic peptides that could prove valuable scaffolds for molecular recognition. Current display methods require linear fusion proteins, so cyclotide display libraries are generally linearized in their cyclization loop. As a result, this highly mutable loop remains underuse…",
       "inst": [
-        "eth"
+        "mit"
       ],
-      "doi": "10.64898/2026.09.01.748529",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.12.16.774399",
+      "date": "2026-12-17"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Ribosomal DNA Arrays Define Genetic and Epigenetic States of Their Copies in Mice",
-      "body": "Mouse ribosomal DNA (rDNA) comprises hundreds of copies in arrays on several chromosomes, some silenced by methylation. Whether methylation depends on sequence variation or chromosomal position has been unresolved, because rDNA arrays consist of homogeneous repeats. Using long reads, we profiled the sequence and CpG me…",
+      "subject": "bioengineering",
+      "title": "A Defined Serum-free Production Medium Enhances Lentiviral Vector Activity and VLP Delivery",
+      "body": "Lentiviral vectors and murine leukemia virus-based virus-like particles (VLPs) share assembly mechanisms and producer-cell environments, yet the applicability of existing, often proprietary serum-free media to adherent workflows and to genome-editing VLPs remains untested. Comparing VLP delivery of Cre recombinase and …",
       "inst": [
-        "tokyo"
+        "stanford"
       ],
-      "doi": "10.64898/2026.12.14.773820",
-      "date": "2026-12-16"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "plant biology",
-      "title": "Egg-accessory cells show evolutionary parallels in sperm and pollen tube guidance",
-      "body": "Successful fertilization requires precise encounters between male and female gametes. Across land plant evolution, guidance shifted from motile sperm to pollen tubes, but how female cells contribute to these contrasting guidance systems remains unclear. Here, we investigated sperm guidance in Cycas revoluta, a seed pla…",
-      "inst": [
-        "tokyo"
-      ],
-      "doi": "10.64898/2026.12.15.774094",
-      "date": "2026-12-16"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "cancer biology",
-      "title": "Lack of Tumor Growth Inhibition by Ivermectin in Preclinical Human Cancer Models",
-      "body": "Purpose: Based on reports of the antiparasitic drug ivermectin being repurposed to treat patients with cancer, we assessed the drug's ability to inhibit the growth of human and mouse tumor cell lines in appropriate in vitro and in vivo models at clinically achievable concentrations and in combination with the antiparas…",
-      "inst": [
-        "nih"
-      ],
-      "doi": "10.64898/2026.12.15.773906",
-      "date": "2026-12-16"
+      "doi": "10.64898/2026.12.15.774354",
+      "date": "2026-12-17"
     }
   ]
 }
