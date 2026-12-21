@@ -1,50 +1,45 @@
 {
-  "generated_at": "2026-12-20T11:53:22.941653+00:00",
+  "generated_at": "2026-12-21T14:45:06.174323+00:00",
   "institutions": {
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "embl": {
-      "name": "EMBL Heidelberg",
-      "lat": 49.42,
-      "lon": 8.62
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
     },
     "mit": {
       "name": "MIT",
       "lat": 42.36,
       "lon": -71.09
     },
-    "anu": {
-      "name": "Australian National University, Canberra",
-      "lat": -35.28,
-      "lon": 149.13
-    },
     "tokyo": {
       "name": "University of Tokyo",
       "lat": 35.71,
       "lon": 139.76
     },
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
     },
     "harvard": {
       "name": "Harvard University",
@@ -56,122 +51,124 @@
     {
       "id": 0,
       "cat": "science",
-      "subject": "cancer biology",
-      "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
-      "body": "HPV-negative head and neck squamous cell carcinoma (HNSCC) lacks reliable biomarkers for early detection and molecular stratification. We recently described orphan non-coding RNAs (oncRNAs) as a class of cancer-emergent small RNAs that arise from cryptic promoters largely silent in normal tissues. Here, we define the c…",
+      "subject": "biophysics",
+      "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
+      "body": "Electron microscopy (EM) resolves subcellular architecture with nanometer resolution, but precise localization of multiple endogenous proteins remains a significant challenge. Here, we introduce EM-rePAINT, bringing DNA-PAINT's single-protein-scale localization and sequential multiplexing capabilities to cellular corre…",
       "inst": [
-        "harvard"
+        "mit",
+        "harvard",
+        "mpi_generic"
       ],
-      "doi": "10.64898/2025.12.20.695703",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774868",
+      "date": "2026-12-18"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "plant biology",
-      "title": "Exometabolomics-transcriptomics reveals plant transporter-exudate associations",
-      "body": "Plants actively reshape the chemistry of the rhizosphere and phyllosphere through the release of specialized and primary metabolites, yet how stress-induced intracellular metabolic reprogramming is coupled to selective exudation remains poorly understood. Here we establish an integrated exometabolomics-transcriptomics …",
+      "subject": "biophysics",
+      "title": "Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells",
+      "body": "The sinoatrial node (SAN) generates cardiac rhythm through a distributed, heterogeneous network of pacemaker cells spanning robust automaticity to dormancy. In neural and other distributed excitable networks, internal state variables that retain information about recent activity allow heterogeneous elements to be recru…",
       "inst": [
-        "copenhagen"
+        "nih"
       ],
-      "doi": "10.64898/2026.12.16.774508",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774833",
+      "date": "2026-12-18"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Patterns of neuronal evolution revealed by examining the monoaminergic system of the predatory nematode Pristionchus pacificus",
-      "body": "Changes in neurotransmitter usage in homologous neurons may drive evolutionary adaptations in neural circuits across animal phylogeny. The predatory nematode Pristionchus pacificus can be used as a model system to examine nervous system evolution by comparing neurotransmitter expression with that of C. elegans and othe…",
+      "subject": "systems biology",
+      "title": "Topological Data Analysis Reveals Functional Substructure in Disease Modules of the Human Interactome",
+      "body": "Disease modules, the subnetworks of the human protein-protein interactome associated with a disease, are commonly defined as the largest connected component (LCC) formed by disease-associated proteins. This locality-based definition is simple but presents each module as a single undifferentiated unit, and the fraction …",
       "inst": [
-        "mpi_generic"
+        "harvard"
       ],
-      "doi": "10.1101/2025.10.16.682888",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774879",
+      "date": "2026-12-18"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "ecology",
-      "title": "A flexible modelling framework for estimating thermal tolerance and sensitivity",
-      "body": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, …",
+      "subject": "neuroscience",
+      "title": "Early Neurogenesis Disruption in the Human Hippocampus as a Putative Driver of Depression Risk",
+      "body": "Hippocampal neurogenesis occurs throughout life in the human brain, with reduced levels associated with depression. Whether a long-term reduced adult neurogenesis constitutes a risk of developing depression is not known. By integrating trait-associated gene sets with single-nucleus RNA sequencing data of the childhood …",
       "inst": [
-        "anu"
+        "karolinska"
       ],
-      "doi": "10.64898/2026.07.16.738378",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.16.774462",
+      "date": "2026-12-18"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Human germline mutation hotspots span multiple genomic scales and highlight a prominent role of maternal mutagenesis",
-      "body": "Mutation rates vary across the human genome, yet their spatial organization and underlying mechanisms remain poorly understood. We introduce HOTSPOTS, a wavelet-based method for detecting localized elevations in mutation density across genomic scales. Simulations demonstrate that the method is accurate and outperforms …",
+      "subject": "neuroscience",
+      "title": "Behavioral states organize the reuse of motor patterns under separable sensory and neuromodulatory control",
+      "body": "Animal behavior is not simply a sequence of individual actions but is organized into persistent states that shape how animals respond to their environment. How these states are established and maintained, and how their dynamics are regulated by sensory and neuromodulatory signals, remains poorly understood. Here, using…",
       "inst": [
-        "berkeley"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.16.774678",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774802",
+      "date": "2026-12-18"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "genomics",
-      "title": "Decoding universal principles of codon-mediated regulation of gene expression",
-      "body": "Gene expression landscapes emerge from coordinated regulation of RNA and protein abundance, yet the sequence-level principles governing these processes remain poorly understood. Transcriptome-wide comparisons across seven representative species revealed consistent positive correlations between mRNA and protein abundanc…",
+      "subject": "immunology",
+      "title": "Interplay between the immune response and the adaptation of metabolic pathways upon infection",
+      "body": "Glucose is the principal metabolic fuel for the energy needs of most cell types. Upon infection, cytokines secreted by the immune system regulate redistribution of glucose to meet new metabolic needs associated with clearing the pathogen. We develop a mathematical model to describe the dynamics of such adaptation of me…",
       "inst": [
-        "tokyo"
+        "mit"
       ],
-      "doi": "10.64898/2026.05.27.728126",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.01.02.697260",
+      "date": "2026-12-18"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "OrthoSimulator: Empirically trained simulations for ground-truth benchmarking of orthology inference",
-      "body": "Orthology inference methods often disagree, so benchmarking their accuracy is essential. Existing benchmarks such as the Quest for Orthologs benchmark service and OrthoBench are biologically grounded, but the true evolutionary histories of their genes are unknown. Simulations provide a complete ground truth, but are on…",
+      "subject": "ecology",
+      "title": "Mitochondrial DNA integrity and gene expression across the brooding period and among subclades of the Heliopora species complex",
+      "body": "Reproduction is an energetically demanding phase for corals. Mitochondria supply this energy and can produce more reactive oxygen species as demand rises, yet how reproduction affects mitochondria has rarely been measured in the field. We used quantitative PCR to measure mitochondrial DNA (mtDNA) damage and copy number…",
       "inst": [
-        "oxford"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.11.12.766176",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774736",
+      "date": "2026-12-18"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Segger: Fast and accurate cell segmentation of imaging-based spatial transcriptomics data",
-      "body": "The assignment of transcripts to their cells of origin in imaging-based spatial transcriptomics data remains inaccurate, despite being critical for downstream analysis. Current methods over- and under-segment cells, misassign transcripts, and scale poorly. We introduce Segger, a graph neural network based on a heteroge…",
+      "subject": "evolutionary biology",
+      "title": "Reduced transposable element defense in the male germline across the Drosophila nasuta group",
+      "body": "Transposable elements (TEs) pose a persistent threat to germline genome integrity, yet most of our understanding of TE suppression in Drosophila comes from the female germline. Here, we compare transcriptional, small-RNA, and chromatin-based TE regulation between testes and ovaries across five species of the Drosophila…",
       "inst": [
-        "embl"
+        "berkeley"
       ],
-      "doi": "10.1101/2025.03.14.643160",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.17.774870",
+      "date": "2026-12-18"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "Terminal constraints from a bovine ultralong antibody CDR3 expand functional sequence space in an MCoTI-derived knottin library",
-      "body": "Cyclotides are stable, disulfide-rich, backbone cyclic peptides that could prove valuable scaffolds for molecular recognition. Current display methods require linear fusion proteins, so cyclotide display libraries are generally linearized in their cyclization loop. As a result, this highly mutable loop remains underuse…",
+      "subject": "evolutionary biology",
+      "title": "A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change",
+      "body": "Evolutionary change can be concentrated at lineage splits, a pattern known as punctuated evolution. Existing phylogenetic inference models can separate this discontinuous change from gradual evolution, but assume punctuational burst sizes follow the same distribution across lineages, irrespective of ecological or demog…",
       "inst": [
-        "mit"
+        "eth"
       ],
-      "doi": "10.64898/2026.12.16.774399",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.12.16.774356",
+      "date": "2026-12-18"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "bioengineering",
-      "title": "A Defined Serum-free Production Medium Enhances Lentiviral Vector Activity and VLP Delivery",
-      "body": "Lentiviral vectors and murine leukemia virus-based virus-like particles (VLPs) share assembly mechanisms and producer-cell environments, yet the applicability of existing, often proprietary serum-free media to adherent workflows and to genome-editing VLPs remains untested. Comparing VLP delivery of Cre recombinase and …",
+      "subject": "genetics",
+      "title": "The Genomic Landscape of Post-Black Death Epidemics in Northern Europe and the Caucasus",
+      "body": "One of the most devastating events in human history, the Black Death (c.1347-1353), marked the beginning of the Second Plague Pandemic. After initially receding, plague returned in intermittent outbreaks throughout Europe, beginning with the pestis secunda. Despite its significance, the post-Black Death epidemiology of…",
       "inst": [
-        "stanford"
+        "ucl"
       ],
-      "doi": "10.64898/2026.12.15.774354",
-      "date": "2026-12-17"
+      "doi": "10.64898/2026.08.25.746822",
+      "date": "2026-12-18"
     }
   ]
 }
