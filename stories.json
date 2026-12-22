@@ -1,174 +1,181 @@
 {
-  "generated_at": "2026-12-21T14:45:06.174323+00:00",
+  "generated_at": "2026-12-22T14:14:27.455967+00:00",
   "institutions": {
     "eth": {
       "name": "ETH Zurich",
       "lat": 47.38,
       "lon": 8.55
     },
-    "mit": {
-      "name": "MIT",
-      "lat": 42.36,
-      "lon": -71.09
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
-    },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
     },
     "harvard": {
       "name": "Harvard University",
       "lat": 42.37,
       "lon": -71.12
+    },
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "ucl": {
+      "name": "University College London",
+      "lat": 51.52,
+      "lon": -0.13
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
-      "body": "Electron microscopy (EM) resolves subcellular architecture with nanometer resolution, but precise localization of multiple endogenous proteins remains a significant challenge. Here, we introduce EM-rePAINT, bringing DNA-PAINT's single-protein-scale localization and sequential multiplexing capabilities to cellular corre…",
+      "subject": "zoology",
+      "title": "tidytracks: An expressive and efficient grammar for reproducible animal-tracking analyses",
+      "body": "1. Modern biologging technologies generate large, high-resolution animal-movement datasets, but routine preprocessing and exploratory analysis commonly require switching between several R packages with different data structures, obscuring analytical decisions and increasing opportunities for error. 2. We present tidytr…",
       "inst": [
-        "mit",
-        "harvard",
-        "mpi_generic"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.17.774868",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.18.774525",
+      "date": "2026-12-20"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells",
-      "body": "The sinoatrial node (SAN) generates cardiac rhythm through a distributed, heterogeneous network of pacemaker cells spanning robust automaticity to dormancy. In neural and other distributed excitable networks, internal state variables that retain information about recent activity allow heterogeneous elements to be recru…",
+      "subject": "cancer biology",
+      "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
+      "body": "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling. Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states. Paired s…",
       "inst": [
-        "nih"
+        "oxford"
       ],
-      "doi": "10.64898/2026.12.17.774833",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.12.773424",
+      "date": "2026-12-20"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "systems biology",
-      "title": "Topological Data Analysis Reveals Functional Substructure in Disease Modules of the Human Interactome",
-      "body": "Disease modules, the subnetworks of the human protein-protein interactome associated with a disease, are commonly defined as the largest connected component (LCC) formed by disease-associated proteins. This locality-based definition is simple but presents each module as a single undifferentiated unit, and the fraction …",
+      "subject": "microbiology",
+      "title": "Structural Definition of Neutralizing Epitopes within and around the HKU1 Receptor-binding Site Reveals Cell Context-Dependent Neutralization",
+      "body": "Endemic human coronaviruses (HCoVs), such as HCoV-HKU1, account for ~30% of common colds each year and can cause serious upper and lower respiratory infections, yet no licensed vaccines or therapeutic antibodies target HCoVs. Despite being endemic to the human population, little is known about the antigenic landscape o…",
       "inst": [
         "harvard"
       ],
-      "doi": "10.64898/2026.12.17.774879",
-      "date": "2026-12-18"
+      "doi": "10.1101/2025.10.29.685445",
+      "date": "2026-12-20"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Early Neurogenesis Disruption in the Human Hippocampus as a Putative Driver of Depression Risk",
-      "body": "Hippocampal neurogenesis occurs throughout life in the human brain, with reduced levels associated with depression. Whether a long-term reduced adult neurogenesis constitutes a risk of developing depression is not known. By integrating trait-associated gene sets with single-nucleus RNA sequencing data of the childhood …",
+      "subject": "bioinformatics",
+      "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
+      "body": "Protein complexes can assemble by alternative pathways, and the evidence about the order conflicts. Results: Protein Complex Jigsaw (PCJ) separates what the evidence allows from what a weighting makes likely. From a table of interfaces, dependencies and competitions, one command counts the allowed pathways exactly, wit…",
       "inst": [
-        "karolinska"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.16.774462",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.14.773791",
+      "date": "2026-12-19"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Behavioral states organize the reuse of motor patterns under separable sensory and neuromodulatory control",
-      "body": "Animal behavior is not simply a sequence of individual actions but is organized into persistent states that shape how animals respond to their environment. How these states are established and maintained, and how their dynamics are regulated by sensory and neuromodulatory signals, remains poorly understood. Here, using…",
+      "subject": "developmental biology",
+      "title": "A tissue stiffness gradient patterns progenitor movements of the posterior body axis",
+      "body": "Ordered cell allocation builds the embryonic body plan. During vertebrate axis elongation, mesenchymal cells of the posterior progenitor domain (PD) show graded lateral displacements along the anterior-posterior axis to enter distinct tissues. How this cell movement pattern is robustly sustained remains unknown. Here, …",
       "inst": [
-        "mpi_generic"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.17.774802",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.18.774633",
+      "date": "2026-12-19"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "immunology",
-      "title": "Interplay between the immune response and the adaptation of metabolic pathways upon infection",
-      "body": "Glucose is the principal metabolic fuel for the energy needs of most cell types. Upon infection, cytokines secreted by the immune system regulate redistribution of glucose to meet new metabolic needs associated with clearing the pathogen. We develop a mathematical model to describe the dynamics of such adaptation of me…",
+      "subject": "pathology",
+      "title": "Limits of colour normalisation for naturally faded archival slides revealed by restaining the same sections",
+      "body": "Pathology archives hold decades of haematoxylin and eosin (H&E)-stained slides. These slides are a growing resource for artificial intelligence (AI), but their colour fades and changes with age, enough to alter pathologists' diagnoses. Colour normalisation, which recolours every image to a standard colour appearance be…",
       "inst": [
-        "mit"
+        "ucl"
       ],
-      "doi": "10.64898/2026.01.02.697260",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.11.773449",
+      "date": "2026-12-19"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "ecology",
-      "title": "Mitochondrial DNA integrity and gene expression across the brooding period and among subclades of the Heliopora species complex",
-      "body": "Reproduction is an energetically demanding phase for corals. Mitochondria supply this energy and can produce more reactive oxygen species as demand rises, yet how reproduction affects mitochondria has rarely been measured in the field. We used quantitative PCR to measure mitochondrial DNA (mtDNA) damage and copy number…",
+      "subject": "evolutionary biology",
+      "title": "The pull of the prior: When demographic assumptions bias Bayesian phylogenetic dating",
+      "body": "Bayesian phylogenetic methods are used to reconstruct time-calibrated pathogen phylogenies and depend on molecular information and demographic assumptions encoded in tree priors. Combining theory, simulations and empirical analyses, we determine when demographic assumptions influence the dating of pathogen phylogenies.…",
       "inst": [
-        "tokyo"
+        "eth"
       ],
-      "doi": "10.64898/2026.12.17.774736",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.15.774226",
+      "date": "2026-12-19"
     },
     {
       "id": 7,
       "cat": "science",
       "subject": "evolutionary biology",
-      "title": "Reduced transposable element defense in the male germline across the Drosophila nasuta group",
-      "body": "Transposable elements (TEs) pose a persistent threat to germline genome integrity, yet most of our understanding of TE suppression in Drosophila comes from the female germline. Here, we compare transcriptional, small-RNA, and chromatin-based TE regulation between testes and ovaries across five species of the Drosophila…",
+      "title": "A Pan-Prokaryotic and Viral +1 Overprinted Gene Family Inside Full-Length C5-Cytosine DNA Methyltransferases Explains the Origin of Split-Subunit Methyltransferases",
+      "body": "Overprinting, a phenomenon in which proteins can be translated from alternative open reading frames (ORFs) that overlap with existing genes, is unusual in nature. One notable case of overprinting involves the bacterial C5-cytosine DNA methyltransferases M.EcoHK31I and M.EaeI, treated for over three decades as unusual t…",
       "inst": [
-        "berkeley"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.17.774870",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.16.774487",
+      "date": "2026-12-19"
     },
     {
       "id": 8,
       "cat": "science",
       "subject": "evolutionary biology",
-      "title": "A Bayesian inference framework for trait-dependent punctuated evolution reveals geographic variation in Indo-European lexical change",
-      "body": "Evolutionary change can be concentrated at lineage splits, a pattern known as punctuated evolution. Existing phylogenetic inference models can separate this discontinuous change from gradual evolution, but assume punctuational burst sizes follow the same distribution across lineages, irrespective of ecological or demog…",
+      "title": "Genome changes associated with endosymbiotic reduction in a diazotroph endosymbiont with free-living traits",
+      "body": "The stepwise adaptations that facilitate endosymbioses are poorly understood. The Crocosphaera group of nitrogen-fixing cyanobacteria is a unique model for studying endosymbiotic evolution. Within this lineage, obligate endosymbionts show reduced genomes, altered regulation of nitrogenase, and metabolic streamlining. H…",
       "inst": [
-        "eth"
+        "stanford"
       ],
-      "doi": "10.64898/2026.12.16.774356",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.15.774002",
+      "date": "2026-12-19"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "genetics",
-      "title": "The Genomic Landscape of Post-Black Death Epidemics in Northern Europe and the Caucasus",
-      "body": "One of the most devastating events in human history, the Black Death (c.1347-1353), marked the beginning of the Second Plague Pandemic. After initially receding, plague returned in intermittent outbreaks throughout Europe, beginning with the pestis secunda. Despite its significance, the post-Black Death epidemiology of…",
+      "subject": "evolutionary biology",
+      "title": "Modeling genetic variation in partially-selfing autotetraploids with double reduction, conditional on the population pedigree",
+      "body": "Polyploidy and the capacity for self-fertilization are important determinants of genetic variation and evolution across the eukaryotes. We present a model of genetic ancestries of samples from a partial-selfing autotetraploid population with tetrasomic inheritance and the possibility of double reduction. It is an appro…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.18.775368",
+      "date": "2026-12-19"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent",
+      "body": "The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with the anatomical spread of pathological tau correlating closely with cognitive decline. How tau is released from pre-synaptic terminals, and whether it reaches post-…",
       "inst": [
         "ucl"
       ],
-      "doi": "10.64898/2026.08.25.746822",
-      "date": "2026-12-18"
+      "doi": "10.64898/2026.12.18.775174",
+      "date": "2026-12-19"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "One rule to wire them all: head direction rings and grid tori",
+      "body": "Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from…",
+      "inst": [
+        "ucl"
+      ],
+      "doi": "10.64898/2026.12.18.775151",
+      "date": "2026-12-19"
     }
   ]
 }
