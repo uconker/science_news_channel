@@ -1,35 +1,10 @@
 {
-  "generated_at": "2026-12-22T14:14:27.455967+00:00",
+  "generated_at": "2026-12-23T13:27:36.768222+00:00",
   "institutions": {
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
     "cambridge": {
       "name": "University of Cambridge",
       "lat": 52.2,
       "lon": 0.12
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
-    },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
-    },
-    "ucl": {
-      "name": "University College London",
-      "lat": 51.52,
-      "lon": -0.13
     }
   },
   "stories": [
@@ -44,138 +19,6 @@
       ],
       "doi": "10.64898/2026.12.18.774525",
       "date": "2026-12-20"
-    },
-    {
-      "id": 1,
-      "cat": "science",
-      "subject": "cancer biology",
-      "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
-      "body": "The tumour microenvironment shapes cancer progression and therapeutic resistance yet remains poorly captured in conventional patient profiling. Here, we establish patient-engrafted human bone marrow chimeroids as an experimental reference linking haematopoietic transcription to disease-associated niche states. Paired s…",
-      "inst": [
-        "oxford"
-      ],
-      "doi": "10.64898/2026.12.12.773424",
-      "date": "2026-12-20"
-    },
-    {
-      "id": 2,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Structural Definition of Neutralizing Epitopes within and around the HKU1 Receptor-binding Site Reveals Cell Context-Dependent Neutralization",
-      "body": "Endemic human coronaviruses (HCoVs), such as HCoV-HKU1, account for ~30% of common colds each year and can cause serious upper and lower respiratory infections, yet no licensed vaccines or therapeutic antibodies target HCoVs. Despite being endemic to the human population, little is known about the antigenic landscape o…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.1101/2025.10.29.685445",
-      "date": "2026-12-20"
-    },
-    {
-      "id": 3,
-      "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
-      "body": "Protein complexes can assemble by alternative pathways, and the evidence about the order conflicts. Results: Protein Complex Jigsaw (PCJ) separates what the evidence allows from what a weighting makes likely. From a table of interfaces, dependencies and competitions, one command counts the allowed pathways exactly, wit…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.14.773791",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 4,
-      "cat": "science",
-      "subject": "developmental biology",
-      "title": "A tissue stiffness gradient patterns progenitor movements of the posterior body axis",
-      "body": "Ordered cell allocation builds the embryonic body plan. During vertebrate axis elongation, mesenchymal cells of the posterior progenitor domain (PD) show graded lateral displacements along the anterior-posterior axis to enter distinct tissues. How this cell movement pattern is robustly sustained remains unknown. Here, …",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.18.774633",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "pathology",
-      "title": "Limits of colour normalisation for naturally faded archival slides revealed by restaining the same sections",
-      "body": "Pathology archives hold decades of haematoxylin and eosin (H&E)-stained slides. These slides are a growing resource for artificial intelligence (AI), but their colour fades and changes with age, enough to alter pathologists' diagnoses. Colour normalisation, which recolours every image to a standard colour appearance be…",
-      "inst": [
-        "ucl"
-      ],
-      "doi": "10.64898/2026.12.11.773449",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "The pull of the prior: When demographic assumptions bias Bayesian phylogenetic dating",
-      "body": "Bayesian phylogenetic methods are used to reconstruct time-calibrated pathogen phylogenies and depend on molecular information and demographic assumptions encoded in tree priors. Combining theory, simulations and empirical analyses, we determine when demographic assumptions influence the dating of pathogen phylogenies.…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.12.15.774226",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "A Pan-Prokaryotic and Viral +1 Overprinted Gene Family Inside Full-Length C5-Cytosine DNA Methyltransferases Explains the Origin of Split-Subunit Methyltransferases",
-      "body": "Overprinting, a phenomenon in which proteins can be translated from alternative open reading frames (ORFs) that overlap with existing genes, is unusual in nature. One notable case of overprinting involves the bacterial C5-cytosine DNA methyltransferases M.EcoHK31I and M.EaeI, treated for over three decades as unusual t…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.16.774487",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "Genome changes associated with endosymbiotic reduction in a diazotroph endosymbiont with free-living traits",
-      "body": "The stepwise adaptations that facilitate endosymbioses are poorly understood. The Crocosphaera group of nitrogen-fixing cyanobacteria is a unique model for studying endosymbiotic evolution. Within this lineage, obligate endosymbionts show reduced genomes, altered regulation of nitrogenase, and metabolic streamlining. H…",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.12.15.774002",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "evolutionary biology",
-      "title": "Modeling genetic variation in partially-selfing autotetraploids with double reduction, conditional on the population pedigree",
-      "body": "Polyploidy and the capacity for self-fertilization are important determinants of genetic variation and evolution across the eukaryotes. We present a model of genetic ancestries of samples from a partial-selfing autotetraploid population with tetrasomic inheritance and the possibility of double reduction. It is an appro…",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.12.18.775368",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent",
-      "body": "The prion-like propagation of pathological tau along synaptically connected brain regions is a hallmark of Alzheimer's disease and related tauopathies, with the anatomical spread of pathological tau correlating closely with cognitive decline. How tau is released from pre-synaptic terminals, and whether it reaches post-…",
-      "inst": [
-        "ucl"
-      ],
-      "doi": "10.64898/2026.12.18.775174",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "One rule to wire them all: head direction rings and grid tori",
-      "body": "Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from…",
-      "inst": [
-        "ucl"
-      ],
-      "doi": "10.64898/2026.12.18.775151",
-      "date": "2026-12-19"
     }
   ]
 }
