@@ -1,24 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:27:36.768222+00:00",
-  "institutions": {
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    }
-  },
-  "stories": [
-    {
-      "id": 0,
-      "cat": "science",
-      "subject": "zoology",
-      "title": "tidytracks: An expressive and efficient grammar for reproducible animal-tracking analyses",
-      "body": "1. Modern biologging technologies generate large, high-resolution animal-movement datasets, but routine preprocessing and exploratory analysis commonly require switching between several R packages with different data structures, obscuring analytical decisions and increasing opportunities for error. 2. We present tidytr…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.18.774525",
-      "date": "2026-12-20"
-    }
-  ]
+  "generated_at": "2026-12-24T13:33:36.135006+00:00",
+  "institutions": {},
+  "stories": []
 }
