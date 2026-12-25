@@ -1,5 +1,209 @@
 {
-  "generated_at": "2026-12-24T13:33:36.135006+00:00",
-  "institutions": {},
-  "stories": []
+  "generated_at": "2026-12-25T13:25:56.676654+00:00",
+  "institutions": {
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "eth": {
+      "name": "ETH Zurich",
+      "lat": 47.38,
+      "lon": 8.55
+    },
+    "toronto": {
+      "name": "University of Toronto",
+      "lat": 43.66,
+      "lon": -79.4
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    }
+  },
+  "stories": [
+    {
+      "id": 0,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Ibogaine is associated with reorganization of high-beta brain networks in veterans with post-traumatic stress disorder",
+      "body": "Post-traumatic stress disorder (PTSD) is a debilitating condition that affects millions of veterans. A recent observational study in 30 veterans showed that a single dose of the atypical psychedelic ibogaine can be highly effective at treating PTSD up to twelve months later. Although a prior study demonstrated that ibo…",
+      "inst": [
+        "stanford",
+        "oxford"
+      ],
+      "doi": "10.64898/2026.03.20.713241",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 1,
+      "cat": "science",
+      "subject": "animal behavior and cognition",
+      "title": "Neural correlates of place learning in the cane toad, Rhinella marina",
+      "body": "Learning locations by integrating visual landmarks in an allocentric framework, or place learning, is a form of navigation strongly associated with the mammalian hippocampus and its homologs in other vertebrates. In contrast, cue learning relies on individual environmental features and can occur independently of the hi…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.08.31.748259",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 2,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "A structural atlas of catalytic-site organisation across the human papain fold",
+      "body": "Human papain-fold proteins catalyse reactions ranging from peptide-bond hydrolysis to protein crosslinking and acyl transfer, yet how a common fold accommodates this functional diversity remains poorly understood. Here, we establish a structural atlas of the human papain fold to examine how catalytic and substrate-cont…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.12.16.773859",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 3,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "Proton tunneling at the origin of regenerative calcium release",
+      "body": "Life depends on physiological signals that control adaptive responses, requiring cells to amplify molecular events into macroscopic outputs. Calcium-induced calcium release provides a natural regenerative amplifier in which released calcium activates neighboring channels in muscle, neurons and other cells. How binding …",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.04.08.717335",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Evolutionary diversification of shared brain and nerve cord neuronal populations in Drosophila melanogaster",
+      "body": "A powerful approach to identifying molecular mechanisms of evolutionary diversification across species is to focus on elements that repeat with variations within a single, genetically tractable species. The arthropod nervous system is particularly well suited to this strategy because it is built from a series of segmen…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.10.13.758796",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Confidence leaks in aging",
+      "body": "Intact metamemory enables individuals to accurately evaluate memory and adapt decisions accordingly. However, evidence on age differences in metamemory is mixed, rests largely on cross-sectional data, focuses on confidence-accuracy correspondence rather than how confidence is constructed, and is sparse regarding underl…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.21.775592",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "pharmacology and toxicology",
+      "title": "A quantitative structure-activity relationship tool to consider biliary excretion and enterohepatic circulation of glucuronides in physiologically based kinetic modeling.",
+      "body": "Enterohepatic circulation (EHC) can substantially alter biokinetics of chemicals, particularly those undergoing hepatic glucuronidation. This should be considered to accurately predict internal exposures with physiologically based kinetic (PBK) modeling and therefore to reduce uncertainty in animal-free next generation…",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.21.775800",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "physiology",
+      "title": "Sensory receptor diversification in octopus",
+      "body": "Chemoreceptors are the largest family of genes in animals and mediate the detection of a nearly infinite chemical space across environments. Octopuses have a relatively small family of chemoreceptor genes called chemotactile receptors (CRs) that enable \"taste by touch\" exploration of marine surfaces for predation, pare…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.21.774954",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "physiology",
+      "title": "NFE2L1/Nrf1 promotes ferroptosis resistance in pancreatic acinar cells during pancreatitis by regulating glutathione synthesis",
+      "body": "Pancreatic acinar cells (PACs) sustain extreme biosynthetic demands that can impose chronic proteotoxic and oxidative challenges, and failure to adapt to these stresses drives pancreatitis. Here, we identify NFE2L1, an endoplasmic reticulum-resident transcription factor, as a physiologically activated adaptive stress-r…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.21.775862",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "plant biology",
+      "title": "Regeneration of genome- and prime-edited shoots from apple protoplasts",
+      "body": "In vegetatively propagated crops such as apple (Malus x domestica Borkh.), genome editing is largely restricted to transgenic approaches. This is because alternative approaches relying on transient methods require the regeneration of shoots from single edited protoplasts. Shoot regeneration from protoplasts has rarely …",
+      "inst": [
+        "eth"
+      ],
+      "doi": "10.64898/2026.12.21.774755",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Network Dynamics and State-Dependent Effects of Electrical Stimulation in Recurrent Excitatory-Inhibitory Populations",
+      "body": "Deep Brain Stimulation (DBS) is an established clinical treatment for a variety of neurological disorders, including Parkinson's Disease where it has been shown to reduce motor symptoms as well as disrupt pathological beta oscillations in the basal ganglia. The mechanisms of action of DBS on the collective activity of …",
+      "inst": [
+        "toronto"
+      ],
+      "doi": "10.64898/2026.07.29.741519",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Inflammatory Stress Reshapes the Proteome and Drives α-Synuclein C-terminal Truncation, Post-Translational Modification, and Aggregation in Multiple System Atrophy.",
+      "body": "Multiple system atrophy (MSA) is a rapid, fatal neurodegenerative movement disorder in which -synuclein accumulates within oligodendrocytes as glial cytoplasmic inclusions. -Synuclein derived from MSA brains exhibits more potent seeding activity than that from other synucleinopathies, likely driving rapid clinical prog…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.21.775873",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Motor Coupling to Speech-Derived Rhythms: An Information-Theoretic Approach",
+      "body": "Although speech lacks the temporal regularity typically associated with rhythmic entrainment, its quasi-rhythmic structure may nevertheless provide useful information for auditory-motor coordination (Poeppel & Assaneo 2020). This study explored how much of the temporal information in speech-derived rhythms was utilized…",
+      "inst": [
+        "berkeley"
+      ],
+      "doi": "10.64898/2026.12.19.774978",
+      "date": "2026-12-22"
+    }
+  ]
 }
