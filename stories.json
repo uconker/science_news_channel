@@ -1,45 +1,30 @@
 {
-  "generated_at": "2026-12-25T13:25:56.676654+00:00",
+  "generated_at": "2026-12-26T12:44:42.781405+00:00",
   "institutions": {
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
     "eth": {
       "name": "ETH Zurich",
       "lat": 47.38,
       "lon": 8.55
-    },
-    "toronto": {
-      "name": "University of Toronto",
-      "lat": 43.66,
-      "lon": -79.4
     },
     "harvard": {
       "name": "Harvard University",
       "lat": 42.37,
       "lon": -71.12
     },
-    "oxford": {
-      "name": "University of Oxford",
-      "lat": 51.75,
-      "lon": -1.25
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
+    "riken": {
+      "name": "RIKEN, Tokyo/Wako",
+      "lat": 35.78,
+      "lon": 139.6
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
     },
     "mpi_generic": {
       "name": "Max Planck Institute",
@@ -52,158 +37,157 @@
       "id": 0,
       "cat": "science",
       "subject": "neuroscience",
-      "title": "Ibogaine is associated with reorganization of high-beta brain networks in veterans with post-traumatic stress disorder",
-      "body": "Post-traumatic stress disorder (PTSD) is a debilitating condition that affects millions of veterans. A recent observational study in 30 veterans showed that a single dose of the atypical psychedelic ibogaine can be highly effective at treating PTSD up to twelve months later. Although a prior study demonstrated that ibo…",
+      "title": "A model of schema and compositional learning based on biological dimensionality reduction during sleep",
+      "body": "Reorganizing learned knowledge into generalized representations and transferring it to future learning are essential aspects of cognition, often described as schema formation and use. However, the underlying computational and circuit mechanisms remain unclear. Here, we propose a theoretical model in which schemas emerg…",
       "inst": [
-        "stanford",
-        "oxford"
+        "riken"
       ],
-      "doi": "10.64898/2026.03.20.713241",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.05.27.728344",
+      "date": "2026-12-24"
     },
     {
       "id": 1,
       "cat": "science",
-      "subject": "animal behavior and cognition",
-      "title": "Neural correlates of place learning in the cane toad, Rhinella marina",
-      "body": "Learning locations by integrating visual landmarks in an allocentric framework, or place learning, is a form of navigation strongly associated with the mammalian hippocampus and its homologs in other vertebrates. In contrast, cue learning relies on individual environmental features and can occur independently of the hi…",
+      "subject": "neuroscience",
+      "title": "Developmental stage-specific alterations in bioenergetic transcripts across preclinical models of psychiatric risk",
+      "body": "Bioenergetic abnormalities have been identified in neurodevelopmental and neuropsychiatric disorders such as schizophrenia, yet whether they contribute to pathogenesis or emerge as consequences of established illness remains unclear. Because energy metabolism supports stage- and cell type-specific neurodevelopment, we …",
       "inst": [
-        "stanford"
+        "harvard"
       ],
-      "doi": "10.64898/2026.08.31.748259",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.05.09.723970",
+      "date": "2026-12-24"
     },
     {
       "id": 2,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "A structural atlas of catalytic-site organisation across the human papain fold",
-      "body": "Human papain-fold proteins catalyse reactions ranging from peptide-bond hydrolysis to protein crosslinking and acyl transfer, yet how a common fold accommodates this functional diversity remains poorly understood. Here, we establish a structural atlas of the human papain fold to examine how catalytic and substrate-cont…",
+      "subject": "neuroscience",
+      "title": "Disentangling Cognitive Maps and Graphs in the Human Brain",
+      "body": "Cognitive maps and graphs offer two distinct ways to organize memory, knowledge, and thought: while maps arrange items within a spatial layout, graphs thread them together through experiential transitions. However, spatial proximity and experiential contiguity are typically correlated, and content represented in one fo…",
       "inst": [
-        "oxford"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.16.773859",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.10.09.757922",
+      "date": "2026-12-24"
     },
     {
       "id": 3,
       "cat": "science",
-      "subject": "biophysics",
-      "title": "Proton tunneling at the origin of regenerative calcium release",
-      "body": "Life depends on physiological signals that control adaptive responses, requiring cells to amplify molecular events into macroscopic outputs. Calcium-induced calcium release provides a natural regenerative amplifier in which released calcium activates neighboring channels in muscle, neurons and other cells. How binding …",
+      "subject": "bioengineering",
+      "title": "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes",
+      "body": "Hydrogel mechanical properties mediate cell fate and activity across a wide range of biological processes. Many cells secrete a nascent matrix within the hydrogel niche, which provides important biological signals to the cells but also obstructs direct cell-hydrogel interactions, making it unclear how the cells sense h…",
       "inst": [
-        "nih"
+        "stanford"
       ],
-      "doi": "10.64898/2026.04.08.717335",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.10.19.760217",
+      "date": "2026-12-24"
     },
     {
       "id": 4,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Evolutionary diversification of shared brain and nerve cord neuronal populations in Drosophila melanogaster",
-      "body": "A powerful approach to identifying molecular mechanisms of evolutionary diversification across species is to focus on elements that repeat with variations within a single, genetically tractable species. The arthropod nervous system is particularly well suited to this strategy because it is built from a series of segmen…",
+      "subject": "microbiology",
+      "title": "Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum",
+      "body": "Epigenetic pathways have important roles in controlling virulence in human malaria parasites. Histone acetylation and methylation have been closely studied in this context but the novel epigenetic mark of lactylation has not yet been examined, either in its genome-wide distribution or in its function. Here, for the fir…",
       "inst": [
         "cambridge"
       ],
-      "doi": "10.64898/2026.10.13.758796",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.08.12.744368",
+      "date": "2026-12-23"
     },
     {
       "id": 5,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Confidence leaks in aging",
-      "body": "Intact metamemory enables individuals to accurately evaluate memory and adapt decisions accordingly. However, evidence on age differences in metamemory is mixed, rests largely on cross-sectional data, focuses on confidence-accuracy correspondence rather than how confidence is constructed, and is sparse regarding underl…",
+      "subject": "microbiology",
+      "title": "Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster",
+      "body": "Obligate intracellular bacteria replicate exclusively within eukaryotic cells, where they must balance maintaining the cellular structures required for growth with avoiding detection by host innate immune systems. Members of the order Rickettsiales are important arthropod-borne pathogens that include the agents of scru…",
       "inst": [
-        "mpi_generic"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.21.775592",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.19.775424",
+      "date": "2026-12-23"
     },
     {
       "id": 6,
       "cat": "science",
-      "subject": "pharmacology and toxicology",
-      "title": "A quantitative structure-activity relationship tool to consider biliary excretion and enterohepatic circulation of glucuronides in physiologically based kinetic modeling.",
-      "body": "Enterohepatic circulation (EHC) can substantially alter biokinetics of chemicals, particularly those undergoing hepatic glucuronidation. This should be considered to accurately predict internal exposures with physiologically based kinetic (PBK) modeling and therefore to reduce uncertainty in animal-free next generation…",
+      "subject": "neuroscience",
+      "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
+      "body": "Spiking neural networks (SNNs) are typically trained and simulated in discrete time at a fixed temporal resolution. For an SNN to run reliably on neuromorphic hardware, or serve as a valid biological model, its behaviour must be consistent across implementations and robust to refinements in the temporal resolution of s…",
       "inst": [
-        "eth"
+        "cambridge"
       ],
-      "doi": "10.64898/2026.12.21.775800",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.22.775987",
+      "date": "2026-12-23"
     },
     {
       "id": 7,
       "cat": "science",
-      "subject": "physiology",
-      "title": "Sensory receptor diversification in octopus",
-      "body": "Chemoreceptors are the largest family of genes in animals and mediate the detection of a nearly infinite chemical space across environments. Octopuses have a relatively small family of chemoreceptor genes called chemotactile receptors (CRs) that enable \"taste by touch\" exploration of marine surfaces for predation, pare…",
+      "subject": "immunology",
+      "title": "Neonatal eosinophils orchestrate intestinal barrier maturation and long-term immune homeostasis",
+      "body": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined. Here, we identify a preweaning wave of specialised eosinophils in mice, with shared features in human cord blood. Neonatal eosinophils displayed a stable develo…",
       "inst": [
-        "harvard"
+        "eth"
       ],
-      "doi": "10.64898/2026.12.21.774954",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.16.774521",
+      "date": "2026-12-23"
     },
     {
       "id": 8,
       "cat": "science",
-      "subject": "physiology",
-      "title": "NFE2L1/Nrf1 promotes ferroptosis resistance in pancreatic acinar cells during pancreatitis by regulating glutathione synthesis",
-      "body": "Pancreatic acinar cells (PACs) sustain extreme biosynthetic demands that can impose chronic proteotoxic and oxidative challenges, and failure to adapt to these stresses drives pancreatitis. Here, we identify NFE2L1, an endoplasmic reticulum-resident transcription factor, as a physiologically activated adaptive stress-r…",
+      "subject": "microbiology",
+      "title": "Conservation and Modulation of Host Diel Transcriptional Programs in Nitroplast-Bearing and Nitroplast-Free Braarudosphaera bigelowii",
+      "body": "The evolution of an endosymbiont into an organelle involves the integration of its functions with those of the host. In photosynthetic organisms, cellular activities are temporally organized over the diel light-dark cycle. The marine haptophyte Braarudosphaera bigelowii harbors the nitroplast, an evolutionarily young o…",
       "inst": [
-        "harvard"
+        "riken"
       ],
-      "doi": "10.64898/2026.12.21.775862",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.22.775972",
+      "date": "2026-12-23"
     },
     {
       "id": 9,
       "cat": "science",
-      "subject": "plant biology",
-      "title": "Regeneration of genome- and prime-edited shoots from apple protoplasts",
-      "body": "In vegetatively propagated crops such as apple (Malus x domestica Borkh.), genome editing is largely restricted to transgenic approaches. This is because alternative approaches relying on transient methods require the regeneration of shoots from single edited protoplasts. Shoot regeneration from protoplasts has rarely …",
+      "subject": "microbiology",
+      "title": "Dynamic co-existence of bacteriophages and their Pseudomonas hosts in the Arabidopsis thaliana phyllosphere",
+      "body": "Bacteriophages are attractive candidates for biocontrol of bacterial diseases, due to their specificity and ability to restructure bacterial communities. However, intentional phage-based interventions often tend to fail, including in the context of bacterial disease in agriculture. A central hurdle is the di[ffi]culty …",
       "inst": [
-        "eth"
+        "mpi_generic"
       ],
-      "doi": "10.64898/2026.12.21.774755",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.04.14.718382",
+      "date": "2026-12-23"
     },
     {
       "id": 10,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Network Dynamics and State-Dependent Effects of Electrical Stimulation in Recurrent Excitatory-Inhibitory Populations",
-      "body": "Deep Brain Stimulation (DBS) is an established clinical treatment for a variety of neurological disorders, including Parkinson's Disease where it has been shown to reduce motor symptoms as well as disrupt pathological beta oscillations in the basal ganglia. The mechanisms of action of DBS on the collective activity of …",
+      "subject": "biochemistry",
+      "title": "Molecular mechanism of cyclomarin-sensing and transcriptional regulation by the mycobacterial proteostasis factor ClpC2",
+      "body": "The essential mycobacterial ClpC1P protease is a central proteostasis machine and a target of several antimycobacterial natural products, including cyclomarin A (CymA). ClpC2, a small partial homolog of the ClpC1 N-terminal domain, fulfills a dual role in the cellular response to CymA: it acts as a protective factor by…",
       "inst": [
-        "toronto"
+        "eth"
       ],
-      "doi": "10.64898/2026.07.29.741519",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.22.776037",
+      "date": "2026-12-23"
     },
     {
       "id": 11,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Inflammatory Stress Reshapes the Proteome and Drives α-Synuclein C-terminal Truncation, Post-Translational Modification, and Aggregation in Multiple System Atrophy.",
-      "body": "Multiple system atrophy (MSA) is a rapid, fatal neurodegenerative movement disorder in which -synuclein accumulates within oligodendrocytes as glial cytoplasmic inclusions. -Synuclein derived from MSA brains exhibits more potent seeding activity than that from other synucleinopathies, likely driving rapid clinical prog…",
+      "subject": "bioengineering",
+      "title": "A High-Resolution Pulse-Echo Ultrasound Tomography System for Volumetric Breast Imaging",
+      "body": "Advances in graphics processing units (GPU) and ultrasound technology now provide the potential to implement advanced processing methods that improve image quality by estimating patient and regionally-specific parameters and integrating these parameters in beamformation. Such improvements are particularly important in …",
       "inst": [
-        "harvard"
+        "stanford"
       ],
-      "doi": "10.64898/2026.12.21.775873",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.12.16.774287",
+      "date": "2026-12-23"
     },
     {
       "id": 12,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Motor Coupling to Speech-Derived Rhythms: An Information-Theoretic Approach",
-      "body": "Although speech lacks the temporal regularity typically associated with rhythmic entrainment, its quasi-rhythmic structure may nevertheless provide useful information for auditory-motor coordination (Poeppel & Assaneo 2020). This study explored how much of the temporal information in speech-derived rhythms was utilized…",
+      "subject": "bioinformatics",
+      "title": "scDblFinder in Python with GPU support",
+      "body": "High-throughput single-cell sequencing provides a scalable solution for characterizing cells and profiling gene expression for hundreds to millions of cells. However, this process gives rise to doublets, which can lead to inaccurate conclusions drawn from the data. A number of packages have therefore been developed to …",
       "inst": [
-        "berkeley"
+        "eth"
       ],
-      "doi": "10.64898/2026.12.19.774978",
-      "date": "2026-12-22"
+      "doi": "10.64898/2026.08.12.744148",
+      "date": "2026-12-23"
     }
   ]
 }
