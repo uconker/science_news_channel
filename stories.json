@@ -1,30 +1,55 @@
 {
-  "generated_at": "2026-12-26T12:44:42.781405+00:00",
+  "generated_at": "2026-12-27T12:57:02.980291+00:00",
   "institutions": {
-    "eth": {
-      "name": "ETH Zurich",
-      "lat": 47.38,
-      "lon": 8.55
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
     },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
     },
     "riken": {
       "name": "RIKEN, Tokyo/Wako",
       "lat": 35.78,
       "lon": 139.6
     },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    },
+    "sanger": {
+      "name": "Wellcome Sanger Institute, Hinxton",
+      "lat": 52.08,
+      "lon": 0.19
+    },
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     },
     "mpi_generic": {
       "name": "Max Planck Institute",
@@ -36,6 +61,91 @@
     {
       "id": 0,
       "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
+      "body": "Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences. Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation mode…",
+      "inst": [
+        "cambridge",
+        "sanger"
+      ],
+      "doi": "10.64898/2026.04.28.721069",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 1,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward",
+      "body": "The psychoactive drug ({+/-})-3,4-methylenedioxymethamphetamine (MDMA) has shown rapid, durable symptom relief in clinical trials for the treatment of post-traumatic stress disorder (PTSD), through mechanisms thought to involve MDMA-enhanced sociability and fear extinction. Convergent clinical and preclinical data impl…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.21.775750",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 2,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "SpoT couples glutamate homeostasis to acid resistance in Escherichia coli",
+      "body": "Bacteria use (p)ppGpp to coordinate metabolic resource allocation, growth, and stress adaptation, but how SpoT-regulated physiology connects metabolism to stress preparedness remains unclear. Here, we used the Escherichia coli spoT H414A substitution to investigate how SpoT-regulated physiology connects metabolism to s…",
+      "inst": [
+        "copenhagen"
+      ],
+      "doi": "10.64898/2026.01.26.700336",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 3,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Improved global accuracy in RNA structure prediction with Nucleo",
+      "body": "Accurately predicting the three-dimensional structure of RNA molecules remains a grand challenge despite the parallel deep learning revolution in protein structure prediction. Here we present Nucleo, a co-folding model for RNA and its complexes that builds on AlphaFold 3 and its open-weights reproduction Protenix, with…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.07.771142",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "immunology",
+      "title": "Durable human CD8+ 1 T cell memory emerges from distinct differentiation trajectories",
+      "body": "Long-term CD8+T cell memory is generally associated with restrained differentiation, whereas progressive effector differentiation is thought to constrain memory potential. Whether durable human memory requires convergence on a common differentiation path remains unclear. To address this question, we longitudinally trac…",
+      "inst": [
+        "karolinska"
+      ],
+      "doi": "10.64898/2026.12.17.774925",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "genetics",
+      "title": "Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits",
+      "body": "Statistical associations between genotype and social outcomes such as wealth, education, and occupational status are often reported in studies of human heritability. We analyze a population-genetic model in which such traits are transmitted entirely socially, with no genetic effects, and ask what associations can be ge…",
+      "inst": [
+        "berkeley"
+      ],
+      "doi": "10.64898/2026.12.22.776268",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells",
+      "body": "The sinoatrial node (SAN) generates cardiac rhythm through a distributed, heterogeneous network of pacemaker cells spanning robust automaticity to dormancy. In neural and other distributed excitable networks, internal state variables retaining recent activity history allow heterogeneous elements to be recruited flexibl…",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.17.774833",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 7,
+      "cat": "science",
       "subject": "neuroscience",
       "title": "A model of schema and compositional learning based on biological dimensionality reduction during sleep",
       "body": "Reorganizing learned knowledge into generalized representations and transferring it to future learning are essential aspects of cognition, often described as schema formation and use. However, the underlying computational and circuit mechanisms remain unclear. Here, we propose a theoretical model in which schemas emerg…",
@@ -46,7 +156,19 @@
       "date": "2026-12-24"
     },
     {
-      "id": 1,
+      "id": 8,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Explainable universal approximation through networks of manifolds",
+      "body": "The capacity for universal approximation is the foundation for much of modern machine learning yet popular architectures such as neural networks, transformers, and reservoir systems typically rely on high-dimensional latent state representations making explainability challenging. To address this, we introduce generativ…",
+      "inst": [
+        "berkeley"
+      ],
+      "doi": "10.64898/2026.05.12.724527",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 9,
       "cat": "science",
       "subject": "neuroscience",
       "title": "Developmental stage-specific alterations in bioenergetic transcripts across preclinical models of psychiatric risk",
@@ -58,7 +180,7 @@
       "date": "2026-12-24"
     },
     {
-      "id": 2,
+      "id": 10,
       "cat": "science",
       "subject": "neuroscience",
       "title": "Disentangling Cognitive Maps and Graphs in the Human Brain",
@@ -70,7 +192,7 @@
       "date": "2026-12-24"
     },
     {
-      "id": 3,
+      "id": 11,
       "cat": "science",
       "subject": "bioengineering",
       "title": "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes",
@@ -82,112 +204,16 @@
       "date": "2026-12-24"
     },
     {
-      "id": 4,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum",
-      "body": "Epigenetic pathways have important roles in controlling virulence in human malaria parasites. Histone acetylation and methylation have been closely studied in this context but the novel epigenetic mark of lactylation has not yet been examined, either in its genome-wide distribution or in its function. Here, for the fir…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.08.12.744368",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 5,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster",
-      "body": "Obligate intracellular bacteria replicate exclusively within eukaryotic cells, where they must balance maintaining the cellular structures required for growth with avoiding detection by host innate immune systems. Members of the order Rickettsiales are important arthropod-borne pathogens that include the agents of scru…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.19.775424",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
-      "body": "Spiking neural networks (SNNs) are typically trained and simulated in discrete time at a fixed temporal resolution. For an SNN to run reliably on neuromorphic hardware, or serve as a valid biological model, its behaviour must be consistent across implementations and robust to refinements in the temporal resolution of s…",
-      "inst": [
-        "cambridge"
-      ],
-      "doi": "10.64898/2026.12.22.775987",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "immunology",
-      "title": "Neonatal eosinophils orchestrate intestinal barrier maturation and long-term immune homeostasis",
-      "body": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined. Here, we identify a preweaning wave of specialised eosinophils in mice, with shared features in human cord blood. Neonatal eosinophils displayed a stable develo…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.12.16.774521",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Conservation and Modulation of Host Diel Transcriptional Programs in Nitroplast-Bearing and Nitroplast-Free Braarudosphaera bigelowii",
-      "body": "The evolution of an endosymbiont into an organelle involves the integration of its functions with those of the host. In photosynthetic organisms, cellular activities are temporally organized over the diel light-dark cycle. The marine haptophyte Braarudosphaera bigelowii harbors the nitroplast, an evolutionarily young o…",
-      "inst": [
-        "riken"
-      ],
-      "doi": "10.64898/2026.12.22.775972",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "Dynamic co-existence of bacteriophages and their Pseudomonas hosts in the Arabidopsis thaliana phyllosphere",
-      "body": "Bacteriophages are attractive candidates for biocontrol of bacterial diseases, due to their specificity and ability to restructure bacterial communities. However, intentional phage-based interventions often tend to fail, including in the context of bacterial disease in agriculture. A central hurdle is the di[ffi]culty …",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.04.14.718382",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "biochemistry",
-      "title": "Molecular mechanism of cyclomarin-sensing and transcriptional regulation by the mycobacterial proteostasis factor ClpC2",
-      "body": "The essential mycobacterial ClpC1P protease is a central proteostasis machine and a target of several antimycobacterial natural products, including cyclomarin A (CymA). ClpC2, a small partial homolog of the ClpC1 N-terminal domain, fulfills a dual role in the cellular response to CymA: it acts as a protective factor by…",
-      "inst": [
-        "eth"
-      ],
-      "doi": "10.64898/2026.12.22.776037",
-      "date": "2026-12-23"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "bioengineering",
-      "title": "A High-Resolution Pulse-Echo Ultrasound Tomography System for Volumetric Breast Imaging",
-      "body": "Advances in graphics processing units (GPU) and ultrasound technology now provide the potential to implement advanced processing methods that improve image quality by estimating patient and regionally-specific parameters and integrating these parameters in beamformation. Such improvements are particularly important in …",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.12.16.774287",
-      "date": "2026-12-23"
-    },
-    {
       "id": 12,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "scDblFinder in Python with GPU support",
-      "body": "High-throughput single-cell sequencing provides a scalable solution for characterizing cells and profiling gene expression for hundreds to millions of cells. However, this process gives rise to doublets, which can lead to inaccurate conclusions drawn from the data. A number of packages have therefore been developed to …",
+      "subject": "cell biology",
+      "title": "Ratiometric chemigenetic indicators map membrane tension from subcellular to tissue scales over time",
+      "body": "Cells generate, sense, and respond to membrane tension in many cellular and tissue processes, yet microscopy typically resolves membrane structure without reporting the tension it bears. We introduce SurForce, a family of ratiometric chemigenetic membrane tension indicators based on FRET between eGFP and a HaloTag liga…",
       "inst": [
-        "eth"
+        "tokyo"
       ],
-      "doi": "10.64898/2026.08.12.744148",
-      "date": "2026-12-23"
+      "doi": "10.64898/2026.12.13.773115",
+      "date": "2026-12-24"
     }
   ]
 }
