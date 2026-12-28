@@ -121,6 +121,7 @@
 1 Department of Computer Science and Information Technologies, Faculty of Computer Science, Universidade da Coruna, A Coruna, Spain;
 1 Department of Craniofacial, Oral and Materials Sciences, University of Colorado Anschutz, Aurora, CO, USA;
 1 Department of Development and Regeneration, Stem Cell and Development unit, KU Leuven, Leuven, Belgium.;
+1 Department of Diagnostic Sciences, Ghent University, Ghent, Belgium 2 Cancer Research Institute Ghent (CRIG), Ghent, Belgium 5 GMP Unit CellGenTherapies, Ghen
 1 Department of Ecology and Evolutionary Biology, University of Tennessee, Knoxville;
 1 Department of Experimental Therapeutics, University of Texas MD Anderson Cancer Center, Houston, TX 77030, USA;
 1 Department of Fundamental Microbiology, University of Lausanne;
@@ -358,6 +359,7 @@
 1 Montana State University;
 1 Montreal Neurological Institute, McGill University;
 1 Moscow Institute of Physics and Technology;
+1 Murdoch Children's Research Institute;
 1 Museum and Institute of Zoology, Polish Academy of Science, Department of Social and Myrmecophilous Insects, Warsaw, Poland;
 1 NIMS University;
 1 NYU Grossman School of Medicine;
@@ -1633,6 +1635,7 @@
 2 The University of Idaho
 2 The University of Iowa
 2 The University of Manchester
+2 The University of Melbourne;
 2 The University of New South Wales (UNSW), Sydney, Australia; Istanbul University, Istanbul 34134, Turkiye;
 2 The University of Sydney;
 2 The University of Texas at Austin
@@ -2522,6 +2525,7 @@
 3 Vanderbilt University
 3 Vanderbilt University Medical Center
 3 Vanderbilt University;
+3 Victor Chang Cardiac Research Institute;
 3 Virginia Polytechnic Institute and State University Department of Biological Sciences;
 3 Vrije Universiteit Brussel;
 3 Walter and Eliza Hall Institute of Medical Research;
@@ -2708,6 +2712,7 @@
 3ᶜDepartment of Research, Development and Innovation, masima: Macunaíma Soluções em Imagens Médicas, Porto Alegre, Brazil
 4 2Department of Pharmacology and Robert H. Lurie Cancer Centre, Northwestern University, Chicago, Illinois, USA;
 4 Aarhus Universitet
+4 Adelaide University;
 4 Agriculture Research Service Pacific Basin Agricultural Research Center
 4 Aix-Marseille Univ, INSERM, DyNaMo, Turing Centre for Living Systems, Marseille, France;
 4 Allen Institute for Neural Dynamics
@@ -3314,6 +3319,7 @@
 5 Niigata University;
 5 Paul Scherrer Institute, CH-5232 Villigen PSI, Switzerland;
 5 Polska Akademia Nauk Instytut Biochemii i Biofizyki
+5 QIMR Berghofer
 5 Qilu Hospital of Shandong University;
 5 Queen Mary University of London;
 5 RTI International, NC, USA;
@@ -4222,6 +4228,7 @@ Bangor University
 Bar Ilan University
 Bar-Ilan University
 Barcelona Supercomputing Center
+Barnard College
 Barretos Cancer Hospital
 Barrow Neurological Institute
 Barts Cancer Institute,Queen Mary University of London
@@ -4738,6 +4745,7 @@ Centro de Investigacion sobre el Envejecimiento, Cinvestav
 Centro de Investigacion y de Estudios Avanzados Unidad Merida
 Centro de Investigaciones Biologicas (CSIC)
 Centro de Investigaciones Biologicas Margarita Salas
+Centro de Investigaciones en Ciencias de la Vida (CICV), Facultad de Ciencias Básicas y Biomédicas, Universidad Simón Bolívar, Barranquilla 080002, Colombia
 Centro de Neurociencias Cajal, CNC-CSIC
 Centro de investigaciones Biológicas-Margarita Salas (CSIC)
 Centrum Medycznego Ksztalcenia Podyplomowego
@@ -4956,6 +4964,7 @@ Cryo-EM Platform, VIVA Biotech, Shanghai, China
 Cube Biotech GmbH
 Cultech Ltd
 CultivaLab S.L., Santiago de Compostela, Spain
+CureCraft Limited and George Mason University
 Curtin University
 Curtin University, WA, Australia
 Czech Academy of Sciences, Institute of Psychology
@@ -5056,6 +5065,7 @@ Department of Biochemistry, Faculty of Biological Sciences, Tarbiat Modares Univ
 Department of Biochemistry, Faculty of Medicine Siriraj Hospital, Mahidol University
 Department of Biochemistry, Indian Institute of Science, Bangalore, Karnataka, 560012, India
 Department of Biochemistry, Institute of Systems, Molecular and Integrative Biology, University of Liverpool, Liverpool L69 7ZB, UK
+Department of Biochemistry, Institute of Systems, Molecular and Integrative Biology, University of Liverpool, Liverpool, L69 7ZB, UK
 Department of Biochemistry, School of Medicine, University of Patras, 26 504 Patras, Greece
 Department of Biochemistry, Universite de Montreal, Montreal, Quebec, Canada; Robert-Cedergren Centre for Bioinformatics and Genomics, Universite de Montreal, M
 Department of Biochemistry, University of Colorado Boulder, Boulder, CO 80303, USA
@@ -6597,6 +6607,7 @@ InnovPlantProtect Associacao, Estrada de Gil Vaz, Apartado 72, 7351-901 Elvas, P
 Innovative Genomics Institute, University of California Berkeley
 Innovative Genomics Institute, University of California Berkeley; Berkeley, CA, USA
 Inria
+Inria Bordeaux
 Inria Lyon
 Inria Paris
 Inria center at University of Lorraine, 67000 Strasbourg, France
@@ -6967,6 +6978,7 @@ Institute of Plant and Microbial Biology, Academia Sinica, Taipei, Taiwan
 Institute of Plant and Microbial Biology, Academia Sinica, Taiwan
 Institute of Process Engineering, Chinese Academy of Sciences
 Institute of Psychiatry, Psychology & Neuroscience, King's College London
+Institute of Psychological and Brain Sciences, Liaoning Normal University, Dalian, Liaoning, China
 Institute of Psychology, Chinese Academy of Science
 Institute of Reconstructive Neurobiology, University of Bonn Medical Faculty & University Hospital Bonn, Germany
 Institute of Reproductive Medicine, Medical School, Nantong University, Nantong, 226001, PR China
@@ -6989,6 +7001,7 @@ Institute of Systems Neuroscience, University of Medical Center Hamburg Eppendor
 Institute of Systems and Information Engineering, University of Tsukuba, Tsukuba, Ibaraki, Japan
 Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen, 518132, China; Shenzhen X-Institute, Tsinghua Shenzhen International Graduate Scho
 Institute of Theoretical Physics and Mark Kac Center for Complex Systems Research, Jagiellonian University, Cracow, Poland
+Institute of Theoretical Physics, Chinese Academy of Sciences
 Institute of Tissue Medicine and Pathology, University of Bern, Bern, Switzerland
 Institute of Translational Medicine, Pirogov Russian National Research Medical University, 117513, Moscow, Russia
 Institute of Tropical Medicine
@@ -7165,6 +7178,7 @@ Johns Hopkins University (School of Medicine)
 Johns Hopkins University Bloomberg School of Public Health
 Johns Hopkins University SOM, Wilmer Eye Institute ,
 Johns Hopkins University School of Medicine
+Johns Hopkins University, United States
 Johns Hopkins university
 Johnson & Johnson Innovative Medicine
 Joint Research Center for Occupational Medicine and Health of IHM and School of Public Health, Anhui University of Science and Technology
@@ -7620,6 +7634,7 @@ Medical College of Georgia
 Medical College of Georgia, Augusta University
 Medical College of Wisconsin
 Medical Faculty Mannheim, Heidelberg University
+Medical Imaging Center, Department of Electronic Engineering and Information Science, University of Science and Technology of China, Hefei, China
 Medical Institute of Developmental Disabilities Research, Showa Medical University
 Medical Research Institute, Gangneung Asan Hospital, University of Ulsan College of Medicine, Gangneung-si, Gangwon-do, Republic of Korea
 Medical School Berlin
@@ -7918,6 +7933,7 @@ New England Biolabs
 New England Biolabs, Inc.
 New Jersey Institute of Technology
 New Laboratory of Pattern Recognition (NLPR), State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation, Chinese Academ
+New Mexico Institute of Mining and Technology
 New Mexico State University
 New Mexico State University, Fish, Wildlife, and Conservation Ecology
 New South Wales Department of Primary Industries and Regional Development
@@ -8104,6 +8120,7 @@ Petersburg Nuclear Physics Institute named by B.P.Konstantinov of National Resea
 Pfizer
 Pfizer, Inc.
 Pharmaceutical Development, Drug Delivery, Genentech, 1 DNA Way, South San Francisco, California 94080, US
+Pharmaceutical Sciences, Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland; Institute of Animal Pathology, Vetsuiss
 Phenome Health
 Pherogent.ai
 Philipps University Marburg
@@ -8936,6 +8953,7 @@ Temple University Lewis Katz School of Medicine
 Tencent
 Terasaki Institute for Biomedical Innovation, Woodland Hills, CA 91367, United States
 Tesorai
+Tesorai Inc.
 Texas A & M University
 Texas A and M
 Texas A and M University
@@ -9267,6 +9285,7 @@ UNITO
 UNIVERSIDAD NACIONAL DE SALTA
 UNIVERSITAT POMPEU FABRA
 UNIVERSITY OF ALBERTA
+UNIVERSITY OF CALIFORNIA LOS ANGELES
 UNIVERSITY OF DELAWARE
 UNIVERSITY OF FLORIDA
 UNIVERSITY OF IOWA

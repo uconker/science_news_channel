@@ -1,78 +1,64 @@
 {
-  "generated_at": "2026-12-27T12:57:02.980291+00:00",
+  "generated_at": "2026-12-28T16:01:41.697141+00:00",
   "institutions": {
-    "karolinska": {
-      "name": "Karolinska Institute, Stockholm",
-      "lat": 59.35,
-      "lon": 18.03
-    },
-    "cambridge": {
-      "name": "University of Cambridge",
-      "lat": 52.2,
-      "lon": 0.12
-    },
-    "riken": {
-      "name": "RIKEN, Tokyo/Wako",
-      "lat": 35.78,
-      "lon": 139.6
-    },
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    },
-    "tokyo": {
-      "name": "University of Tokyo",
-      "lat": 35.71,
-      "lon": 139.76
-    },
     "stanford": {
       "name": "Stanford University",
       "lat": 37.43,
       "lon": -122.17
-    },
-    "sanger": {
-      "name": "Wellcome Sanger Institute, Hinxton",
-      "lat": 52.08,
-      "lon": 0.19
-    },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
-    },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
     },
     "copenhagen": {
       "name": "University of Copenhagen",
       "lat": 55.68,
       "lon": 12.57
     },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "berkeley": {
+      "name": "UC Berkeley",
+      "lat": 37.87,
+      "lon": -122.26
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
     }
   },
   "stories": [
     {
       "id": 0,
       "cat": "science",
-      "subject": "bioinformatics",
-      "title": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
-      "body": "Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences. Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation mode…",
+      "subject": "neuroscience",
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "body": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared…",
       "inst": [
-        "cambridge",
-        "sanger"
+        "mit"
       ],
-      "doi": "10.64898/2026.04.28.721069",
-      "date": "2026-12-24"
+      "doi": "10.64898/2026.12.24.776683",
+      "date": "2026-12-27"
     },
     {
       "id": 1,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Bottom-up input robustly drives cortical burst firing",
+      "body": "Burst firing in cortical pyramidal neurons has been widely proposed to arise through coincident input to the apical dendritic tuft and the soma. This arrangement would provide a privileged output mode to convey specific information about top-down input. However, the contribution of this mechanism to burst firing in the…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.21.775914",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 2,
       "cat": "science",
       "subject": "neuroscience",
       "title": "MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward",
@@ -84,7 +70,7 @@
       "date": "2026-12-26"
     },
     {
-      "id": 2,
+      "id": 3,
       "cat": "science",
       "subject": "microbiology",
       "title": "SpoT couples glutamate homeostasis to acid resistance in Escherichia coli",
@@ -96,7 +82,19 @@
       "date": "2026-12-26"
     },
     {
-      "id": 3,
+      "id": 4,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer",
+      "body": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare. To more comprehensively investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive cir…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.17.772930",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 5,
       "cat": "science",
       "subject": "bioinformatics",
       "title": "Improved global accuracy in RNA structure prediction with Nucleo",
@@ -108,7 +106,7 @@
       "date": "2026-12-25"
     },
     {
-      "id": 4,
+      "id": 6,
       "cat": "science",
       "subject": "immunology",
       "title": "Durable human CD8+ 1 T cell memory emerges from distinct differentiation trajectories",
@@ -120,7 +118,7 @@
       "date": "2026-12-25"
     },
     {
-      "id": 5,
+      "id": 7,
       "cat": "science",
       "subject": "genetics",
       "title": "Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits",
@@ -132,7 +130,7 @@
       "date": "2026-12-25"
     },
     {
-      "id": 6,
+      "id": 8,
       "cat": "science",
       "subject": "biophysics",
       "title": "Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells",
@@ -142,78 +140,6 @@
       ],
       "doi": "10.64898/2026.12.17.774833",
       "date": "2026-12-25"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "A model of schema and compositional learning based on biological dimensionality reduction during sleep",
-      "body": "Reorganizing learned knowledge into generalized representations and transferring it to future learning are essential aspects of cognition, often described as schema formation and use. However, the underlying computational and circuit mechanisms remain unclear. Here, we propose a theoretical model in which schemas emerg…",
-      "inst": [
-        "riken"
-      ],
-      "doi": "10.64898/2026.05.27.728344",
-      "date": "2026-12-24"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Explainable universal approximation through networks of manifolds",
-      "body": "The capacity for universal approximation is the foundation for much of modern machine learning yet popular architectures such as neural networks, transformers, and reservoir systems typically rely on high-dimensional latent state representations making explainability challenging. To address this, we introduce generativ…",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.05.12.724527",
-      "date": "2026-12-24"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Developmental stage-specific alterations in bioenergetic transcripts across preclinical models of psychiatric risk",
-      "body": "Bioenergetic abnormalities have been identified in neurodevelopmental and neuropsychiatric disorders such as schizophrenia, yet whether they contribute to pathogenesis or emerge as consequences of established illness remains unclear. Because energy metabolism supports stage- and cell type-specific neurodevelopment, we …",
-      "inst": [
-        "harvard"
-      ],
-      "doi": "10.64898/2026.05.09.723970",
-      "date": "2026-12-24"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Disentangling Cognitive Maps and Graphs in the Human Brain",
-      "body": "Cognitive maps and graphs offer two distinct ways to organize memory, knowledge, and thought: while maps arrange items within a spatial layout, graphs thread them together through experiential transitions. However, spatial proximity and experiential contiguity are typically correlated, and content represented in one fo…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.10.09.757922",
-      "date": "2026-12-24"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "bioengineering",
-      "title": "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes",
-      "body": "Hydrogel mechanical properties mediate cell fate and activity across a wide range of biological processes. Many cells secrete a nascent matrix within the hydrogel niche, which provides important biological signals to the cells but also obstructs direct cell-hydrogel interactions, making it unclear how the cells sense h…",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.10.19.760217",
-      "date": "2026-12-24"
-    },
-    {
-      "id": 12,
-      "cat": "science",
-      "subject": "cell biology",
-      "title": "Ratiometric chemigenetic indicators map membrane tension from subcellular to tissue scales over time",
-      "body": "Cells generate, sense, and respond to membrane tension in many cellular and tissue processes, yet microscopy typically resolves membrane structure without reporting the tension it bears. We introduce SurForce, a family of ratiometric chemigenetic membrane tension indicators based on FRET between eGFP and a HaloTag liga…",
-      "inst": [
-        "tokyo"
-      ],
-      "doi": "10.64898/2026.12.13.773115",
-      "date": "2026-12-24"
     }
   ]
 }
