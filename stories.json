@@ -1,50 +1,68 @@
 {
-  "generated_at": "2026-12-29T14:49:11.271253+00:00",
+  "generated_at": "2026-12-30T13:57:04.246933+00:00",
   "institutions": {
-    "copenhagen": {
-      "name": "University of Copenhagen",
-      "lat": 55.68,
-      "lon": 12.57
-    },
-    "stanford": {
-      "name": "Stanford University",
-      "lat": 37.43,
-      "lon": -122.17
-    },
     "ucl": {
       "name": "University College London",
       "lat": 51.52,
       "lon": -0.13
     },
-    "berkeley": {
-      "name": "UC Berkeley",
-      "lat": 37.87,
-      "lon": -122.26
+    "copenhagen": {
+      "name": "University of Copenhagen",
+      "lat": 55.68,
+      "lon": 12.57
     },
     "mit": {
       "name": "MIT",
       "lat": 42.36,
       "lon": -71.09
     },
-    "harvard": {
-      "name": "Harvard University",
-      "lat": 42.37,
-      "lon": -71.12
+    "tokyo": {
+      "name": "University of Tokyo",
+      "lat": 35.71,
+      "lon": 139.76
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
     },
     "nih": {
       "name": "NIH, Bethesda",
       "lat": 39.0,
       "lon": -77.1
     },
-    "mpi_generic": {
-      "name": "Max Planck Institute",
-      "lat": 48.14,
-      "lon": 11.58
+    "embl": {
+      "name": "EMBL Heidelberg",
+      "lat": 49.42,
+      "lon": 8.62
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
     }
   },
   "stories": [
     {
       "id": 0,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "body": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared…",
+      "inst": [
+        "harvard",
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.24.776683",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 1,
       "cat": "science",
       "subject": "pharmacology and toxicology",
       "title": "A High-Throughput Mass Spectrometry-Based Quantification of Glucosylsphingosine from iPSC-derived Macrophages",
@@ -56,19 +74,91 @@
       "date": "2026-12-28"
     },
     {
-      "id": 1,
+      "id": 2,
       "cat": "science",
-      "subject": "neuroscience",
-      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
-      "body": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared…",
+      "subject": "bioengineering",
+      "title": "NIR-based direct wavefront sensing adaptive optics for deep tissue three-photon microscopy",
+      "body": "Direct wavefront-sensing enables fast adaptive optics (AO) correction in deep-tissue microscopy, yet tissue scattering limits conventional approaches to depths ~800 um. Here, we introduce a near-infrared (NIR)-shifted direct AO method combining two-photon excited intravascular NIR guide star with a cooled InGaAs Shack-…",
       "inst": [
-        "mit"
+        "embl"
       ],
-      "doi": "10.64898/2026.12.24.776683",
-      "date": "2026-12-27"
+      "doi": "10.64898/2026.12.23.776353",
+      "date": "2026-12-28"
     },
     {
-      "id": 2,
+      "id": 3,
+      "cat": "science",
+      "subject": "bioinformatics",
+      "title": "Prior-informed molecular representation learning (PRIMOL) for generalizable drug discovery",
+      "body": "Molecular property predictors routinely fail to generalize in drug discovery because experimental training sets are sparse, confounded by assay artifacts, or collected in surrogate screens with low biological fidelity. Training blank-slate models on such flawed labels yields models that fit scaffold shortcuts or assay …",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.12.23.776306",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "systems biology",
+      "title": "Early and parallel onset of metabolic pathways underlies the apparently slow and sequential fuel shift during starvation",
+      "body": "Starvation induces a gradual shift in fuel utilization from glucose to lipids. However, when and how individual molecules across multiomics layers begin to respond to starvation have been poorly characterized, especially whether the initiations occur sequentially or in parallel. Here, we investigated the temporal organ…",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.23.776354",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "Analysis of small-molecule dyes reveals exploitable dark states in cryo-fluorescence imaging",
+      "body": "Although the formation of non-fluorescent (dark) states can significantly affect fluorescence microscopy of cryogenic samples, the underlying fluorophore photophysics remain poorly understood. Using transient state (TRAST) imaging on a commercial cryo-confocal microscope, we systematically characterised 18 fluorescein-…",
+      "inst": [
+        "embl"
+      ],
+      "doi": "10.64898/2026.12.23.772953",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Psychosis as a Phase Transition in Developmental World-Model Learning",
+      "body": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia. Meta-reinforcement learning and predictive coding offer complementary accounts of internal-model acquisition, but their integration within neural circuits remains unclear. Likewise, how neurodevelopmental …",
+      "inst": [
+        "tokyo"
+      ],
+      "doi": "10.64898/2026.12.23.776360",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Emerging functional connectivity in the neonatal brain is associated with caregiver-infant social interactions",
+      "body": "From birth, human infants engage in multi-modal social exchanges with caregivers that involve the coordination of gaze and touch to guide attention and support neurodevelopment. However, the association between these first interactive experiences and the developing functional organisation of the brain has yet to be cha…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.05.13.724776",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "biochemistry",
+      "title": "Exploring the limits of C18 particle size for enhancing chromatographic performance and proteome coverage in single-cell proteomics",
+      "body": "Analytical liquid chromatography (LC) columns influence sensitivity in low-input and single-cell proteomics. We compared chromatographic separation, proteome coverage, and quantitative precision across four 20 cm C18 column configurations. We tested commercial columns packed with 1.9, 1.5, or 1.35 m beads and in-house …",
+      "inst": [
+        "copenhagen"
+      ],
+      "doi": "10.64898/2026.12.22.776126",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 9,
       "cat": "science",
       "subject": "neuroscience",
       "title": "Bottom-up input robustly drives cortical burst firing",
@@ -80,7 +170,19 @@
       "date": "2026-12-27"
     },
     {
-      "id": 3,
+      "id": 10,
+      "cat": "science",
+      "subject": "bioengineering",
+      "title": "Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice",
+      "body": "Encapsulation of insulin-producing {beta}-cells in alginate hydrogel beads may enable long-term glycemic control in patients with Type 1 diabetes (T1D), mitigating the need for immunosuppressive treatment. Here, we report ~1 mm-sized beads with sulfated alginate (SA) or intermediate G alginate (IntG) restored glycemic …",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.17.774789",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 11,
       "cat": "science",
       "subject": "genetics",
       "title": "Gene function and expression profiling in yeast spores, killifish diapause embryos, and their offspring cells reveal common regulatory patterns of dormancy",
@@ -92,7 +194,7 @@
       "date": "2026-12-27"
     },
     {
-      "id": 4,
+      "id": 12,
       "cat": "science",
       "subject": "neuroscience",
       "title": "Dense core vesicles map neuropeptide signaling across the fly brain-and-cord",
@@ -104,7 +206,7 @@
       "date": "2026-12-27"
     },
     {
-      "id": 5,
+      "id": 13,
       "cat": "science",
       "subject": "synthetic biology",
       "title": "AAV delivered lysosome-targeting chimeras mediate sustained antibody depletion in vivo",
@@ -114,78 +216,6 @@
       ],
       "doi": "10.64898/2026.07.05.736665",
       "date": "2026-12-27"
-    },
-    {
-      "id": 6,
-      "cat": "science",
-      "subject": "genomics",
-      "title": "Sex chromosome variation across 500 million years of vertebrate evolution",
-      "body": "Studying sex chromosomes offers a unique opportunity to investigate convergent evolution at deep timescales. As part of the Vertebrate Genome Project (VGP) Phase I, we validate assigned sex chromosomes across the dataset and identify 11 putatively novel sex chromosome systems. We show that the VGP dataset represents th…",
-      "inst": [
-        "nih"
-      ],
-      "doi": "10.64898/2026.12.23.776442",
-      "date": "2026-12-26"
-    },
-    {
-      "id": 7,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward",
-      "body": "The psychoactive drug ({+/-})-3,4-methylenedioxymethamphetamine (MDMA) has shown rapid, durable symptom relief in clinical trials for the treatment of post-traumatic stress disorder (PTSD), through mechanisms thought to involve MDMA-enhanced sociability and fear extinction. Convergent clinical and preclinical data impl…",
-      "inst": [
-        "stanford"
-      ],
-      "doi": "10.64898/2026.12.21.775750",
-      "date": "2026-12-26"
-    },
-    {
-      "id": 8,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "Distinct cardiac influences on visual and somatosensory detection in humans",
-      "body": "The brain continuously processes signals from the heart and from the outside world, which are proposed to compete for shared resources. However, whether cardiac signals interfere with perception similarly across sensory modalities remains unclear. Here, we simultaneously measured electroencephalography (EEG), electroca…",
-      "inst": [
-        "mpi_generic"
-      ],
-      "doi": "10.64898/2026.12.22.775806",
-      "date": "2026-12-26"
-    },
-    {
-      "id": 9,
-      "cat": "science",
-      "subject": "neuroscience",
-      "title": "A 3D transcriptomic atlas of the queen and worker bumble bee brain",
-      "body": "Linking gene expression to behavior requires knowing both the molecular identities and anatomical addresses of the cells involved. To this end, we combined spatial and single-nucleus transcriptomics to build a three-dimensional atlas of the bumble bee brain. We profiled 1.3 million cells for 101 genes across serial sec…",
-      "inst": [
-        "berkeley"
-      ],
-      "doi": "10.64898/2026.12.22.775911",
-      "date": "2026-12-26"
-    },
-    {
-      "id": 10,
-      "cat": "science",
-      "subject": "microbiology",
-      "title": "SpoT couples glutamate homeostasis to acid resistance in Escherichia coli",
-      "body": "Bacteria use (p)ppGpp to coordinate metabolic resource allocation, growth, and stress adaptation, but how SpoT-regulated physiology connects metabolism to stress preparedness remains unclear. Here, we used the Escherichia coli spoT H414A substitution to investigate how SpoT-regulated physiology connects metabolism to s…",
-      "inst": [
-        "copenhagen"
-      ],
-      "doi": "10.64898/2026.01.26.700336",
-      "date": "2026-12-26"
-    },
-    {
-      "id": 11,
-      "cat": "science",
-      "subject": "cancer biology",
-      "title": "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer",
-      "body": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare. To more comprehensively investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive cir…",
-      "inst": [
-        "mit"
-      ],
-      "doi": "10.64898/2026.12.17.772930",
-      "date": "2026-12-26"
     }
   ]
 }
