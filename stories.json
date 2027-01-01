@@ -1,24 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:10:29.720373+00:00",
-  "institutions": {
-    "nih": {
-      "name": "NIH, Bethesda",
-      "lat": 39.0,
-      "lon": -77.1
-    }
-  },
-  "stories": [
-    {
-      "id": 0,
-      "cat": "science",
-      "subject": "pharmacology and toxicology",
-      "title": "A High-Throughput Mass Spectrometry-Based Quantification of Glucosylsphingosine from iPSC-derived Macrophages",
-      "body": "Accurate quantification of native lipids in disease relevant biological samples is critical for understanding lipid-associated disorders and advancing therapies that restore lipid homeostasis. Glucosylsphingosine (GlcSph), a key substrate of glucocerebrosidase (GCase), is a major biomarker and pathogenic mediator of Ga…",
-      "inst": [
-        "nih"
-      ],
-      "doi": "10.64898/2026.12.22.776077",
-      "date": "2026-12-28"
-    }
-  ]
+  "generated_at": "2027-01-01T14:45:36.390892+00:00",
+  "institutions": {},
+  "stories": []
 }
