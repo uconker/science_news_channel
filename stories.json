@@ -1,5 +1,278 @@
 {
-  "generated_at": "2027-01-01T14:45:36.390892+00:00",
-  "institutions": {},
-  "stories": []
+  "generated_at": "2027-01-02T13:21:14.733836+00:00",
+  "institutions": {
+    "weizmann": {
+      "name": "Weizmann Institute of Science",
+      "lat": 31.91,
+      "lon": 34.81
+    },
+    "nih": {
+      "name": "NIH, Bethesda",
+      "lat": 39.0,
+      "lon": -77.1
+    },
+    "mit": {
+      "name": "MIT",
+      "lat": 42.36,
+      "lon": -71.09
+    },
+    "cambridge": {
+      "name": "University of Cambridge",
+      "lat": 52.2,
+      "lon": 0.12
+    },
+    "riken": {
+      "name": "RIKEN, Tokyo/Wako",
+      "lat": 35.78,
+      "lon": 139.6
+    },
+    "oxford": {
+      "name": "University of Oxford",
+      "lat": 51.75,
+      "lon": -1.25
+    },
+    "harvard": {
+      "name": "Harvard University",
+      "lat": 42.37,
+      "lon": -71.12
+    },
+    "karolinska": {
+      "name": "Karolinska Institute, Stockholm",
+      "lat": 59.35,
+      "lon": 18.03
+    },
+    "toronto": {
+      "name": "University of Toronto",
+      "lat": 43.66,
+      "lon": -79.4
+    },
+    "mpi_generic": {
+      "name": "Max Planck Institute",
+      "lat": 48.14,
+      "lon": 11.58
+    },
+    "stanford": {
+      "name": "Stanford University",
+      "lat": 37.43,
+      "lon": -122.17
+    }
+  },
+  "stories": [
+    {
+      "id": 0,
+      "cat": "science",
+      "subject": "biochemistry",
+      "title": "Structural basis of photoconversion and multimerization of plant phytochrome B",
+      "body": "Phytochrome B (phyB) is a red/far-red photoreceptor/thermosensor that regulates plant light responses, including gene expression. Red light irradiation induces phyB photoconversion from the inactive Pr form to the active Pfr form, which translocates into the nucleus and forms liquid-like condensates called photobodies.…",
+      "inst": [
+        "riken"
+      ],
+      "doi": "10.64898/2026.12.24.776695",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 1,
+      "cat": "science",
+      "subject": "biophysics",
+      "title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
+      "body": "Most cellular processes are carried out by large assemblies of proteins and other molecules, whose arrangement determines their function. Cryo-electron microscopy (cryo-EM) images such assemblies as three-dimensional density maps, however turning a map into an atomic model remains slow, especially for large assemblies …",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.25.776787",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 2,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "A large-scale paired comparison of signal-space projection and GEDAI for resting-state MEG denoising",
+      "body": "Artifact removal is a routine step in resting-state magnetoencephalography (MEG). Most established methods, including signal-space projection (SSP), depend on auxiliary electrocardiogram (ECG) and electrooculogram (EOG) channels, on the detection of cardiac and ocular events, or on operator decisions. The recently intr…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.24.776657",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 3,
+      "cat": "science",
+      "subject": "molecular biology",
+      "title": "Argonaute 1 regulates smaug mRNA and acts with Lingerer to control bicoid mRNA during the Drosophila maternal-to-zygotic transition",
+      "body": "The maternal-to-zygotic transition requires coordinated regulation of maternal mRNA translation and decay. Here, we map the RNA and protein interactions of Argonaute 1, the principal miRNA-associated Argonaute in Drosophila, during this transition. Argonaute 1 associates with transcripts from 1,472 genes; these transcr…",
+      "inst": [
+        "toronto"
+      ],
+      "doi": "10.64898/2026.12.24.776691",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 4,
+      "cat": "science",
+      "subject": "cell biology",
+      "title": "Small size enables embryonic stem cells to sustain high growth rates, mitochondrial function and pluripotency",
+      "body": "Cell size is tightly controlled within healthy tissues, and its dysregulation often accompanies pathological conditions. Over the last decades, it has become apparent that proliferating somatic cells regulate their size mainly through size-dependent cell cycle progression, where smaller cells spend more time in G1 phas…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.23.776073",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 5,
+      "cat": "science",
+      "subject": "cell biology",
+      "title": "Genome-wide screens reveal how differentiation transitions from a reversible to irreversible state",
+      "body": "In biology, many processes are initially reversible, but later become irreversible. This is exemplified by stem cell differentiation into downstream cells. Differentiation is often initially reversible, but then becomes largely irreversible; these phases are respectively termed specification and commitment. This transi…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.24.776660",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 6,
+      "cat": "science",
+      "subject": "animal behavior and cognition",
+      "title": "Optimal foraging and following: modelling how seabirds follow fishing vessels",
+      "body": "Animals must make decisions about where, when, and how to forage to efficiently acquire resources. One strategy for increasing foraging efficiency is to follow other animals or moving agents, such as vehicles, that generate predictable resources. Foraging theory relates exploitation strategies to consequent benefits an…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.12.24.776646",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 7,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Sub-gram head-mounted multiphoton microscope for freely moving mice",
+      "body": "Head-mounted miniature multiphoton microscopes are designed for capturing cellular and sub-cellular activity in freely-moving animals during self-determined behavior, enabling activity measurements over weeks from the same neurons as behavior develops. Currently, head-mounted multi-photon microscopes are sufficiently c…",
+      "inst": [
+        "mpi_generic"
+      ],
+      "doi": "10.64898/2026.12.22.776090",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 8,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Stressor Identity Shapes Reactivity To Subsequent Stress",
+      "body": "Background: A major symptom of post-traumatic stress disorder (PTSD) is an enhanced response to even mild stressors. Extensive work has established that exposure to a single acute stressor in mice can have profound impacts on future reactivity to new stressors, including enhanced acquisition of new fear (sensitization)…",
+      "inst": [
+        "harvard"
+      ],
+      "doi": "10.64898/2026.09.26.754453",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 9,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Motor Unit Firing Patterns and Synergy Structure in Hand Muscles During Single-Finger Isometric Contractions After Stroke",
+      "body": "Stroke often leads to persistent impairments in hand function, including reduced finger individuation and impaired coordination among hand muscles. However, most common clinical assessments focus on muscle strength or task performance and often overlook neural coordination at the motor unit (MU) level. Therefore, this …",
+      "inst": [
+        "karolinska"
+      ],
+      "doi": "10.64898/2026.12.28.777079",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 10,
+      "cat": "science",
+      "subject": "microbiology",
+      "title": "Discrete giant virus infection dynamics and host responses in an alpine protist community",
+      "body": "Alpine lakes are harsh environments characterized by intense solar radiation, low nutrient availability, and prolonged seasonal ice cover. Single-cell eukaryotes (protists) need to adapt to these stresses in order to survive in this harsh environment. Beyond these abiotic stresses, viral infections also place pressure …",
+      "inst": [
+        "weizmann"
+      ],
+      "doi": "10.64898/2026.10.11.758280",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 11,
+      "cat": "science",
+      "subject": "bioengineering",
+      "title": "High-resolution Mean Apparent Propagator (MAP) MRI for In Vivo Assessment of Brain Microstructure",
+      "body": "Introduction: High-resolution diffusion MRI with strong diffusion weighting can reveal mesoscopic tissue organization such as cortical layers and cytoarchitectonic boundaries; however, technical limitations have constrained \\textit{in vivo} implementations. We evaluated the feasibility and anatomical sensitivity of sub…",
+      "inst": [
+        "nih"
+      ],
+      "doi": "10.64898/2026.12.18.775242",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 12,
+      "cat": "science",
+      "subject": "bioengineering",
+      "title": "Fiber-Based Endoscopes for Non-Surgical Interrogation of Enteric Neurophysiology",
+      "body": "Optical imaging of neural activity revolutionized the study of brain circuits. However, no comparable technologies exist to longitudinally probe enteric nervous system dynamics, limiting our understanding of gastrointestinal physiology. Here we present Fiberscope, a flexible fiber-based endoscopic system for non-invasi…",
+      "inst": [
+        "mit"
+      ],
+      "doi": "10.64898/2026.12.27.776673",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 13,
+      "cat": "science",
+      "subject": "biochemistry",
+      "title": "Binding is not blocking: chaperonin recognition of huntingtin defines a design logic for anti-aggregation therapeutics",
+      "body": "Huntington's Disease (HD) results from a CAG repeat and subsequent polyglutamine repeat expansion in the huntingtin protein (HTT), causing toxic aggregation in neurons. The TRiC/CCT chaperonin suppresses mutant HTT (mHTT) aggregation through its CCT1 subunit, but the molecular basis of this protective interaction remai…",
+      "inst": [
+        "stanford"
+      ],
+      "doi": "10.64898/2026.12.24.776701",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 14,
+      "cat": "science",
+      "subject": "biochemistry",
+      "title": "Fragment mapping reveals orthosteric and cryptic targeting opportunities of Enterovirus A71 2A protease",
+      "body": "The Enterovirus A71 (EV-A71) 2A protease is a multifunctional viral enzyme that mediates its own release from the N-terminal capsid protein VP1 through intramolecular cleavage and subsequently cleaves host proteins normally involved in translation, innate immune responses and other cellular processes. Despite its promi…",
+      "inst": [
+        "oxford"
+      ],
+      "doi": "10.64898/2026.12.29.777341",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 15,
+      "cat": "science",
+      "subject": "bioengineering",
+      "title": "Programmable STEER particles co-deliver Cas9 RNP and HDR template for targeted gene knock-in in primary human cells",
+      "body": "Efficient and practical methods are required for targeted gene insertion and stable expression of large payloads in primary human cells. Here we describe STEER (single-vehicle transfer of the editor, episomal template and repair-pathway modulator) particles, which co-deliver Cas9 ribonucleoproteins (RNPs), homology-dir…",
+      "inst": [
+        "karolinska"
+      ],
+      "doi": "10.64898/2026.12.01.770437",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 16,
+      "cat": "science",
+      "subject": "cancer biology",
+      "title": "Coexisting genomic phenotypes resolve divergent cancer treatment outcomes",
+      "body": "Cancer genomes have multi-layered complexity created by accumulated, overlapping historic footprints of mutagenesis, repair and replication choices, and by chromosomal instability.1,2 Tumour-agnostic biomarkers, including BRCA1/2 alterations and homologous recombination deficiency (HRD), now inform DNA-targeted treatme…",
+      "inst": [
+        "cambridge"
+      ],
+      "doi": "10.64898/2026.12.23.776425",
+      "date": "2026-12-30"
+    },
+    {
+      "id": 17,
+      "cat": "science",
+      "subject": "neuroscience",
+      "title": "Transforming innate odor values into state-dependent behavioral decisions",
+      "body": "Animals select appropriate actions based on the value of sensory cues while modulating their execution according to internal state. However, how innate sensory value and internal state interact to guide action remains unclear. Here, by recording comprehensively across higher olfactory centers in Drosophila--the lateral…",
+      "inst": [
+        "riken"
+      ],
+      "doi": "10.64898/2026.12.21.775954",
+      "date": "2026-12-30"
+    }
+  ]
 }
